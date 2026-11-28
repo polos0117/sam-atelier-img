@@ -1,0 +1,39 @@
+{
+ "key": "전종",
+ "runs": [
+  {
+   "key": "전종",
+   "execution": "sam-quanzong-d58c5c",
+   "status": "working",
+   "claimed_at": "2026-11-28T17:23:32.893Z",
+   "date_kst": "2026-11-29",
+   "date_utc": "2026-11-28",
+   "missing": [
+    "전종_samguk_kr_drawn_rim_dewy_f.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual1.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual2.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual3.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual4.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual5.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual6.webp",
+    "전종_samguk_kr_drawn_rim_dewy_f_casual7.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+    "전종_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual1.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual2.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual3.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual4.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual5.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual6.webp",
+    "전종_mecha_kr_drawn_rim_dewy_f_casual7.webp"
+   ]
+  }
+ ]
+}
