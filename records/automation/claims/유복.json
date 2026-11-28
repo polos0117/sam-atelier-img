@@ -6,7 +6,7 @@
    "status": "working",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-28",
-   "phase": "awaiting_world_selection",
+   "phase": "published_awaiting_registration",
    "world_candidates": 12,
    "sheet_library_file_id": "libfile_9ee390801d5881919b9c12cb224f2449",
    "candidates_library_file_id": "libfile_2f865d345bb48191881c1b772221b3e3",
@@ -21,7 +21,15 @@
     "3": "gpt design 1",
     "4": "gpt design 2"
    },
-   "note": "Do not regenerate. Candidate package contains 12 WebP files, exact prompts, source hashes and QA. Await user selection before casual generation or dex registration."
+   "note": "27 images published without regeneration. World selection 1,2,1. Awaiting automatic thumbnails and dex registration.",
+   "selection": {
+    "samguk": 1,
+    "fantasy": 2,
+    "mecha": 1
+   },
+   "image_commit": "e56e2ceff02a8935430ae4590b080fb78b9c10d0",
+   "complete_sheet_library_file_id": "libfile_11a5afad33bc819180411cfda9692e89",
+   "image_count": 27
   }
  ]
 }
