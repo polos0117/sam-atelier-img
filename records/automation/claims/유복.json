@@ -3,10 +3,10 @@
  "runs": [
   {
    "execution": "sam-liufu-ccbfbe2",
-   "status": "working",
+   "status": "done",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-28",
-   "phase": "published_awaiting_registration",
+   "phase": "registered",
    "world_candidates": 12,
    "sheet_library_file_id": "libfile_9ee390801d5881919b9c12cb224f2449",
    "candidates_library_file_id": "libfile_2f865d345bb48191881c1b772221b3e3",
@@ -21,7 +21,7 @@
     "3": "gpt design 1",
     "4": "gpt design 2"
    },
-   "note": "27 images published without regeneration. World selection 1,2,1. Awaiting automatic thumbnails and dex registration.",
+   "note": "Completed: selected worlds 1,2,1 plus 24 off-duty images. 27 remote thumbnails verified. Automatic dex registration and checks succeeded. No images regenerated.",
    "selection": {
     "samguk": 1,
     "fantasy": 2,
@@ -29,7 +29,9 @@
    },
    "image_commit": "e56e2ceff02a8935430ae4590b080fb78b9c10d0",
    "complete_sheet_library_file_id": "libfile_11a5afad33bc819180411cfda9692e89",
-   "image_count": 27
+   "image_count": 27,
+   "registration_commit": "16627a33a5137d68add085cca7c748d5da159ce2",
+   "thumbnail_commit": "603ed893edec04bc9f85328309be6996629c6e7e"
   }
  ]
 }
