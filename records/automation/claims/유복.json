@@ -1,0 +1,12 @@
+{
+ "card": "유복",
+ "runs": [
+  {
+   "execution": "sam-liufu-ccbfbe2",
+   "status": "working",
+   "date_kst": "2026-11-29",
+   "date_utc": "2026-11-28",
+   "phase": "world-selection"
+  }
+ ]
+}
