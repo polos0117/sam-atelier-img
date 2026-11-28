@@ -4,7 +4,7 @@
   {
    "key": "전종",
    "execution": "sam-quanzong-d58c5c",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-28T17:23:32.893Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-28",
@@ -33,7 +33,9 @@
     "전종_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "전종_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "전종_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-28T21:53:23.831Z",
+   "done_by": "sam-quanzong-d58c5c"
   }
  ]
 }
