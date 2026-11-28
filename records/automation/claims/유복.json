@@ -6,7 +6,22 @@
    "status": "working",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-28",
-   "phase": "world-selection"
+   "phase": "awaiting_world_selection",
+   "world_candidates": 12,
+   "sheet_library_file_id": "libfile_9ee390801d5881919b9c12cb224f2449",
+   "candidates_library_file_id": "libfile_2f865d345bb48191881c1b772221b3e3",
+   "order": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "labels": {
+    "1": "own design 1",
+    "2": "own design 2",
+    "3": "gpt design 1",
+    "4": "gpt design 2"
+   },
+   "note": "Do not regenerate. Candidate package contains 12 WebP files, exact prompts, source hashes and QA. Await user selection before casual generation or dex registration."
   }
  ]
 }
