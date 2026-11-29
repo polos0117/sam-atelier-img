@@ -1,0 +1,39 @@
+{
+ "key": "반봉",
+ "runs": [
+  {
+   "key": "반봉",
+   "execution": "sam-panfeng-04845",
+   "status": "working",
+   "claimed_at": "2026-11-29T11:10:48.993Z",
+   "date_kst": "2026-11-29",
+   "date_utc": "2026-11-29",
+   "missing": [
+    "반봉_samguk_kr_drawn_rim_dewy_f.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual1.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual2.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual3.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual4.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual5.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual6.webp",
+    "반봉_samguk_kr_drawn_rim_dewy_f_casual7.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+    "반봉_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual1.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual2.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual3.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual4.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual5.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual6.webp",
+    "반봉_mecha_kr_drawn_rim_dewy_f_casual7.webp"
+   ]
+  }
+ ]
+}
