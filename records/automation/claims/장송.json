@@ -4,7 +4,7 @@
   {
    "key": "장송",
    "execution": "sam-zhangsong-0249a50",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T02:45:18.412Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -33,7 +33,9 @@
     "장송_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "장송_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "장송_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-29T03:51:45.842Z",
+   "done_by": "sam-zhangsong-0249a50"
   }
  ]
 }
