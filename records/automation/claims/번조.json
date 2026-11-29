@@ -4,7 +4,7 @@
   {
    "key": "번조",
    "execution": "sam-fanchou-1d3f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T10:25:20.836Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -33,7 +33,9 @@
     "번조_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "번조_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "번조_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-29T11:01:49.379Z",
+   "done_by": "sam-fanchou-1d3f"
   }
  ]
 }
