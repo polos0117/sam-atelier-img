@@ -4,7 +4,7 @@
   {
    "key": "하후은",
    "execution": "sam-xiahouen-20261129",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T11:58:00.962Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -33,7 +33,17 @@
     "하후은_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "하후은_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "하후은_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-29T12:58:55.889Z",
+   "done_by": "sam-xiahouen-20261129",
+   "selected": {
+    "samguk": 1,
+    "fantasy": 4,
+    "mecha": 2
+   },
+   "completed_images": 27,
+   "images_commit": "61bb23d153493907be87bc1ea4fb914b35bb6704",
+   "registration_commit": "a847e84"
   }
  ]
 }
