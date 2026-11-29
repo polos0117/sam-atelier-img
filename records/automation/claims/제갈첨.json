@@ -4,7 +4,7 @@
   {
    "key": "제갈첨",
    "execution": "sam-zhugezhan-846bf0",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T03:40:38.591Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -33,7 +33,9 @@
     "제갈첨_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "제갈첨_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "제갈첨_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-29T04:30:45.706Z",
+   "done_by": "sam-zhugezhan-846bf0"
   }
  ]
 }
