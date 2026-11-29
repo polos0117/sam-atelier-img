@@ -1,0 +1,39 @@
+{
+ "key": "장송",
+ "runs": [
+  {
+   "key": "장송",
+   "execution": "sam-zhangsong-0249a50",
+   "status": "working",
+   "claimed_at": "2026-11-29T02:45:18.412Z",
+   "date_kst": "2026-11-29",
+   "date_utc": "2026-11-29",
+   "missing": [
+    "장송_samguk_kr_drawn_rim_dewy_f.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual1.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual2.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual3.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual4.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual5.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual6.webp",
+    "장송_samguk_kr_drawn_rim_dewy_f_casual7.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+    "장송_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual1.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual2.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual3.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual4.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual5.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual6.webp",
+    "장송_mecha_kr_drawn_rim_dewy_f_casual7.webp"
+   ]
+  }
+ ]
+}
