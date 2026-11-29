@@ -4,7 +4,7 @@
   {
    "key": "봉기",
    "execution": "sam-fengji-20261129-70fb654",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T01:47:46.071Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -33,7 +33,9 @@
     "봉기_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "봉기_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "봉기_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-29T02:55:12.290Z",
+   "done_by": "sam-fengji-20261129-70fb654"
   }
  ]
 }
