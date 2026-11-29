@@ -4,7 +4,7 @@
   {
    "key": "하후무",
    "execution": "sam-xiahoumao-ea4cd51",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-29T03:23:11.628Z",
    "date_kst": "2026-11-29",
    "date_utc": "2026-11-29",
@@ -33,7 +33,9 @@
     "하후무_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "하후무_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "하후무_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "done_at": "2026-11-29T04:16:09Z",
+   "done_by": "sam-xiahoumao-ea4cd51"
   }
  ]
 }
