@@ -1,0 +1,39 @@
+{
+ "key": "번조",
+ "runs": [
+  {
+   "key": "번조",
+   "execution": "sam-fanchou-1d3f",
+   "status": "working",
+   "claimed_at": "2026-11-29T10:25:20.836Z",
+   "date_kst": "2026-11-29",
+   "date_utc": "2026-11-29",
+   "missing": [
+    "번조_samguk_kr_drawn_rim_dewy_f.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual1.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual2.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual3.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual4.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual5.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual6.webp",
+    "번조_samguk_kr_drawn_rim_dewy_f_casual7.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual1.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual2.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual3.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual4.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual5.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+    "번조_fantasy_kr_drawn_rim_dewy_f_casual7.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual1.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual2.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual3.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual4.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual5.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual6.webp",
+    "번조_mecha_kr_drawn_rim_dewy_f_casual7.webp"
+   ]
+  }
+ ]
+}
