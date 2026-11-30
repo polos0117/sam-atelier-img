@@ -98,7 +98,7 @@
    "date_kst": "2026-12-01",
    "date_utc": "2026-11-30",
    "scope": "18 world selection images; wait for user selection before casual generation and publication",
-   "phase": "awaiting_world_selection",
+   "phase": "generating_casual",
    "selection_sheet_library_file_id": "libfile_76589b6d303c8191a60a24ab03acd51f",
    "selection_sheet": "zhaoyun-world-selection-sheet.jpg",
    "workspace": "/workspace/scratch/0aa972f35b23",
@@ -109,7 +109,13 @@
     "prompt_validation": "All six GPT fill-in prompts passed project checker",
     "regenerations": 0,
     "notes": "World designs generated unchanged from project prompts. Some model interpretations differ from detailed silhouette instructions; originals retained. Mecha GPT2 includes a rigid tail interpretation of requested back cape; no regeneration."
-   }
+   },
+   "selection": {
+    "samguk": 2,
+    "fantasy": 2,
+    "mecha": 2
+   },
+   "selection_at": "2026-11-30T21:26:41.641Z"
   }
  ]
 }
