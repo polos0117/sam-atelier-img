@@ -388,7 +388,7 @@
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "generating_casuals",
+   "stage": "registered",
    "style": "kr_drawn_rim_dewy_r2",
    "candidate_count": 18,
    "workspace": "/workspace/scratch/8b81b2eae072/cao-cao",
@@ -612,14 +612,29 @@
      }
     }
    ],
-   "note": "세계별 6장·총18장 생성 완료. 시트 검수 및 원본·생성기 지시문·QA 보존. 각 세계 선택 후 일상8+전용90 생성 및 sam-atelier-img-4 등록. 재생성 0회.",
+   "note": "선택 2·2·1. 세계3+일상24+전용90 세 장=총30장 main 반영. 자동 썸네일30·도감30·일상색인27 검증. 세 세계 계획검사 통과. 구도·소품·문구 편차는 QA에 보존, 임의 재생성 0회.",
    "selection_user": "2,2,1",
    "selected": {
     "samguk": 2,
     "fantasy": 2,
     "mecha": 1
    },
-   "casuals_planned": 27
+   "casuals_planned": 27,
+   "generated_worlds": 3,
+   "generated_casuals": 27,
+   "image_commit": "81d20615e8f198b1905291f8730d702eaa442500",
+   "code_commit": "b73b6dc0292f6130df641f6cae171ae7477dba64",
+   "complete_sheet_library_file_id": "libfile_ff3da841dce48191856a8ff42c6791fb",
+   "complete_archive_library_file_id": "libfile_43c7adde4d9c819182d598711cb2803b",
+   "verification": {
+    "remote_hashes": 63,
+    "automatic_thumbnails": 30,
+    "dex_files": 30,
+    "casual_index": 27,
+    "thumbnail_run": 46380157617,
+    "registration_run": 46380196291,
+    "result": "success"
+   }
   }
  ]
 }
