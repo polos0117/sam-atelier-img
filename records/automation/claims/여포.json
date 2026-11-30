@@ -81,8 +81,20 @@
    "status": "working",
    "claimed_at": "2026-11-30T22:51:32.689Z",
    "date_kst": "2026-12-01",
-   "phase": "world_selection",
-   "style": "kr_drawn_rim_dewy_r2"
+   "phase": "awaiting_world_selection",
+   "style": "kr_drawn_rim_dewy_r2",
+   "selection_sheet": "libfile_0f738dad9ca881918f3d58fc471db43f",
+   "source_bundle": "libfile_c20fd9f3aa2c8191b97cc3120233372d",
+   "candidates": 18,
+   "world_counts": {
+    "samguk": 6,
+    "fantasy": 6,
+    "mecha": 6
+   },
+   "rules_commit": "86ed9d4",
+   "regenerations": 0,
+   "qa": "18 distinct originals; 1024x1536; one adult woman per candidate; sheet world labels and numbering checked",
+   "next": "User chooses samguk, fantasy, mecha candidate numbers; then generate planned casual and own cuts and publish selected final images"
   }
  ]
 }
