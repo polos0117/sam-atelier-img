@@ -65,7 +65,7 @@
    "status": "working",
    "claimed_at": "2026-11-30T12:20:37.937Z",
    "scope": "kr_drawn_rim_dewy_r2 world selection",
-   "phase": "awaiting_world_selection",
+   "phase": "casual_generation",
    "selection_sheet_library_file_id": "libfile_4e0f2e8bb68881918259a4e481a30d34",
    "selection_state_library_file_id": "libfile_7f959d1e5ba481919cef0e4e8a2871d6",
    "selection_numbers": {
@@ -95,7 +95,12 @@
     ]
    },
    "generated_count": 18,
-   "regeneration_count": 0
+   "regeneration_count": 0,
+   "selected": {
+    "samguk": 5,
+    "fantasy": 2,
+    "mecha": 1
+   }
   }
  ]
 }
