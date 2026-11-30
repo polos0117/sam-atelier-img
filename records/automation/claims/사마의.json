@@ -62,10 +62,10 @@
   {
    "key": "사마의",
    "execution": "sam-simayi-7fcd3f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T12:20:37.937Z",
    "scope": "kr_drawn_rim_dewy_r2 world selection",
-   "phase": "awaiting_automatic_registration",
+   "phase": "complete",
    "selection_sheet_library_file_id": "libfile_4e0f2e8bb68881918259a4e481a30d34",
    "selection_state_library_file_id": "libfile_7f959d1e5ba481919cef0e4e8a2871d6",
    "selection_numbers": {
@@ -106,7 +106,14 @@
    "completed_image_count": 30,
    "thumbnail_count": 30,
    "result_sheet_library_file_id": "libfile_1c69bb5706348191abcf892156daa89d",
-   "result_archive_library_file_id": "libfile_9febbb10a4b88191872649edc6afdfa2"
+   "result_archive_library_file_id": "libfile_9febbb10a4b88191872649edc6afdfa2",
+   "done_at": "2026-11-30T13:34:51.022Z",
+   "done_by": "sam-simayi-7fcd3f",
+   "registration_commit": "53f7a9f90db77cd93acafcfc347e72fc8fe06ed5",
+   "registration_workflow": "46428978778",
+   "registration_verified_count": 30,
+   "thumbnail_verified_count": 30,
+   "casual_check": "all three worlds match required branches; 90 included; historical cross-scene notices retained"
   }
  ]
 }
