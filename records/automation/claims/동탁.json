@@ -115,7 +115,37 @@
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "candidate_layout": {
+    "rows": [
+     "samguk",
+     "fantasy",
+     "mecha"
+    ],
+    "numbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "variants": [
+     "ours1",
+     "ours1",
+     "ours2",
+     "ours2",
+     "gpt1",
+     "gpt2"
+    ]
+   },
+   "selection_sheet_library_file_id": "libfile_ab5cf7def46c81919324a6e4e3454a11",
+   "selection_source_library_file_id": "libfile_5a40e5d7bc488191b2f363755e834af1",
+   "workspace": "/workspace/scratch/d78a3d372de3",
+   "source_code_commit": "86ed9d4",
+   "note": "No candidate has been registered. Await one user selection per world before off-duty generation and final image registration. Existing images preserved."
   }
  ]
 }
