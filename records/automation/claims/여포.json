@@ -78,10 +78,10 @@
   {
    "key": "여포",
    "execution": "sam-lvbu-20261201-09b054",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T22:51:32.689Z",
    "date_kst": "2026-12-01",
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "style": "kr_drawn_rim_dewy_r2",
    "selection_sheet": "libfile_0f738dad9ca881918f3d58fc471db43f",
    "source_bundle": "libfile_c20fd9f3aa2c8191b97cc3120233372d",
@@ -94,7 +94,7 @@
    "rules_commit": "86ed9d4",
    "regenerations": 0,
    "qa": "18 distinct originals; 1024x1536; one adult woman per candidate; sheet world labels and numbering checked",
-   "next": "User chooses samguk, fantasy, mecha candidate numbers; then generate planned casual and own cuts and publish selected final images",
+   "next": "Complete; user review pending.",
    "selection": {
     "samguk": 2,
     "fantasy": 2,
@@ -110,7 +110,14 @@
    "final_bundle": "libfile_080f843d25d48191b7caba781e381095",
    "invalid_input_calls": 3,
    "correction": "Own-cut missing pack-file calls excluded; correct planner prompts generated once each. Invalid originals preserved.",
-   "registration_run": 46538331599
+   "registration_run": 46538331599,
+   "done_at": "2026-11-30T23:43:23.712Z",
+   "done_by": "sam-lvbu-20261201-09b054",
+   "code_commit": "3562ea596521a90ef47687ce735726cae002d0f8",
+   "registration_count": 30,
+   "casual_index_count": 27,
+   "registration_workflow": "success",
+   "validation": "All 63 image/record/plan blobs match the published commit; exactly 60 character-only paths added/updated with no deletions; 30 thumbnails; 30 current-style dex files in shard 3, including all three casual90 cuts; 27 casual-index rows; all three eight-cut plans pass; code Pages deployment succeeded."
   }
  ]
 }
