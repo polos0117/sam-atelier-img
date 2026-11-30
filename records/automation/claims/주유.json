@@ -121,7 +121,14 @@
    "completed_files": 29,
    "remaining": [
     "주유_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp"
-   ]
+   ],
+   "dex_commit": "9aea5839b0efe299e195977020de188e8a647470",
+   "registration_verified": 29,
+   "thumbnails_verified": 29,
+   "registration_workflow": {
+    "id": 46438880842,
+    "conclusion": "success"
+   }
   }
  ]
 }
