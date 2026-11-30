@@ -97,7 +97,19 @@
    "claimed_at": "2026-11-30T21:10:00.625Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-11-30",
-   "scope": "18 world selection images; wait for user selection before casual generation and publication"
+   "scope": "18 world selection images; wait for user selection before casual generation and publication",
+   "phase": "awaiting_world_selection",
+   "selection_sheet_library_file_id": "libfile_76589b6d303c8191a60a24ab03acd51f",
+   "selection_sheet": "zhaoyun-world-selection-sheet.jpg",
+   "workspace": "/workspace/scratch/0aa972f35b23",
+   "selection_manifest": "/workspace/scratch/0aa972f35b23/zhaoyun-pack/generation-manifest.json",
+   "preview_count": 18,
+   "qa": {
+    "dimensions": "All 18 images 1024x1536",
+    "prompt_validation": "All six GPT fill-in prompts passed project checker",
+    "regenerations": 0,
+    "notes": "World designs generated unchanged from project prompts. Some model interpretations differ from detailed silhouette instructions; originals retained. Mecha GPT2 includes a rigid tail interpretation of requested back cape; no regeneration."
+   }
   }
  ]
 }
