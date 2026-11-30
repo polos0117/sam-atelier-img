@@ -145,9 +145,9 @@
    "claimed_at": "2026-11-30T13:46:57.888Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
-   "phase": "casual_generation",
+   "phase": "awaiting_automatic_registration",
    "style": "kr_drawn_rim_dewy_r2",
-   "note": "Selection received. Planner produced 8 casual cuts plus own cut 90 per world. Three approved originals preserved; generating attached-reference casual images.",
+   "note": "30 images and 33 records/plans committed by fast-forward update. All 63 Git blobs verified equal to local files. Eight casual cuts per world plus own 90; no within-batch cross-world scene clashes. One unnecessary mecha 5 redo due to misread colleague hand; original retained, both PNGs and reason archived. Samguk 4 safety failure retried unchanged once; samguk 8 transient reference transport failure retried unchanged.",
    "candidate_count": 18,
    "selection_sheet_library_file_id": "libfile_a0bad3c4fedc8191ab0b5921b5c0fbb1",
    "candidates_library_file_id": "libfile_73a691d8ae4881918143b920d7fe55b9",
@@ -156,7 +156,11 @@
     "samguk": 2,
     "fantasy": 6,
     "mecha": 2
-   }
+   },
+   "image_commit": "ef12dd0e1e6efc6a0e51db1dc9781fe53a2cc3c9",
+   "total_images": 30,
+   "complete_sheet_library_file_id": "libfile_9fc80c0e97588191bf0a3ca472fe1b44",
+   "complete_archive_library_file_id": "libfile_106b6ffc66388191a9bd5192d2774129"
   }
  ]
 }
