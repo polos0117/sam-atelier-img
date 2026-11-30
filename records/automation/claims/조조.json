@@ -387,7 +387,232 @@
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "stage": "awaiting_world_selection",
+   "style": "kr_drawn_rim_dewy_r2",
+   "candidate_count": 18,
+   "workspace": "/workspace/scratch/8b81b2eae072/cao-cao",
+   "selection_sheet_library_file_id": "libfile_d639d54d0a088191a5f28315e8707204",
+   "candidate_archive_library_file_id": "libfile_189d25758cf4819199e605b6623b0f86",
+   "candidates": [
+    {
+     "world": "samguk",
+     "number": 1,
+     "variant": "ours1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-cfa70c78-b727-425b-9f9a-9a5f10ef89e2.png",
+     "prompt": "pack/samguk-prompt.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "samguk",
+     "number": 2,
+     "variant": "ours1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-9ac5c915-02fb-483f-9c0c-e205261677f6.png",
+     "prompt": "pack/samguk-prompt.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "samguk",
+     "number": 3,
+     "variant": "ours2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-095ef923-e4a6-4f8f-9647-e52023f57c2c.png",
+     "prompt": "pack/samguk-prompt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "samguk",
+     "number": 4,
+     "variant": "ours2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-30ba0e8b-bf38-4166-8b05-39e9e5eb8378.png",
+     "prompt": "pack/samguk-prompt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "samguk",
+     "number": 5,
+     "variant": "gpt1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-9cb90057-54c9-4f2c-9348-105b058ed6a6.png",
+     "prompt": "pack/samguk-gpt1.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "samguk",
+     "number": 6,
+     "variant": "gpt2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-ef6150c0-f954-4433-8a9e-ef733446cfec.png",
+     "prompt": "pack/samguk-gpt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "fantasy",
+     "number": 1,
+     "variant": "ours1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-a158b3d3-1ab3-45d4-8e34-8a0e3ccfac2d.png",
+     "prompt": "pack/fantasy-prompt.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "fantasy",
+     "number": 2,
+     "variant": "ours1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-e4a97702-9e4d-4a88-ab88-718e8a45a040.png",
+     "prompt": "pack/fantasy-prompt.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "fantasy",
+     "number": 3,
+     "variant": "ours2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-c3a3e476-7e99-41ad-a7e6-e9cbe6322bd3.png",
+     "prompt": "pack/fantasy-prompt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "fantasy",
+     "number": 4,
+     "variant": "ours2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-b4363da0-7407-482e-bf36-2c6381970cdb.png",
+     "prompt": "pack/fantasy-prompt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "fantasy",
+     "number": 5,
+     "variant": "gpt1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-e4712b67-5b4e-4af1-b573-41894ffb1399.png",
+     "prompt": "pack/fantasy-gpt1.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "fantasy",
+     "number": 6,
+     "variant": "gpt2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-74970b52-f54c-4df5-9ccc-b7e66b9792d4.png",
+     "prompt": "pack/fantasy-gpt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "mecha",
+     "number": 1,
+     "variant": "ours1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-6ae8246c-cde7-4fb9-9024-ab3bd4039314.png",
+     "prompt": "pack/mecha-prompt.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "mecha",
+     "number": 2,
+     "variant": "ours1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-b0b05e82-647b-4b99-a650-1f43bbb365f3.png",
+     "prompt": "pack/mecha-prompt.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "mecha",
+     "number": 3,
+     "variant": "ours2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-720ed12b-6091-4be2-a713-58067b78fb41.png",
+     "prompt": "pack/mecha-prompt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "mecha",
+     "number": 4,
+     "variant": "ours2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-016382ce-6bf3-4e90-987c-58272d9c83c6.png",
+     "prompt": "pack/mecha-prompt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "mecha",
+     "number": 5,
+     "variant": "gpt1",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-e4b752e1-fe39-4890-bf47-48526972ebb7.png",
+     "prompt": "pack/mecha-gpt1.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    },
+    {
+     "world": "mecha",
+     "number": 6,
+     "variant": "gpt2",
+     "path": "/workspace/scratch/8b81b2eae072/generated_images/exec-78c866bb-b05a-4c54-8ee0-03dd99806768.png",
+     "prompt": "pack/mecha-gpt2.txt",
+     "generation": {
+      "tool": "image_gen",
+      "attempts": 1,
+      "regenerated": false
+     }
+    }
+   ],
+   "note": "세계별 6장·총18장 생성 완료. 시트 검수 및 원본·생성기 지시문·QA 보존. 각 세계 선택 후 일상8+전용90 생성 및 sam-atelier-img-4 등록. 재생성 0회."
   }
  ]
 }
