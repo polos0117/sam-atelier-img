@@ -145,9 +145,13 @@
    "claimed_at": "2026-11-30T13:46:57.888Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
-   "phase": "world_generation",
+   "phase": "awaiting_world_selection",
    "style": "kr_drawn_rim_dewy_r2",
-   "note": "18 candidates; selection required before casual generation. Native Git HTTPS push unavailable; authenticated connector used for state commit."
+   "note": "18 world candidates completed. Each 1024x1536. No regeneration. Awaiting samguk/fantasy/mecha selection 1–6; no casual generated and no candidate registered. Original prompt bundle and WebP candidates archived. GPT pair checker sole EYE SPACING choice conflict retained and documented.",
+   "candidate_count": 18,
+   "selection_sheet_library_file_id": "libfile_a0bad3c4fedc8191ab0b5921b5c0fbb1",
+   "candidates_library_file_id": "libfile_73a691d8ae4881918143b920d7fe55b9",
+   "workspace": "/workspace/scratch/64d95f91c141"
   }
  ]
 }
