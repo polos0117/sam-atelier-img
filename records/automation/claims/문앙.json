@@ -300,7 +300,20 @@
     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "checkpoint": {
+    "stage": "awaiting_world_selection",
+    "style": "kr_drawn_rim_dewy_r2",
+    "world_counts": {
+     "samguk": 6,
+     "fantasy": 6,
+     "mecha": 6
+    },
+    "sheet_library_file_id": "libfile_09807190cba881919da95fbccfd904a5",
+    "source_bundle_library_file_id": "libfile_9d376f152e48819193709936d52d89c5",
+    "note": "18 original world candidates preserved. Each generated once with prompt-pack exact text via image_gen. No regeneration. User selection required before casual generation. Git CLI push authentication unavailable; claim and checkpoint committed through GitHub connector. Final image and dex registration pending selection."
+   }
   }
  ]
 }
+
