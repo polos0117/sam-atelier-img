@@ -121,7 +121,7 @@
   {
    "key": "감녕",
    "execution": "sam-ganning-248ae3",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T21:24:21.460Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-11-30",
@@ -153,7 +153,20 @@
     "감녕_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "감녕_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "감녕_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-11-30T23:36:59.459Z",
+   "done_by": "sam-ganning-248ae3",
+   "selection": {
+    "samguk": 4,
+    "fantasy": 4,
+    "mecha": 4
+   },
+   "image_commit": "43009e5e5aaac2f84745e63ae2eb0fc15445d58b",
+   "code_commit": "b56a4b55cb29404d930225da2a2ea7be243cf71e",
+   "published_images": 30,
+   "thumbnail_count": 30,
+   "registration_run": 46537509740,
+   "note": "All 30 images and 33 records verified by Git blob hashes. Thumbnail and registration workflows succeeded. All three worlds selected candidate 4 (ours2); original successful images retained."
   }
  ]
 }
