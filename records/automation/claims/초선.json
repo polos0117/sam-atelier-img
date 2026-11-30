@@ -141,13 +141,13 @@
   {
    "key": "초선",
    "execution": "diaochan-64d95f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T13:46:57.888Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
-   "phase": "awaiting_automatic_registration",
+   "phase": "registered",
    "style": "kr_drawn_rim_dewy_r2",
-   "note": "30 images and 33 records/plans committed by fast-forward update. All 63 Git blobs verified equal to local files. Eight casual cuts per world plus own 90; no within-batch cross-world scene clashes. One unnecessary mecha 5 redo due to misread colleague hand; original retained, both PNGs and reason archived. Samguk 4 safety failure retried unchanged once; samguk 8 transient reference transport failure retried unchanged.",
+   "note": "Completed selection 2/6/2 and final 30 images. One unnecessary mecha 5 redo due to misreading the explicitly requested colleague hand; original retained and both PNGs plus full reason archived. Samguk 4 safety rejection and samguk 8 reference transport error each retried with unchanged prompt.",
    "candidate_count": 18,
    "selection_sheet_library_file_id": "libfile_a0bad3c4fedc8191ab0b5921b5c0fbb1",
    "candidates_library_file_id": "libfile_73a691d8ae4881918143b920d7fe55b9",
@@ -160,7 +160,12 @@
    "image_commit": "ef12dd0e1e6efc6a0e51db1dc9781fe53a2cc3c9",
    "total_images": 30,
    "complete_sheet_library_file_id": "libfile_9fc80c0e97588191bf0a3ca472fe1b44",
-   "complete_archive_library_file_id": "libfile_106b6ffc66388191a9bd5192d2774129"
+   "complete_archive_library_file_id": "libfile_106b6ffc66388191a9bd5192d2774129",
+   "done_at": "2026-11-30T14:31:22.800Z",
+   "done_by": "diaochan-64d95f",
+   "code_commit": "9aea5839b0efe299e195977020de188e8a647470",
+   "registration_commit": "9aea5839b0efe299e195977020de188e8a647470",
+   "verification": "Both thumbnail workflow 46438727426 and registration workflow 46438880842 succeeded. 30 thumbnails present. data/img.json has 1 world + 8 casual + own 90 per world, all 30 where=3. New-batch casual checks passed; zero cross-world scene overlaps; code data never manually edited."
   }
  ]
 }
