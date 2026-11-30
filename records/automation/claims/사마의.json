@@ -58,6 +58,13 @@
     "mecha"
    ],
    "registration_commit": "fb9b71cadf4d43a59893c82bce80f62492096f1e"
+  },
+  {
+   "key": "사마의",
+   "execution": "sam-simayi-7fcd3f",
+   "status": "working",
+   "claimed_at": "2026-11-30T12:20:37.937Z",
+   "scope": "kr_drawn_rim_dewy_r2 world selection"
   }
  ]
 }
