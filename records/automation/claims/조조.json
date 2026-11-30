@@ -355,7 +355,7 @@
   {
    "key": "조조",
    "execution": "sam-caocao-r2-20261130",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T07:22:43.501Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -634,7 +634,9 @@
     "thumbnail_run": 46380157617,
     "registration_run": 46380196291,
     "result": "success"
-   }
+   },
+   "done_at": "2026-11-30T08:21:38.166Z",
+   "done_by": "sam-caocao-r2-20261130"
   }
  ]
 }
