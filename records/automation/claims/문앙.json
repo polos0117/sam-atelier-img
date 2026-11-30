@@ -302,7 +302,7 @@
     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "checkpoint": {
-    "stage": "awaiting_world_selection",
+    "stage": "awaiting_registration",
     "style": "kr_drawn_rim_dewy_r2",
     "world_counts": {
      "samguk": 6,
@@ -311,8 +311,19 @@
     },
     "sheet_library_file_id": "libfile_09807190cba881919da95fbccfd904a5",
     "source_bundle_library_file_id": "libfile_9d376f152e48819193709936d52d89c5",
-    "note": "18 original world candidates preserved. Each generated once with prompt-pack exact text via image_gen. No regeneration. User selection required before casual generation. Git CLI push authentication unavailable; claim and checkpoint committed through GitHub connector. Final image and dex registration pending selection."
-   }
+    "note": "All 30 images and 33 records/plans published in sam-atelier-img-4; all 63 remote Git hashes verified. All 30 thumbnails including casual90 for each world verified. No moderation retries or image regeneration. Registration workflow running. Normal fast-forward GitHub ref update used because git CLI push lacks credentials.",
+    "final_sheet_library_file_id": "libfile_b51aafeeb0408191b166d4b08415d4c6",
+    "image_commit": "acf8efe9d605a053b95e28bef00bbf5aa9648a23",
+    "thumbnail_commit": "faf05a643ae5a822a5bf0440e0cc3e4fb8fec14a",
+    "registration_workflow_run": 46423862884
+   },
+   "selection": {
+    "samguk": 1,
+    "fantasy": 5,
+    "mecha": 2,
+    "user": "1,5,2"
+   },
+   "phase": "awaiting_registration"
   }
  ]
 }
