@@ -74,6 +74,15 @@
    "image_commit": "d6bab5f8a517684b5978d75f1731bce9e009c00a",
    "registration_commit": "bc48b94",
    "verification": "3 casual90 images registered in data/img.json; 1024x1536 dimensions, ref and prompt hashes checked; no exposure censorship regeneration."
+  },
+  {
+   "key": "여포",
+   "execution": "sam-lvbu-20261201-09b054",
+   "status": "working",
+   "claimed_at": "2026-11-30T22:51:32.689Z",
+   "date_kst": "2026-12-01",
+   "phase": "world_selection",
+   "style": "kr_drawn_rim_dewy_r2"
   }
  ]
 }
