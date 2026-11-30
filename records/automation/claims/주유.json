@@ -78,7 +78,7 @@
   {
    "key": "주유",
    "execution": "sam-zhouyu-20261130",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-11-30T13:14:12.381Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -110,6 +110,17 @@
     "주유_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "주유_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "주유_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ],
+   "reason": "fantasy-casual6 generated and displayed but original file was not saved; no output_hint. Other 29 images published.",
+   "selection": {
+    "samguk": 2,
+    "fantasy": 2,
+    "mecha": 1
+   },
+   "image_commit": "48d8a340ba73f63f5713282e479b1e33adcf96a7",
+   "completed_files": 29,
+   "remaining": [
+    "주유_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp"
    ]
   }
  ]
