@@ -357,7 +357,28 @@
     "유비_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "유비_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "유비_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "candidates": 18,
+   "style": "kr_drawn_rim_dewy_r2",
+   "workspace": "/workspace/scratch/51a458a4454a",
+   "selection_sheet_library_file_id": "libfile_3dc1095a958881919e8f355c82699411",
+   "candidates_archive_library_file_id": "libfile_a8a5ed08ed60819181d28af81a383976",
+   "selection_numbering": {
+    "1": "ours1",
+    "2": "ours1",
+    "3": "ours2",
+    "4": "ours2",
+    "5": "gpt1",
+    "6": "gpt2"
+   },
+   "validation": {
+    "image_count": 18,
+    "dimensions": "all 1024x1536",
+    "generated_image_regenerations": 0,
+    "prompt_fill": "six individual checks passed; EYE SPACING list contains only wide-set eyes for both GPT designs"
+   },
+   "note": "All 18 returned images preserved. User selection required before casual generation and image registration. Full original PNGs and exact prompt pack saved in candidate archive. Shell push authentication unavailable; claim checkpoint committed via connected GitHub."
   }
  ]
 }
