@@ -116,7 +116,7 @@
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "generating_casuals",
    "world_candidates": 18,
    "candidate_layout": {
     "rows": [
@@ -145,7 +145,17 @@
    "selection_source_library_file_id": "libfile_5a40e5d7bc488191b2f363755e834af1",
    "workspace": "/workspace/scratch/d78a3d372de3",
    "source_code_commit": "86ed9d4",
-   "note": "No candidate has been registered. Await one user selection per world before off-duty generation and final image registration. Existing images preserved."
+   "note": "User selected 2,2,2. Generate 8 planned casuals and own cut 90 per world, then register 30 final images.",
+   "selected_candidates": {
+    "samguk": 2,
+    "fantasy": 2,
+    "mecha": 2
+   },
+   "selected_variants": {
+    "samguk": "ours1",
+    "fantasy": "ours1",
+    "mecha": "ours1"
+   }
   }
  ]
 }
