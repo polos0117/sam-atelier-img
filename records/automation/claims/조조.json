@@ -388,7 +388,7 @@
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "조조_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "generating_casuals",
    "style": "kr_drawn_rim_dewy_r2",
    "candidate_count": 18,
    "workspace": "/workspace/scratch/8b81b2eae072/cao-cao",
@@ -612,7 +612,14 @@
      }
     }
    ],
-   "note": "세계별 6장·총18장 생성 완료. 시트 검수 및 원본·생성기 지시문·QA 보존. 각 세계 선택 후 일상8+전용90 생성 및 sam-atelier-img-4 등록. 재생성 0회."
+   "note": "세계별 6장·총18장 생성 완료. 시트 검수 및 원본·생성기 지시문·QA 보존. 각 세계 선택 후 일상8+전용90 생성 및 sam-atelier-img-4 등록. 재생성 0회.",
+   "selection_user": "2,2,1",
+   "selected": {
+    "samguk": 2,
+    "fantasy": 2,
+    "mecha": 1
+   },
+   "casuals_planned": 27
   }
  ]
 }
