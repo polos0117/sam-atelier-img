@@ -325,7 +325,7 @@
   {
    "key": "유비",
    "execution": "sam-liubei-20261130-51a458a",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T11:00:02.448Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -358,7 +358,7 @@
     "유비_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "유비_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "complete",
    "candidates": 18,
    "style": "kr_drawn_rim_dewy_r2",
    "workspace": "/workspace/scratch/51a458a4454a",
@@ -373,12 +373,36 @@
     "6": "gpt2"
    },
    "validation": {
-    "image_count": 18,
-    "dimensions": "all 1024x1536",
-    "generated_image_regenerations": 0,
-    "prompt_fill": "six individual checks passed; EYE SPACING list contains only wide-set eyes for both GPT designs"
+    "blob_mismatches": 0,
+    "thumbnails": 30,
+    "registered_count": 30,
+    "where": 3,
+    "thumbnail_workflow": "success",
+    "registration_workflow": "success",
+    "image_pages": "success",
+    "code_pages": "success",
+    "regenerations": 0,
+    "plans": "all three passed; own90 shared market-family alert retained per own-cut design"
    },
-   "note": "All 18 returned images preserved. User selection required before casual generation and image registration. Full original PNGs and exact prompt pack saved in candidate archive. Shell push authentication unavailable; claim checkpoint committed via connected GitHub."
+   "note": "Selected 1,1,5. Thirty images registered; QA deviations, including off-duty cosplay swords and unusual plank-road leg posture, preserved in records. No returned image regenerated. Main updated without force; data/img.json and thumbnails changed only by automation.",
+   "done_at": "2026-11-30T11:55:16.819Z",
+   "done_by": "sam-liubei-20261130-51a458a",
+   "selected_candidates": {
+    "samguk": 1,
+    "fantasy": 1,
+    "mecha": 5
+   },
+   "selection_approval": "1,1,5",
+   "image_commit": "b86bf4039426fb8d4521feadf49787d73de0906f",
+   "code_commit": "be84b22fd9456e7a528b8360dc30d8d06f6dde52",
+   "completion_sheet_library_file_id": "libfile_6da46520567481919fe54be5046a6773",
+   "completion_archive_library_file_id": "libfile_b108e282a1c081918016f001d1294a8e",
+   "registered": {
+    "world": 3,
+    "casual": 24,
+    "own90": 3,
+    "total": 30
+   }
   }
  ]
 }
