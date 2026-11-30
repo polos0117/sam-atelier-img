@@ -268,7 +268,7 @@
   {
    "key": "문앙",
    "execution": "sam-wenyang-20261130-d782",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T11:47:50.610Z",
    "date_kst": "2026-11-30",
    "date_utc": "2026-11-30",
@@ -302,7 +302,7 @@
     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "checkpoint": {
-    "stage": "awaiting_registration",
+    "stage": "complete",
     "style": "kr_drawn_rim_dewy_r2",
     "world_counts": {
      "samguk": 6,
@@ -323,7 +323,49 @@
     "mecha": 2,
     "user": "1,5,2"
    },
-   "phase": "awaiting_registration"
+   "phase": "complete",
+   "done_at": "2026-11-30T13:03:58.939232+00:00",
+   "done_by": "sam-wenyang-20261130-d782",
+   "completion": {
+    "registered_files": [
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+     "문앙_samguk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+     "문앙_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
+     "문앙_mecha_kr_drawn_rim_dewy_r2_f_casual90.webp"
+    ],
+    "image_commit": "acf8efe9d605a053b95e28bef00bbf5aa9648a23",
+    "thumbnail_commit": "faf05a643ae5a822a5bf0440e0cc3e4fb8fec14a",
+    "registration_commit": "696007196328fcbfdd6f91bc7feafc655a6f720d",
+    "registration_workflow_run": 46423862884,
+    "sheet_library_file_id": "libfile_b51aafeeb0408191b166d4b08415d4c6",
+    "note": "Selected 1,5,2. 30 images + 33 generation records/plans published; all 63 remote hashes verified. Thumbnail workflow and registration workflow successful. Registered 3 worlds + 27 casual images, including casual90 in every world, all 30 thumbnails present. No image regeneration or moderation retries. data/img.json and thumbnails updated only by automation. CLI push credentials unavailable; connected GitHub non-force fast-forward update preserved main history. Prior artwork preserved."
+   }
   }
  ]
 }
