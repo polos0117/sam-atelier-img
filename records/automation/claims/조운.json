@@ -93,12 +93,12 @@
   {
    "key": "조운",
    "execution": "sam-zhaoyun-20261201",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T21:10:00.625Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-11-30",
    "scope": "18 world selection images; wait for user selection before casual generation and publication",
-   "phase": "generating_casual",
+   "phase": "complete",
    "selection_sheet_library_file_id": "libfile_76589b6d303c8191a60a24ab03acd51f",
    "selection_sheet": "zhaoyun-world-selection-sheet.jpg",
    "workspace": "/workspace/scratch/0aa972f35b23",
@@ -115,7 +115,12 @@
     "fantasy": 2,
     "mecha": 2
    },
-   "selection_at": "2026-11-30T21:26:41.641Z"
+   "selection_at": "2026-11-30T21:26:41.641Z",
+   "done_at": "2026-11-30T21:46:28.524Z",
+   "done_by": "sam-zhaoyun-20261201",
+   "result_sheet_library_file_id": "libfile_79c36fac32cc8191a3ed7259af3ab746",
+   "publication_commit": "ed93acd293d383eadf819032ccc8e97521562a43",
+   "verification": "30 images and 33 records/plans matched remote Git blob hashes. Thumbnail workflow succeeded; all 30 thumbnails present. Registration workflow 46519287745 succeeded; atlas contains 3 worlds plus 27 casual images including all 3 own-cut 90 files. Previous styles unchanged. Three planner checks passed. Checker shared-base warning for own cuts reviewed: actual fantasy treasury and mecha cash-transfer dock differ. No generated image regenerated."
   }
  ]
 }
