@@ -619,7 +619,7 @@
     "장료_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "selection": {
-    "status": "awaiting_user",
+    "status": "selected",
     "style": "kr_drawn_rim_dewy_r2",
     "candidates": [
      {
@@ -957,7 +957,13 @@
     ],
     "sheet_path": "/workspace/scratch/8e39f205c117/output/zhangliao-world-selection-sheet.jpg",
     "instructions": "삼국시대, 판타지, 메카 순서로 1~5 선택. 선택 전 일상컷 생성과 세계 이미지 등록 보류. 생성된 이미지 노출을 이유로 임의 재생성하지 않음.",
-    "sheet_library_id": "libfile_afe5f32af38c8191acdf45af9f12d21a"
+    "sheet_library_id": "libfile_afe5f32af38c8191acdf45af9f12d21a",
+    "chosen": {
+     "samguk": 1,
+     "fantasy": 2,
+     "mecha": 2
+    },
+    "user_message": "1,2,2"
    }
   }
  ]
