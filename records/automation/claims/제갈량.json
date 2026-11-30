@@ -155,7 +155,7 @@
     {
       "key": "제갈량",
       "execution": "sam-zhuge-d7c367-20261130",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-11-30T12:48:49.328Z",
       "scope": "kr_drawn_rim_dewy_r2 world selection then casual",
       "missing": [
@@ -186,7 +186,21 @@
         "제갈량_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
         "제갈량_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
         "제갈량_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-      ]
+      ],
+      "done_at": "2026-11-30T13:56:27.854Z",
+      "done_by": "sam-zhuge-d7c367-20261130",
+      "selection": {
+        "samguk": 4,
+        "fantasy": 1,
+        "mecha": 4
+      },
+      "image_commit": "1ac551a0b1d00e6571199ca0400906f3c8f12d37",
+      "registration_commit": "7de48a09fad3ea02bd1c2b4bdb26fb8c24b5aa1a",
+      "registered_images": 30,
+      "thumbnails_verified": 30,
+      "selection_sheet": "libfile_718995efc3cc8191b032c3f3a32fbd93",
+      "archive": "libfile_e18d11221c388191b1048c28260e0bae",
+      "qa_note": "메카 일상2번은 추가 인물이 표현된 결과를 검수 실패로 기록하고 원본 유지. 메카 일상8번만 손·팔 3개 오류로 동일 지시문 1회 재생성했고 초기 원본과 사유 보존."
     }
   ]
 }
