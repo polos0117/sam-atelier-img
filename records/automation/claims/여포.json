@@ -81,7 +81,7 @@
    "status": "working",
    "claimed_at": "2026-11-30T22:51:32.689Z",
    "date_kst": "2026-12-01",
-   "phase": "generating_casual",
+   "phase": "awaiting_registration",
    "style": "kr_drawn_rim_dewy_r2",
    "selection_sheet": "libfile_0f738dad9ca881918f3d58fc471db43f",
    "source_bundle": "libfile_c20fd9f3aa2c8191b97cc3120233372d",
@@ -101,7 +101,16 @@
     "mecha": 1
    },
    "expected_images": 30,
-   "plan_commit": "3098b50e89c43c9cf05b914191b480d99c6e404b"
+   "plan_commit": "3098b50e89c43c9cf05b914191b480d99c6e404b",
+   "image_count": 30,
+   "image_commit": "a26404539a1d8c09c0f5ddf82267bdd931a33244",
+   "thumbnail_commit": "17dbcfbed85980ffadd7dfaee5019d9d7ea3f366",
+   "thumbnail_count": 30,
+   "final_sheet": "libfile_d18b5d9600048191897cc38ddeac1e02",
+   "final_bundle": "libfile_080f843d25d48191b7caba781e381095",
+   "invalid_input_calls": 3,
+   "correction": "Own-cut missing pack-file calls excluded; correct planner prompts generated once each. Invalid originals preserved.",
+   "registration_run": 46538331599
   }
  ]
 }
