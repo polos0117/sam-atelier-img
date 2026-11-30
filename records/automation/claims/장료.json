@@ -581,6 +581,43 @@
    "done_at": "2026-11-13T05:30:07.023481+00:00",
    "done_by": "sam-own-five-713ea4",
    "verification": "All 3 casual90 images registered in data/img.json; size and prompt hashes verified."
+  },
+  {
+   "key": "장료",
+   "execution": "sam-zhangliao-8e39f205",
+   "status": "working",
+   "claimed_at": "2026-11-30T14:17:11.113Z",
+   "date_kst": "2026-11-30",
+   "date_utc": "2026-11-30",
+   "missing": [
+    "장료_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장료_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장료_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장료_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
