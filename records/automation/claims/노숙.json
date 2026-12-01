@@ -113,7 +113,7 @@
    "claimed_at": "2026-12-01T20:42:39.942Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
-   "stage": "generating_casual",
+   "stage": "awaiting_automatic_registration",
    "reason": "사용자 2,2,2 선택. 원본 고정, 일상 8+전용90 세계별 생성 중",
    "candidate_count": 18,
    "checkpoint": {
@@ -121,9 +121,11 @@
     "originals_and_prompts": "libfile_fa4ee6067aa881919189bd932fd9315c"
    },
    "qa": {
-    "dimensions": "18 images, all 1024x1536",
-    "notes": "원본 유지. 일부 지도는 지팡이형 장비로 표현됨. 일부 의상 실루엣/체형이 설계와 다르게 표현됨. 삼국시대 3번 지도에 추가 한자, 6번 배경에 별도 지팡이 소품. 재생성 없음.",
-    "prompt_fill_check": "all six GPT designs passed world-fill-check"
+    "dimensions": "30 standard-size images",
+    "plan_check": "all three worlds passed",
+    "scene_deviations": 15,
+    "regenerations": 0,
+    "notes": "World-specific pottery-restorer own cuts use matching place keys; checker reports cross-world own90 place repetition as advisory."
    },
    "selection": {
     "samguk": 2,
@@ -136,7 +138,11 @@
     "expected_total": 30
    },
    "planned_casual": 27,
-   "planned_daily": 27
+   "planned_daily": 27,
+   "image_commit": "eeb8e4135e6634c9ac4d5682b02e7cddd238c6ec",
+   "completed_count": 30,
+   "final_sheet": "libfile_17a3072736f48191b0da715ec76ee492",
+   "final_archive": "libfile_65f4544fad80819193e10da388ca6d50"
   }
  ]
 }
