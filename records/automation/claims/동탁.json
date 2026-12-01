@@ -83,7 +83,7 @@
   {
    "key": "동탁",
    "execution": "dongzhuo-d78a3d-20261201",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-11-30T23:14:47.482737+00:00",
    "date_kst": "2026-12-01",
    "date_utc": "2026-11-30",
@@ -116,7 +116,7 @@
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "동탁_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "generating_casuals",
+   "phase": "complete",
    "world_candidates": 18,
    "candidate_layout": {
     "rows": [
@@ -145,7 +145,7 @@
    "selection_source_library_file_id": "libfile_5a40e5d7bc488191b2f363755e834af1",
    "workspace": "/workspace/scratch/d78a3d372de3",
    "source_code_commit": "86ed9d4",
-   "note": "User selected 2,2,2. Generate 8 planned casuals and own cut 90 per world, then register 30 final images.",
+   "note": "User selected 2,2,2. Completed 30 images, verified 30 remote image hashes, 30 generated thumbnails, and 30 auto-registered catalog files in shard 3. Existing images preserved; no exposure-censorship regeneration or force update.",
    "selected_candidates": {
     "samguk": 2,
     "fantasy": 2,
@@ -155,7 +155,18 @@
     "samguk": "ours1",
     "fantasy": "ours1",
     "mecha": "ours1"
-   }
+   },
+   "done_at": "2026-12-01T00:05:37.831298+00:00",
+   "done_by": "dongzhuo-d78a3d-20261201",
+   "remaining": [],
+   "completed_images": 30,
+   "image_commit": "a6c7e5dd6e9c37f3576328102ecfb7101ef2504b",
+   "catalog_commit": "4ed4d7cf8bf503093b1805fb0f55ad5dd8a1b396",
+   "thumbnail_commit": "b98a8b82c6e6d8538d8e95710f979046a6be3d7f",
+   "registration_workflow": 46541647956,
+   "thumbnail_workflow": 46541480364,
+   "final_sheet_library_file_id": "libfile_2132935e6f00819198df94816f70498a",
+   "final_zip_library_file_id": "libfile_774b9a7a079c81918839255bb1f47b4e"
   }
  ]
 }
