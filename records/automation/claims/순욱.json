@@ -135,13 +135,42 @@
    "execution": "sam-xunyu-20261201",
    "status": "working",
    "claimed_at": "2026-12-01T11:39:00.784Z",
-   "date_kst": "2026-12-02",
-   "stage": "world-selection",
+   "date_kst": "2026-12-01",
+   "stage": "awaiting_world_selection",
    "missing": [
-    "samguk",
-    "fantasy",
-    "mecha"
-   ]
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ],
+   "date_utc": "2026-12-01",
+   "world_candidates": 18,
+   "selection_sheet_library_file_id": "libfile_d66112229d508191a8bf2a20dbf5ef79",
+   "checkpoint_library_file_id": "libfile_0d6f1bff446081918cf50e694f24dd2d",
+   "workspace": "/workspace/scratch/fe1617d2931f"
   }
  ]
 }
