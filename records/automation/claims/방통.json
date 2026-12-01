@@ -122,7 +122,7 @@
    "status": "working",
    "claimed_at": "2026-12-01T20:59:00Z",
    "style": "kr_drawn_rim_dewy_r2",
-   "phase": "casual_generation",
+   "phase": "awaiting_registration",
    "candidates": 18,
    "worlds": [
     "samguk",
@@ -149,7 +149,12 @@
     "mecha": 3
    },
    "image_worktree": "/workspace/scratch/807624d3fb14/sam-atelier-img-4",
-   "planned_casuals": 27
+   "planned_casuals": 27,
+   "image_commit": "7ebb8408479fd9b4697691ab71ada82e42a9952d",
+   "final_image_count": 30,
+   "final_sheet_library_id": "libfile_25470fa10260819187fa5e470a34aa93",
+   "final_archive_library_id": "libfile_d390e7ba916c8191be518a3dff3397ed",
+   "regeneration_count": 0
   }
  ]
 }
