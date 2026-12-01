@@ -213,7 +213,23 @@
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "style": "kr_drawn_rim_dewy_r2",
+   "world_candidates": {
+    "count": 18,
+    "per_world": 6,
+    "numbering": {
+     "5": "gpt1",
+     "6": "gpt2",
+     "1-2": "ours1",
+     "3-4": "ours2"
+    },
+    "sheet_library_file_id": "libfile_c3feba207cb88191849e2bddb3991a7b",
+    "archive_library_file_id": "libfile_1bfe7630b0f881919a73ef9c0e727108",
+    "workspace": "/workspace/scratch/9bf448fef50a",
+    "exposure_regeneration": false
+   }
   }
  ]
 }
