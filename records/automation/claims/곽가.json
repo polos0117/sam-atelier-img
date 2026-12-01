@@ -181,7 +181,23 @@
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "stage": "awaiting_world_selection",
+   "world_variants": 18,
+   "regenerations": 0,
+   "sheet_library_file_id": "libfile_614e9290e8bc8191ad7067d26d4ea38d",
+   "source_library_file_id": "libfile_7ca45542bf34819186bd3eff987798df",
+   "work_dir": "/workspace/scratch/831aa410b51b",
+   "qa": {
+    "dimensions": "18 images verified 1024x1536",
+    "anatomy": "No obvious extra or missing limbs in contact-sheet visual review; detailed finger review remains for selected images.",
+    "observations": [
+     "All three worlds represented, one female figure per image, full figures within portrait frames.",
+     "Some fantasy costumes render laced bodices despite no-corset instruction; preserved for user choice.",
+     "Mecha 2-4 plates open more of neckline or shoulders than strict only-midriff-and-upper-thigh exposure instruction; preserved.",
+     "No generated image regenerated; awaiting one selection per world."
+    ]
+   }
   }
  ]
 }
