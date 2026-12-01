@@ -207,7 +207,7 @@
    "claimed_at": "2026-12-01T21:09:26.111Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
-   "phase": "world_candidates",
+   "phase": "awaiting_world_selection",
    "workspace": "/workspace/scratch/725daf1ecf1c",
    "missing": [
     "장각_samguk_kr_drawn_rim_dewy_r2_f.webp",
@@ -237,7 +237,20 @@
     "장각_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "장각_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장각_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "world_selection": {
+    "sheet": "libfile_a3dc971d94ec8191aa6441070584dc74",
+    "archive": "libfile_24a24cd714e88191a1757a6e2a20984d",
+    "candidate_count": 18,
+    "workspace": "/workspace/scratch/725daf1ecf1c",
+    "manifest": "zhangjiao/manifest.json",
+    "numbering": "1,2 ours1; 3,4 ours2; 5 gpt1; 6 gpt2",
+    "world_order": [
+     "samguk",
+     "fantasy",
+     "mecha"
+    ]
+   }
   }
  ]
 }
