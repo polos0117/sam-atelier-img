@@ -115,6 +115,14 @@
     "count": 27,
     "regeneration_count": 0
    }
+  },
+  {
+   "key": "방통",
+   "execution": "pangtong-807624",
+   "status": "working",
+   "claimed_at": "2026-12-01T12:01:55.951Z",
+   "style": "kr_drawn_rim_dewy_r2",
+   "phase": "world_candidates"
   }
  ]
 }
