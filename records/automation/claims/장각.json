@@ -203,11 +203,11 @@
   {
    "key": "장각",
    "execution": "sam-zhangjiao-725d",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T21:09:26.111Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
-   "phase": "casual_generation",
+   "phase": "complete",
    "workspace": "/workspace/scratch/725daf1ecf1c",
    "missing": [
     "장각_samguk_kr_drawn_rim_dewy_r2_f.webp",
@@ -255,6 +255,19 @@
     "samguk": 2,
     "fantasy": 1,
     "mecha": 1
+   },
+   "done_at": "2026-12-01T23:50:00.210Z",
+   "done_by": "sam-zhangjiao-725d",
+   "completion": {
+    "count": 30,
+    "image_commit": "cd6c48bf17e79c3f2b8a7477265325403a310570",
+    "thumb_commit": "1d088511d37b47ef26a8a71cab7bd52bab492bcc",
+    "registration_commit": "0b1f3a0",
+    "registration_run": 46772696533,
+    "sheet": "libfile_a71077a907f081918f751eed2f93cd67",
+    "archive": "libfile_93c527ee17e48191b3c922dfad11841c",
+    "checks": "30/30 registry entries; where=3 all; automated thumbnails 30/30; three world plans pass; zero cross-world planned scene duplicates; 30 distinct sources; no exposure-based regeneration",
+    "notes": "Deviations retained in QA. Mecha casual2 contains a second prominent woman; mecha casual1 hairstyle length changed; several backgrounds, poses and wardrobe details diverge."
    }
   }
  ]
