@@ -194,7 +194,7 @@
       "status": "working",
       "claimed_at": "2026-12-01T12:21:30.530Z",
       "style": "kr_drawn_rim_dewy_r2",
-      "phase": "casual_generation",
+      "phase": "awaiting_registration",
       "workspace": "/workspace/scratch/93c9a97cfe46",
       "prompt_pack": "/workspace/scratch/93c9a97cfe46/pack",
       "world_candidates": 18,
@@ -213,7 +213,47 @@
         "mecha": 2
       },
       "casual_count": 27,
-      "selection_received_at": "2026-12-01T12:53:00.291Z"
+      "selection_received_at": "2026-12-01T12:53:00.291Z",
+      "image_commit": "8c695696d5a594045dbc38f05c8c3daeccbdfaa1",
+      "completion_sheet": "libfile_97738568dba88191ba0c07a0a7c766e8",
+      "counts": {
+        "world": 3,
+        "casual": 24,
+        "own": 3,
+        "total": 30
+      },
+      "completed_files": [
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+        "육손_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+        "육손_samguk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
+        "육손_mecha_kr_drawn_rim_dewy_r2_f_casual90.webp"
+      ]
     }
   ]
 }
