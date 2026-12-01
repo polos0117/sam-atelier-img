@@ -141,7 +141,7 @@
   {
    "key": "태사자",
    "execution": "sam-taishici-07a82",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T13:59:09.823Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -173,7 +173,29 @@
     "태사자_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "태사자_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "태사자_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-01T15:14:07.524Z",
+   "done_by": "sam-taishici-07a82",
+   "selected": {
+    "samguk": 3,
+    "fantasy": 3,
+    "mecha": 6
+   },
+   "completed_images": 30,
+   "generated_image_regenerations": 0,
+   "image_commit": "313d91c830fc405bbc414062a3d88c74261a553d",
+   "code_commit": "1d95799b75b188e69e63a4da7e9d3e648909ecf3",
+   "validation": {
+    "registered_images": 30,
+    "casual_index_rows": 27,
+    "automatic_thumbnails": 30,
+    "thumb_workflow": 46675327974,
+    "register_workflow": 46675663101,
+    "source_hashes_verified": 63,
+    "casual_check_exit": 0,
+    "own90_notice": "same-job own cuts share nation_square/everyday; three world presets differ"
+   },
+   "qa_deviations": 20
   }
  ]
 }
