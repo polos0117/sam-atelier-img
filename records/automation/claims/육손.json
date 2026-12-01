@@ -194,11 +194,14 @@
       "status": "working",
       "claimed_at": "2026-12-01T12:21:30.530Z",
       "style": "kr_drawn_rim_dewy_r2",
-      "phase": "world_candidates",
+      "phase": "awaiting_world_selection",
       "workspace": "/workspace/scratch/93c9a97cfe46",
       "prompt_pack": "/workspace/scratch/93c9a97cfe46/pack",
       "world_candidates": 18,
-      "note": "No exposure-based regeneration. Await world selection before casual generation."
+      "note": "No exposure-based regeneration. Await world selection before casual generation.",
+      "selection_sheet": "libfile_389faf49891881918683877e813e4642",
+      "candidate_archive": "libfile_256116597a5481919c2e38ca5d2c6444",
+      "prompt_qa": "GPT 5/6 prompts have overlapping face detail fields and SUMMARY/parse validation failures; preserved all generated outputs without regeneration; see prompt-qa.json in archive."
     }
   ]
 }
