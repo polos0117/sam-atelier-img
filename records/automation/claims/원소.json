@@ -214,7 +214,7 @@
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "casual_generation",
    "style": "kr_drawn_rim_dewy_r2",
    "world_candidates": {
     "count": 18,
@@ -229,7 +229,13 @@
     "archive_library_file_id": "libfile_1bfe7630b0f881919a73ef9c0e727108",
     "workspace": "/workspace/scratch/9bf448fef50a",
     "exposure_regeneration": false
-   }
+   },
+   "selection": {
+    "samguk": 5,
+    "fantasy": 1,
+    "mecha": 2
+   },
+   "approval": "5,1,2"
   }
  ]
 }
