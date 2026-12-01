@@ -122,7 +122,7 @@
    "status": "working",
    "claimed_at": "2026-12-01T20:59:00Z",
    "style": "kr_drawn_rim_dewy_r2",
-   "phase": "awaiting_world_selection",
+   "phase": "casual_generation",
    "candidates": 18,
    "worlds": [
     "samguk",
@@ -132,7 +132,7 @@
    "selection_sheet_library_id": "libfile_16fbea40a798819197643addab674f46",
    "selection_archive_library_id": "libfile_99e8d7cbc1c081919bf06dde40175553",
    "workspace": "/workspace/scratch/807624d3fb14",
-   "code_worktree": "/workspace/worktrees/pangtong-807624",
+   "code_worktree": "/workspace/scratch/807624d3fb14/sam-atelier",
    "qa": {
     "anatomy": "No extra limbs observed at sheet review; fine finger details require individual review for selected images.",
     "observations": [
@@ -142,7 +142,14 @@
     ],
     "regenerations": 0
    },
-   "approval": "User approved final commit and regular push to main; selection pending before casual images and registration."
+   "approval": "User approved final commit and regular push to main; selection pending before casual images and registration.",
+   "selection": {
+    "samguk": 3,
+    "fantasy": 3,
+    "mecha": 3
+   },
+   "image_worktree": "/workspace/scratch/807624d3fb14/sam-atelier-img-4",
+   "planned_casuals": 27
   }
  ]
 }
