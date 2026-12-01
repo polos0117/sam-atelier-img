@@ -209,7 +209,14 @@
     "장합_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "장합_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장합_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "returned_image_regenerations": 0,
+   "artifacts": {
+    "sheet": "libfile_fecd70b1987c81919c5a2cb3160131ac",
+    "archive": "libfile_0f307f48f57481919ba5b6611f148ade"
+   }
   }
  ]
 }
