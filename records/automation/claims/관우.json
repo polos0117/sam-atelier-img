@@ -27,7 +27,7 @@
   {
    "key": "관우",
    "execution": "sam-guanyu-8770",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T13:29:18.925Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -59,7 +59,20 @@
     "관우_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "관우_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "관우_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-01T14:45:52.553Z",
+   "done_by": "sam-guanyu-8770",
+   "selection": {
+    "samguk": 1,
+    "fantasy": 2,
+    "mecha": 2
+   },
+   "published_images": 30,
+   "image_commit": "5c92a81b1230006824ab1d2456aaffc354e4be51",
+   "thumbnail_commit": "7ed5ac0d8d1260bd3acf7a9ba67481d446071ea2",
+   "catalog_commit": "b34ac73b93fc196f617612f808d83e20147e6892",
+   "thumbnail_run": 46669805324,
+   "registration_run": 46670229132
   }
  ]
 }
