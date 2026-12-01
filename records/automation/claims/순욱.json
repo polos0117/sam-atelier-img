@@ -129,6 +129,19 @@
    },
    "image_commit": "b4c3ed95753689b7c14f3d4e3ef849edbc671b57",
    "dex_commit": "f02d1520e7fc9e60830851a3d83ae95cc5cb2c4e"
+  },
+  {
+   "key": "순욱",
+   "execution": "sam-xunyu-20261201",
+   "status": "working",
+   "claimed_at": "2026-12-01T11:39:00.784Z",
+   "date_kst": "2026-12-02",
+   "stage": "world-selection",
+   "missing": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ]
   }
  ]
 }
