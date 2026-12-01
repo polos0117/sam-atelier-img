@@ -105,6 +105,16 @@
    "dex_commit": "c5fec5aa339dea679571b6399381253c5a4f51fd",
    "completed_count": 27,
    "reason": "세계별 1+7+전용90 등록 확인. 세계별 계획검사 통과. 옛 api25 기록과의 장면 겹침은 알림으로 보존. QA 편차 8장은 원본 유지 및 기록."
+  },
+  {
+   "key": "노숙",
+   "execution": "sam-lusu-d9c12",
+   "status": "working",
+   "claimed_at": "2026-12-01T20:42:39.942Z",
+   "date_kst": "2026-12-02",
+   "date_utc": "2026-12-02",
+   "stage": "world-candidates",
+   "reason": "사용자 요청 세계별 6안 생성 후 선택 대기"
   }
  ]
 }
