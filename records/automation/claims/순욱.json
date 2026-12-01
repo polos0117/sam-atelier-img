@@ -133,39 +133,11 @@
   {
    "key": "순욱",
    "execution": "sam-xunyu-20261201",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T11:39:00.784Z",
    "date_kst": "2026-12-01",
-   "stage": "generating_casuals",
-   "missing": [
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
-    "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
-    "순욱_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
-    "순욱_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ],
+   "stage": "complete",
+   "missing": [],
    "date_utc": "2026-12-01",
    "world_candidates": 18,
    "selection_sheet_library_file_id": "libfile_d66112229d508191a8bf2a20dbf5ef79",
@@ -182,7 +154,26 @@
      90
     ],
     "usage_source": "sam-atelier/data/casual-index.json"
-   }
+   },
+   "done_at": "2026-12-01T12:31:16.391Z",
+   "done_by": "sam-xunyu-20261201",
+   "completed_images": {
+    "world": 3,
+    "casual": 24,
+    "own": 3
+   },
+   "image_commit": "dbe3d7a3f8df8f3f5d4290c8a215f3c482fcb953",
+   "dex_commit": "56f05fca1327354120512dd143212f056b27a94f",
+   "thumbnail_count": 30,
+   "thumbnail_workflow": {
+    "id": 46645836297,
+    "conclusion": "success"
+   },
+   "registration_workflow": {
+    "id": 46646066458,
+    "conclusion": "success"
+   },
+   "result_sheet_library_file_id": "libfile_871c287e57dc8191b767618fa41ce59b"
   }
  ]
 }
