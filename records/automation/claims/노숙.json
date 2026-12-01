@@ -113,8 +113,18 @@
    "claimed_at": "2026-12-01T20:42:39.942Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
-   "stage": "world-candidates",
-   "reason": "사용자 요청 세계별 6안 생성 후 선택 대기"
+   "stage": "awaiting_world_selection",
+   "reason": "사용자 요청 세계별 6안 생성 후 선택 대기",
+   "candidate_count": 18,
+   "checkpoint": {
+    "sheet": "libfile_88e4da4a051c8191bc1febeedcb5c096",
+    "originals_and_prompts": "libfile_fa4ee6067aa881919189bd932fd9315c"
+   },
+   "qa": {
+    "dimensions": "18 images, all 1024x1536",
+    "notes": "원본 유지. 일부 지도는 지팡이형 장비로 표현됨. 일부 의상 실루엣/체형이 설계와 다르게 표현됨. 삼국시대 3번 지도에 추가 한자, 6번 배경에 별도 지팡이 소품. 재생성 없음.",
+    "prompt_fill_check": "all six GPT designs passed world-fill-check"
+   }
   }
  ]
 }
