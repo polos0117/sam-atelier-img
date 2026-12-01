@@ -109,12 +109,12 @@
   {
    "key": "노숙",
    "execution": "sam-lusu-d9c12",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T20:42:39.942Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
-   "stage": "awaiting_automatic_registration",
-   "reason": "사용자 2,2,2 선택. 원본 고정, 일상 8+전용90 세계별 생성 중",
+   "stage": "complete",
+   "reason": "선택 2,2,2 완료: 세계3+일상24+전용3, main 일반 반영 및 자동 썸네일/도감/Pages 성공 확인. 재생성 없음.",
    "candidate_count": 18,
    "checkpoint": {
     "sheet": "libfile_88e4da4a051c8191bc1febeedcb5c096",
@@ -142,7 +142,20 @@
    "image_commit": "eeb8e4135e6634c9ac4d5682b02e7cddd238c6ec",
    "completed_count": 30,
    "final_sheet": "libfile_17a3072736f48191b0da715ec76ee492",
-   "final_archive": "libfile_65f4544fad80819193e10da388ca6d50"
+   "final_archive": "libfile_65f4544fad80819193e10da388ca6d50",
+   "done_at": "2026-12-01T21:34:57.456Z",
+   "done_by": "sam-lusu-d9c12",
+   "dex_commit": "551944b5ce9d9972a36ba7b110bb74807b158c44",
+   "verification": {
+    "images_per_world": 10,
+    "casual_records": 27,
+    "thumbnails": 30,
+    "thumbnail_run": 46749094619,
+    "registration_run": 46749505508,
+    "code_pages_run": 46750271435,
+    "workflows": "success",
+    "casual_check": "all three worlds pass; own90 cross-world place key repeats advisory only"
+   }
   }
  ]
 }
