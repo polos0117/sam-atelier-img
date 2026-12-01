@@ -113,8 +113,8 @@
    "claimed_at": "2026-12-01T20:42:39.942Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
-   "stage": "casual_generation",
-   "reason": "사용자 요청 세계별 6안 생성 후 선택 대기",
+   "stage": "generating_casual",
+   "reason": "사용자 2,2,2 선택. 선택한 세계컷마다 일상8 + 전용90 제작 후 자동등록 확인.",
    "candidate_count": 18,
    "checkpoint": {
     "sheet": "libfile_88e4da4a051c8191bc1febeedcb5c096",
@@ -134,7 +134,8 @@
     "per_world": 8,
     "own_cut": 90,
     "expected_total": 30
-   }
+   },
+   "planned_casual": 27
   }
  ]
 }
