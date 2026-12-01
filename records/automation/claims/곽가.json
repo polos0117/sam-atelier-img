@@ -182,7 +182,7 @@
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "generating_casual",
    "world_variants": 18,
    "regenerations": 0,
    "sheet_library_file_id": "libfile_614e9290e8bc8191ad7067d26d4ea38d",
@@ -197,6 +197,11 @@
      "Mecha 2-4 plates open more of neckline or shoulders than strict only-midriff-and-upper-thigh exposure instruction; preserved.",
      "No generated image regenerated; awaiting one selection per world."
     ]
+   },
+   "selection": {
+    "samguk": 1,
+    "fantasy": 1,
+    "mecha": 6
    }
   }
  ]
