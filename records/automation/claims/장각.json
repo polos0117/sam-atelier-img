@@ -207,7 +207,7 @@
    "claimed_at": "2026-12-01T21:09:26.111Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
-   "phase": "awaiting_world_selection",
+   "phase": "casual_generation",
    "workspace": "/workspace/scratch/725daf1ecf1c",
    "missing": [
     "장각_samguk_kr_drawn_rim_dewy_r2_f.webp",
@@ -250,6 +250,11 @@
      "fantasy",
      "mecha"
     ]
+   },
+   "selection": {
+    "samguk": 2,
+    "fantasy": 1,
+    "mecha": 1
    }
   }
  ]
