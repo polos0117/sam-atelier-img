@@ -145,10 +145,59 @@
   {
    "key": "공손찬",
    "execution": "sam-gongsunchan-dff807",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T14:32:32.767893+00:00",
-   "phase": "world-selection",
-   "style": "kr_drawn_rim_dewy_r2"
+   "phase": "complete",
+   "style": "kr_drawn_rim_dewy_r2",
+   "done_at": "2026-12-01T15:06:05.529Z",
+   "done_by": "sam-gongsunchan-dff807",
+   "completion": {
+    "selected": {
+     "samguk": 6,
+     "fantasy": 3,
+     "mecha": 4
+    },
+    "registered_files": [
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+     "공손찬_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
+     "공손찬_mecha_kr_drawn_rim_dewy_r2_f_casual90.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+     "공손찬_samguk_kr_drawn_rim_dewy_r2_f_casual90.webp"
+    ],
+    "image_commit": "59455f8a4608352e546f3360aa1837a40a543a26",
+    "registration_commit": "696ea5ccdd6375f876123612ebd139ed3f08e754",
+    "remaining_slots": 0,
+    "thumbnails": 30,
+    "thumbnail_workflow_run": 46673646704,
+    "registration_workflow_run": 46673969889,
+    "result_sheet": "gongsunzan-complete-30-sheet.jpg",
+    "result_sheet_library_file_id": "libfile_1fa6659923688191a5b52070fee6f60c"
+   }
   }
  ]
 }
