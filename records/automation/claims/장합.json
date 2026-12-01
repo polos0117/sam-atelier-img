@@ -173,6 +173,43 @@
     "output_refusals": 4,
     "returned_image_regenerations": 0
    }
+  },
+  {
+   "key": "장합",
+   "execution": "zhanghe-ce37",
+   "status": "working",
+   "claimed_at": "2026-12-01T13:03:34.846Z",
+   "date_kst": "2026-12-01",
+   "date_utc": "2026-12-01",
+   "missing": [
+    "장합_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장합_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장합_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장합_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
