@@ -149,7 +149,7 @@
   {
    "key": "곽가",
    "execution": "sam-guojia-831aa",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T14:45:06.484Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -182,7 +182,7 @@
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "곽가_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "generating_casual",
+   "stage": "complete",
    "world_variants": 18,
    "regenerations": 0,
    "sheet_library_file_id": "libfile_614e9290e8bc8191ad7067d26d4ea38d",
@@ -202,6 +202,22 @@
     "samguk": 1,
     "fantasy": 1,
     "mecha": 6
+   },
+   "done_at": "2026-12-01T15:41:37.380Z",
+   "done_by": "sam-guojia-831aa",
+   "completion": {
+    "images": 30,
+    "world": 3,
+    "casual": 24,
+    "own": 3,
+    "image_commit": "d2e719dc15454b52ed41b4de0c2a11754a407a46",
+    "registration_commit": "beebea65535f30e97869640958e633d48cb97d57",
+    "thumbnail_commit": "22855caa5347903511786127da4b3726ac29ba29",
+    "registered": 30,
+    "thumbnails": 30,
+    "regenerated_completed_images": 0,
+    "sheet_library_file_id": "libfile_871778435c08819194487ba684f6c267",
+    "note": "All images and records committed, main updated without force; automated catalogue and thumbnail results verified. Some framing/prop differences retained in QA records."
    }
   }
  ]
