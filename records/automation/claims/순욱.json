@@ -136,7 +136,7 @@
    "status": "working",
    "claimed_at": "2026-12-01T11:39:00.784Z",
    "date_kst": "2026-12-01",
-   "stage": "awaiting_world_selection",
+   "stage": "generating_casuals",
    "missing": [
     "순욱_samguk_kr_drawn_rim_dewy_r2_f.webp",
     "순욱_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -170,7 +170,19 @@
    "world_candidates": 18,
    "selection_sheet_library_file_id": "libfile_d66112229d508191a8bf2a20dbf5ef79",
    "checkpoint_library_file_id": "libfile_0d6f1bff446081918cf50e694f24dd2d",
-   "workspace": "/workspace/scratch/fe1617d2931f"
+   "workspace": "/workspace/scratch/fe1617d2931f",
+   "selection": {
+    "samguk": 2,
+    "fantasy": 3,
+    "mecha": 2
+   },
+   "plan": {
+    "size": 8,
+    "own": [
+     90
+    ],
+    "usage_source": "sam-atelier/data/casual-index.json"
+   }
   }
  ]
 }
