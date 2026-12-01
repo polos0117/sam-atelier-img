@@ -181,7 +181,7 @@
   {
    "key": "원소",
    "execution": "sam-yuanshao-9bf448",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T12:40:03.466Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -214,7 +214,7 @@
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "원소_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "automatic_registration",
+   "phase": "complete",
    "style": "kr_drawn_rim_dewy_r2",
    "world_candidates": {
     "count": 18,
@@ -242,7 +242,31 @@
     "sheet_library_file_id": "libfile_0cb62620adf481919da48d82d5d2ecbe",
     "archive_library_file_id": "libfile_2487f625c83c8191b606ca9042a21e8b"
    },
-   "note": "Selected 5,1,2. 26 casual outputs retained. samguk-casual4 had no returned image after bold exact retry, moderate and low output moderation; one permitted planner replacement succeeded at low. Awaiting automatic thumbnails and dex verification."
+   "note": "Selected 5,1,2. 26 casual outputs retained. samguk-casual4 had no returned image after bold exact retry, moderate and low output moderation; one permitted planner replacement succeeded at low. Awaiting automatic thumbnails and dex verification.",
+   "done_at": "2026-12-01T13:40:35.949Z",
+   "done_by": "sam-yuanshao-9bf448",
+   "completion": {
+    "registered_images": 30,
+    "thumbnails": 30,
+    "live_world_counts": {
+     "samguk": 10,
+     "fantasy": 10,
+     "mecha": 10
+    },
+    "missing_after_registration": [],
+    "image_commit": "a610fcff2f1091d0e925abf43191ea0588fb2775",
+    "registration_commit": "7f13d17d8336cddf589fdbc8524d76aed219c564",
+    "thumbnail_workflow": {
+     "id": 46657543174,
+     "result": "success"
+    },
+    "registration_workflow": {
+     "id": 46657823616,
+     "result": "success"
+    },
+    "old_styles_preserved": true,
+    "force_push": false
+   }
   }
  ]
 }
