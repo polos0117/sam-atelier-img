@@ -120,9 +120,29 @@
    "key": "방통",
    "execution": "pangtong-807624",
    "status": "working",
-   "claimed_at": "2026-12-01T12:01:55.951Z",
+   "claimed_at": "2026-12-01T20:59:00Z",
    "style": "kr_drawn_rim_dewy_r2",
-   "phase": "world_candidates"
+   "phase": "awaiting_world_selection",
+   "candidates": 18,
+   "worlds": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "selection_sheet_library_id": "libfile_16fbea40a798819197643addab674f46",
+   "selection_archive_library_id": "libfile_99e8d7cbc1c081919bf06dde40175553",
+   "workspace": "/workspace/scratch/807624d3fb14",
+   "code_worktree": "/workspace/worktrees/pangtong-807624",
+   "qa": {
+    "anatomy": "No extra limbs observed at sheet review; fine finger details require individual review for selected images.",
+    "observations": [
+     "All 18 images are 1024x1536 with one adult woman and visible full figure.",
+     "Fan remains recognizable across all worlds.",
+     "Some costume silhouette and hairstyle instructions are interpreted loosely; generated candidates preserved."
+    ],
+    "regenerations": 0
+   },
+   "approval": "User approved final commit and regular push to main; selection pending before casual images and registration."
   }
  ]
 }
