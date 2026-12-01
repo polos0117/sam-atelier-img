@@ -131,7 +131,7 @@
   {
    "key": "법정",
    "execution": "fazheng-finish-a91d",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T20:26:46.580Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-01",
@@ -163,7 +163,9 @@
     "법정_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "법정_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "법정_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-01T21:06:24.917Z",
+   "done_by": "fazheng-finish-a91d"
   }
  ]
 }
