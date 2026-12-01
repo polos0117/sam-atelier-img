@@ -177,7 +177,7 @@
   {
    "key": "장합",
    "execution": "zhanghe-ce37",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T13:03:34.846Z",
    "date_kst": "2026-12-01",
    "date_utc": "2026-12-01",
@@ -210,12 +210,33 @@
     "장합_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장합_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "complete",
    "world_candidates": 18,
    "returned_image_regenerations": 0,
    "artifacts": {
     "sheet": "libfile_fecd70b1987c81919c5a2cb3160131ac",
-    "archive": "libfile_0f307f48f57481919ba5b6611f148ade"
+    "archive": "libfile_0f307f48f57481919ba5b6611f148ade",
+    "completed_sheet": "libfile_e8e9c577c2f48191a3ab1ecb0cb8947b",
+    "completed_archive": "libfile_6cfe18425c9081919f7d1c176f0cda9f"
+   },
+   "done_at": "2026-12-01T14:09:57.266Z",
+   "done_by": "zhanghe-ce37",
+   "selection": {
+    "samguk": 2,
+    "fantasy": 1,
+    "mecha": 1
+   },
+   "completion": {
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "total": 30,
+    "image_commit": "1803105b5f420cd7bf21d47767b7b248b210a892",
+    "thumbnail_commit": "ca622c57c93539aa7457bb313ec0969930ed599e",
+    "registration_commit": "acc0a8eaef615e4f610cb15533a96bd07f03e385",
+    "thumbnail_workflow": "success",
+    "registration_workflow": "success",
+    "returned_image_regenerations": 0
    }
   }
  ]
