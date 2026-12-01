@@ -119,10 +119,10 @@
   {
    "key": "방통",
    "execution": "pangtong-807624",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-01T20:59:00Z",
    "style": "kr_drawn_rim_dewy_r2",
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "candidates": 18,
    "worlds": [
     "samguk",
@@ -154,7 +154,29 @@
    "final_image_count": 30,
    "final_sheet_library_id": "libfile_25470fa10260819187fa5e470a34aa93",
    "final_archive_library_id": "libfile_d390e7ba916c8191be518a3dff3397ed",
-   "regeneration_count": 0
+   "regeneration_count": 0,
+   "done_at": "2026-12-01T12:44:09.722Z",
+   "done_by": "pangtong-807624",
+   "completion": {
+    "count": 30,
+    "worlds": 3,
+    "casual": 24,
+    "own": 3,
+    "registered_images": 30,
+    "thumbnails": 30,
+    "image_commit": "7ebb8408479fd9b4697691ab71ada82e42a9952d",
+    "registration_commit": "e6ac72095db720c2dbfbb3fb853bb94e1e20bf8f",
+    "thumbnail_workflow": {
+     "id": 46648091224,
+     "result": "success"
+    },
+    "registration_workflow": {
+     "id": 46648316708,
+     "result": "success"
+    },
+    "regeneration_count": 0,
+    "validation": "casual-plan checks: 8 per world; casual-check passed; image manifest 30/30; picks all 2; shard 3."
+   }
   }
  ]
 }
