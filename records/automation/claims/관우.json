@@ -23,6 +23,43 @@
    "published_images": 27,
    "image_commit": "ee3f6d27f35d55be86459daf4305968d967e3409",
    "catalog_commit": "455c3abcab1b1b488fb69d23d71ba1b4e757d79d"
+  },
+  {
+   "key": "관우",
+   "execution": "sam-guanyu-8770",
+   "status": "working",
+   "claimed_at": "2026-12-01T13:29:18.925Z",
+   "date_kst": "2026-12-01",
+   "date_utc": "2026-12-01",
+   "missing": [
+    "관우_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "관우_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "관우_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "관우_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
