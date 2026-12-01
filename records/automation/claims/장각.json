@@ -199,6 +199,45 @@
     "checks": "27 files 1024x1536; all world plans passed; new records cross-world duplicate count 0; remote registry 27/27; automated thumbnails present",
     "notes": "삼국시대 일상1 차단 후 낮음 단계 및 계획기 1회 장면 교체, 메카 일상3 차단 후 보통 단계. 반환된 이미지 임의 재생성 없음. 의상·헤어·배경·소품 차이는 QA에 보존."
    }
+  },
+  {
+   "key": "장각",
+   "execution": "sam-zhangjiao-725d",
+   "status": "working",
+   "claimed_at": "2026-12-01T21:09:26.111Z",
+   "date_kst": "2026-12-02",
+   "date_utc": "2026-12-01",
+   "phase": "world_candidates",
+   "workspace": "/workspace/scratch/725daf1ecf1c",
+   "missing": [
+    "장각_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장각_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장각_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장각_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
