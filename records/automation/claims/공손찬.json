@@ -141,6 +141,14 @@
     "thumbnails": 27,
     "thumbnail_workflow_run": 43852757650
    }
+  },
+  {
+   "key": "공손찬",
+   "execution": "sam-gongsunchan-dff807",
+   "status": "working",
+   "claimed_at": "2026-12-01T14:32:32.767893+00:00",
+   "phase": "world-selection",
+   "style": "kr_drawn_rim_dewy_r2"
   }
  ]
 }
