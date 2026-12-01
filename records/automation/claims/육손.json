@@ -191,10 +191,10 @@
     {
       "key": "육손",
       "execution": "sam-luxun-93c9",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-01T12:21:30.530Z",
       "style": "kr_drawn_rim_dewy_r2",
-      "phase": "awaiting_registration",
+      "phase": "complete",
       "workspace": "/workspace/scratch/93c9a97cfe46",
       "prompt_pack": "/workspace/scratch/93c9a97cfe46/pack",
       "world_candidates": 18,
@@ -253,6 +253,22 @@
         "육손_samguk_kr_drawn_rim_dewy_r2_f_casual90.webp",
         "육손_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
         "육손_mecha_kr_drawn_rim_dewy_r2_f_casual90.webp"
+      ],
+      "done_at": "2026-12-01T13:29:03.476Z",
+      "done_by": "sam-luxun-93c9",
+      "registry_commit": "d16fcabab094d4566d72e0e2e7525c26442731cf",
+      "thumbnail_commit": "fd0caf35aff0f0813444077a4dfe73951832a8b7",
+      "checks": [
+        "30 images and 30 records matched",
+        "three casual-plan checks passed: eight scenes per world",
+        "standard dimensions verified",
+        "image blobs match local commit",
+        "non-force main update",
+        "thumbnail workflow 46655633862 succeeded; 30 thumbnails verified",
+        "registration workflow 46655874345 succeeded; 10 images per world",
+        "27 casual-index rows verified",
+        "8776 existing registered filenames preserved",
+        "no image regeneration"
       ]
     }
   ]
