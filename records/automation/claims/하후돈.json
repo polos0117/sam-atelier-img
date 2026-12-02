@@ -79,7 +79,15 @@
    "execution": "sam-xiahoudun-b5a2",
    "status": "working",
    "claimed_at": "2026-12-02T13:18:57.239571+00:00",
-   "phase": "world-selection"
+   "phase": "awaiting-registration",
+   "selection": {
+    "samguk": 1,
+    "fantasy": 3,
+    "mecha": 1
+   },
+   "image_count": 30,
+   "image_commit": "d6a821fb3dedef24e00e6616269f7040f579c3cf",
+   "record_date_commit": "3e64a820fa2b5fa273909a4a7ea790dbaf94093d"
   }
  ]
 }
