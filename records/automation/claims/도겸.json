@@ -40,7 +40,7 @@
   {
    "key": "도겸",
    "execution": "sam-taoqian-20261202",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-02T04:36:14.300Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -72,7 +72,9 @@
     "도겸_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "도겸_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "도겸_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "reason": "image_gen HTTP 429 usage_limit_reached; first world image not generated; resets_at 1796217070 (2026-12-02 22:11:10 KST)",
+   "blocked_at": "2026-12-02T04:36:57.891902+00:00"
   }
  ]
 }
