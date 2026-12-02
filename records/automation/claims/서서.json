@@ -125,7 +125,7 @@
     "서서_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "서서_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "generating_casuals",
+   "phase": "awaiting_registration",
    "world_candidates": 18,
    "regenerations": 0,
    "selection_sheet": {
@@ -143,7 +143,18 @@
     "fantasy": 4,
     "mecha": 3
    },
-   "planned_casuals": 27
+   "planned_casuals": 27,
+   "image_commit": "cf07b95e31154544059aeedc740af8f57d885969",
+   "thumb_commit": "d1e16bb262da9b409e2f36e5319bd3e90fe4555a",
+   "completed_image_count": 30,
+   "final_sheet": {
+    "library_file_id": "libfile_67d404cc94148191bc3011b805b29481",
+    "filename": "xushu-complete-30-sheet.jpg"
+   },
+   "workflows": {
+    "thumbs": 46975570306,
+    "registration": 46976044919
+   }
   }
  ]
 }
