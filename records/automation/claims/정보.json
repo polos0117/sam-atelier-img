@@ -75,7 +75,7 @@
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "generating_casuals",
    "world_candidates": 18,
    "selection_sheet": {
     "library_file_id": "libfile_2b65e7aac574819194219f664221dabd",
@@ -90,7 +90,18 @@
     "fantasy",
     "mecha"
    ],
-   "regeneration_count": 0
+   "regeneration_count": 0,
+   "selection": {
+    "samguk": 2,
+    "fantasy": 1,
+    "mecha": 5
+   },
+   "expected": {
+    "worlds": 3,
+    "casuals": 24,
+    "own": 3,
+    "total": 30
+   }
   }
  ]
 }
