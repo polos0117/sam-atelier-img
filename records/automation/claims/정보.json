@@ -74,7 +74,23 @@
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "stage": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_sheet": {
+    "library_file_id": "libfile_2b65e7aac574819194219f664221dabd",
+    "filename": "chengpu-world-selection-sheet.jpg"
+   },
+   "selection_checkpoint": {
+    "library_file_id": "libfile_8f631e5eb6708191b139e700f126e0b2",
+    "filename": "chengpu-world-selection.zip"
+   },
+   "selection_order": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "regeneration_count": 0
   }
  ]
 }
