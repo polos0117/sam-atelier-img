@@ -49,7 +49,7 @@
     "마등_fantasy_kr_drawn_rim_dewy_r2_f.webp",
     "마등_mecha_kr_drawn_rim_dewy_r2_f.webp"
    ],
-   "phase": "casual_planning",
+   "phase": "awaiting_automatic_registration",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -64,7 +64,10 @@
     "samguk": 3,
     "fantasy": 4,
     "mecha": 4
-   }
+   },
+   "image_commit": "ba5bd74a5041662f101ab09f4ccb246916742527",
+   "image_count": 30,
+   "final_sheet_library_file_id": "libfile_30a74dbb4f48819183b42808c83f2c16"
   }
  ]
 }
