@@ -90,7 +90,7 @@
   {
    "key": "황개",
    "execution": "huanggai-20261202-29ac",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T01:36:20.291Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -122,7 +122,29 @@
     "황개_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "황개_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "황개_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-02T02:23:05.981Z",
+   "done_by": "huanggai-20261202-29ac",
+   "selection": {
+    "samguk": 5,
+    "fantasy": 4,
+    "mecha": 3
+   },
+   "completed_images": 30,
+   "image_commit": "43ca066b1517ca3c04f3a47f912a17aeaf64d70c",
+   "code_commit": "76c5d6ac7cd45a9161ce6e0fb29eff069353f235",
+   "thumbnail_run": 46793668990,
+   "registration_run": 46793975036,
+   "checks": [
+    "3 casual-plan checks passed",
+    "casual-check: zero invalid world groups; retained one own-career workshop overlap notification",
+    "30 catalog entries present, shard 3",
+    "30 automatic thumbnails present",
+    "fantasy/mecha picks automatically set to 2",
+    "No image regeneration performed; visual deviations recorded in QA"
+   ],
+   "sheet_library_file_id": "libfile_bd9a8102f6fc819181ddca55af5da483",
+   "zip_library_file_id": "libfile_912733325a6481919b49e641699a6c28"
   }
  ]
 }
