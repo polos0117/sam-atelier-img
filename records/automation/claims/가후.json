@@ -62,7 +62,7 @@
   {
    "key": "가후",
    "execution": "sam-jiaxu-0dbeb",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T03:08:15.261Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -94,7 +94,22 @@
     "가후_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "가후_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "가후_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-02T04:29:48.802Z",
+   "done_by": "sam-jiaxu-0dbeb",
+   "image_commit": "4121b45a5321d8f0b587e656927312121ee422e0",
+   "registration_commit": "fae60b2e80d1925fd9143ed2098649ef69c88918",
+   "registered_count": 30,
+   "selection": {
+    "samguk": 3,
+    "fantasy": 3,
+    "mecha": 4
+   },
+   "thumbnails": 30,
+   "verification": {
+    "missing": [],
+    "shard": 3
+   }
   }
  ]
 }
