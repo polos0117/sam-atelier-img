@@ -49,7 +49,7 @@
     "마등_fantasy_kr_drawn_rim_dewy_r2_f.webp",
     "마등_mecha_kr_drawn_rim_dewy_r2_f.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "casual_planning",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -59,7 +59,12 @@
    "selection_sheet_library_file_id": "libfile_c1e6f5fbe6408191b42c57e2f51294ac",
    "selection_archive_library_file_id": "libfile_5715e04b00f881918b25b10986939109",
    "worktree": "/workspace/worktrees/mateng-task-33d3/sam-atelier",
-   "candidates_manifest": "/workspace/scratch/33d3bcc1b18e/mateng/manifest.json"
+   "candidates_manifest": "/workspace/scratch/33d3bcc1b18e/mateng/manifest.json",
+   "selected": {
+    "samguk": 3,
+    "fantasy": 4,
+    "mecha": 4
+   }
   }
  ]
 }
