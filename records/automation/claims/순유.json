@@ -174,7 +174,7 @@
   {
    "key": "순유",
    "execution": "sam-xunyou-0d23",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T14:43:17.614Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -206,7 +206,26 @@
     "순유_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "순유_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "순유_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-02T16:09:08.313Z",
+   "done_by": "sam-xunyou-0d23",
+   "style": "kr_drawn_rim_dewy_r2",
+   "selection": {
+    "samguk": 2,
+    "fantasy": 2,
+    "mecha": 2
+   },
+   "image_commit": "e1117aa7dad8fdb8feabb735e76b15a1ef8e2d77",
+   "code_commit": "b12fcc6884b85fd023b7bd1bfe428600e0ab852d",
+   "verification": {
+    "images": 30,
+    "thumbnails": 30,
+    "registration": 30,
+    "image_hashes": "match",
+    "thumbs_workflow": "success",
+    "registration_workflow": "success"
+   },
+   "reason": "세계 2·2·2 선택. 세계컷 3장·일상 24장·약재상 3장 main 반영. 자동 썸네일·도감 등록 각 30장 확인. 기존 작업 보존. Git CLI 인증 실패 후 연결된 GitHub로 비강제 fast-forward 반영."
   }
  ]
 }
