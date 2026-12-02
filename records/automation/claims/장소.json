@@ -52,7 +52,7 @@
   {
    "key": "장소",
    "execution": "zhangzhao-dc435",
-   "status": "working",
+   "status": "blocked",
    "claimed_at": "2026-12-02T04:10:07.315Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -84,7 +84,15 @@
     "장소_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "장소_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장소_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "blocked_at": "2026-12-02T04:40:12.523Z",
+   "reason": "image_gen HTTP 429 usage_limit_reached; selected worlds 6/4/5 published 2160df8; 27 daily images pending; plans and reference originals preserved.",
+   "selected": {
+    "samguk": 6,
+    "fantasy": 4,
+    "mecha": 5
+   },
+   "world_commit": "2160df8536099d65d9c4780e50b73f3ba2021c4a"
   }
  ]
 }
