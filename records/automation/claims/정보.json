@@ -42,7 +42,7 @@
   {
    "key": "정보",
    "execution": "sam-chengpu-e16d",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T13:54:49.342Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -75,7 +75,7 @@
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_automatic_registration",
+   "stage": "complete",
    "world_candidates": 18,
    "selection_sheet": {
     "library_file_id": "libfile_2b65e7aac574819194219f664221dabd",
@@ -114,7 +114,29 @@
     "casual_passed": 10,
     "casual_flagged": 17,
     "anatomy_errors": 0
-   }
+   },
+   "done_at": "2026-12-02T15:09:16.721Z",
+   "done_by": "sam-chengpu-e16d",
+   "dex_commit": "564e833530b5d15dcd6acea7ef3671239ff391dd",
+   "thumbnail_commit": "c8b7f6c",
+   "registered_count": 30,
+   "thumbnail_count": 30,
+   "missing_after_registration": 0,
+   "workflows": {
+    "thumbnail": {
+     "id": 46909564009,
+     "conclusion": "success"
+    },
+    "registration": {
+     "id": 46910056035,
+     "conclusion": "success"
+    },
+    "pages": {
+     "id": 46910863533,
+     "conclusion": "success"
+    }
+   },
+   "registration_verified": true
   }
  ]
 }
