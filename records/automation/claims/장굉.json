@@ -4,7 +4,7 @@
   {
    "key": "장굉",
    "execution": "sam-zhanghong-64874be9",
-   "status": "working",
+   "status": "released",
    "claimed_at": "2026-11-15T02:38:36.674Z",
    "date_kst": "2026-11-15",
    "date_utc": "2026-11-15",
@@ -33,7 +33,10 @@
     "장굉_mecha_kr_drawn_rim_dewy_f_casual5.webp",
     "장굉_mecha_kr_drawn_rim_dewy_f_casual6.webp",
     "장굉_mecha_kr_drawn_rim_dewy_f_casual7.webp"
-   ]
+   ],
+   "approval": "사용자 2026-12-03 해제해줘",
+   "released_by": "sam-zhanghong-64874be9",
+   "released_at": "2026-12-02T21:32:51.275Z"
   }
  ]
 }
