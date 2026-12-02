@@ -44,18 +44,31 @@
   {
    "key": "유장",
    "execution": "sam-liuzhang-0431",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T23:09:05.280085+00:00",
    "date_utc": "2026-12-02",
    "date_kst": "2026-12-03",
-   "phase": "awaiting_world_selection",
+   "phase": "complete",
    "candidates": 18,
    "style": "kr_drawn_rim_dewy_r2",
-   "worktree": "/workspace/worktrees/liuzhang-0431",
+   "worktree": "/workspace/worktrees/liuzhang-job-0431/sam-atelier",
    "work_dir": "/workspace/scratch/0431a5ee20e6/liuzhang",
    "sheet_library_file_id": "libfile_3459cb897c64819186ff02e71f230c51",
    "archive_library_file_id": "libfile_e1929b4e496081919ecc915dc71c0486",
-   "no_exposure_regeneration": true
+   "no_exposure_regeneration": true,
+   "selection": "3,5,4",
+   "done_at": "2026-12-02T23:58:52.535446+00:00",
+   "done_by": "sam-liuzhang-0431",
+   "image_commit": "dd372d1d552b88134caa37073a7a2282380c4148",
+   "registration_commit": "cb482bef2c5fcbea2043b48bd59034ffaee04078",
+   "total_images": 30,
+   "world_images": 3,
+   "casual_images": 24,
+   "own_images": 3,
+   "verified_thumbnails": 30,
+   "complete_sheet_library_file_id": "libfile_322ef9f1dadc8191be1884f144b23954",
+   "complete_archive_library_file_id": "libfile_a2bf4bf2d30081919454faaea33b1c19",
+   "qa_deviations_recorded": 5
   }
  ]
 }
