@@ -73,6 +73,13 @@
    ],
    "done_at": "2026-11-15T07:38:51.690Z",
    "done_by": "sam-xiahoudun-5037"
+  },
+  {
+   "key": "하후돈",
+   "execution": "sam-xiahoudun-b5a2",
+   "status": "working",
+   "claimed_at": "2026-12-02T13:18:57.239571+00:00",
+   "phase": "world-selection"
   }
  ]
 }
