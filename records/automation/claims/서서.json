@@ -125,7 +125,7 @@
     "서서_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "서서_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "generating_casuals",
    "world_candidates": 18,
    "regenerations": 0,
    "selection_sheet": {
@@ -136,8 +136,14 @@
     "library_file_id": "libfile_bd92eed5f0688191a75283c8d05fba4e",
     "filename": "xushu-world-candidates.zip"
    },
-   "code_worktree": "/workspace/worktrees/xushu-7599",
-   "archive_contents": "18 original PNGs, 18 preview WebPs, prompt pack, QA manifest, resume notes. Order samguk/fantasy/mecha, numbers 1..6."
+   "code_worktree": "/workspace/worktrees/xushu-job-7599/sam-atelier",
+   "archive_contents": "18 original PNGs, 18 preview WebPs, prompt pack, QA manifest, resume notes. Order samguk/fantasy/mecha, numbers 1..6.",
+   "selected": {
+    "samguk": 3,
+    "fantasy": 4,
+    "mecha": 3
+   },
+   "planned_casuals": 27
   }
  ]
 }
