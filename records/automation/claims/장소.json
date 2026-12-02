@@ -52,7 +52,7 @@
   {
    "key": "장소",
    "execution": "zhangzhao-dc435",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T04:10:07.315Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -86,14 +86,37 @@
     "장소_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "blocked_at": "2026-12-02T04:40:12.523Z",
-   "reason": "User requested continuation; saved original references and planned prompts restored; first daily image successfully generated.",
+   "reason": "Selected worlds 6/4/5 retained; all 27 daily/own cuts generated and published; 30 registered images and 30 automatic thumbnails verified.",
    "selected": {
     "samguk": 6,
     "fantasy": 4,
     "mecha": 5
    },
    "world_commit": "2160df8536099d65d9c4780e50b73f3ba2021c4a",
-   "resumed_at": "2026-12-02T13:18:17.045Z"
+   "resumed_at": "2026-12-02T13:18:17.045Z",
+   "done_at": "2026-12-02T14:04:08.888Z",
+   "done_by": "zhangzhao-dc435",
+   "completed_files": 30,
+   "image_commit": "631ec2742160681e0fee54092143923e25858fc1",
+   "thumbnail_commit": "eee946d3d4ea4ea97cafdb399c18d8aeeb2997b9",
+   "registration_commit": "ae6d9ab95d6505bd0059d0fa3bb4f480a4938888",
+   "validation": {
+    "registered_images": 30,
+    "automatic_thumbnails": 30,
+    "worlds": {
+     "samguk": 10,
+     "fantasy": 10,
+     "mecha": 10
+    },
+    "plan_checks": "all three worlds passed",
+    "anatomy_issues": 0,
+    "regenerations": 0,
+    "advisory_scene_overlaps": [
+     "mecha casual3 = samguk casual90: chair_cross_prop",
+     "mecha casual90 = samguk casual90: nation_inn / everyday"
+    ],
+    "qa_deviations_recorded": 9
+   }
   }
  ]
 }
