@@ -92,7 +92,7 @@
   {
    "key": "서서",
    "execution": "sam-xushu-7599",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T15:18:47.987Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
@@ -125,7 +125,7 @@
     "서서_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "서서_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "world_candidates": 18,
    "regenerations": 0,
    "selection_sheet": {
@@ -154,7 +154,13 @@
    "workflows": {
     "thumbs": 46975570306,
     "registration": 46976044919
-   }
+   },
+   "done_at": "2026-12-02T21:40:38.463Z",
+   "done_by": "sam-xushu-7599",
+   "catalog_commit": "017e17b5491e6a2276cf573cb6b19f894ba51513",
+   "registered_count": 30,
+   "thumbnails_verified": 30,
+   "qa_notes": "13 composition, costume or prop deviations recorded in per-image QA; main-character anatomy review found no visible added limbs. Existing completed images never regenerated. One slot retried the same prompt after output moderation returned no image."
   }
  ]
 }
