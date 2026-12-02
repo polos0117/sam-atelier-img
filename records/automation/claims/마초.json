@@ -140,7 +140,7 @@
   {
    "key": "마초",
    "execution": "sam-machao-839a",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T13:38:53.127Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -172,7 +172,52 @@
     "마초_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "마초_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "마초_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-02T14:20:29.996Z",
+   "done_by": "sam-machao-839a",
+   "selected": {
+    "samguk": 3,
+    "fantasy": 6,
+    "mecha": 3
+   },
+   "completed_count": 30,
+   "completed_files": [
+    "마초_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "마초_samguk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "마초_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "마초_mecha_kr_drawn_rim_dewy_r2_f_casual90.webp"
+   ],
+   "image_commit": "724cd1954d12dd3766f458a9e3baebe3b8ecc900",
+   "dex_commit": "69dd036a7d081f8c4cc462403706ff428f62ff63",
+   "thumbnail_run": 46900204091,
+   "registry_run": 46900546325,
+   "reason": "선택 세계컷 3장·일상 24장·직조공 3장 등록 완료. 세계별 일상 묶음 검사 통과, 도감 파일 30개·일상 색인 27개·자동 썸네일 30개 대조 완료. 기존 그림 보존·강제 push 없음."
   }
  ]
 }
