@@ -75,7 +75,7 @@
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "정보_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "generating_casuals",
+   "stage": "awaiting_automatic_registration",
    "world_candidates": 18,
    "selection_sheet": {
     "library_file_id": "libfile_2b65e7aac574819194219f664221dabd",
@@ -101,6 +101,19 @@
     "casuals": 24,
     "own": 3,
     "total": 30
+   },
+   "image_commit": "a74444f69e31117f65479d8c1d9f40d52828ed6c",
+   "image_count": 30,
+   "record_count": 33,
+   "completed_sheet": {
+    "filename": "chengpu-complete-30-sheet.jpg",
+    "library_file_id": "libfile_55538e84f59481919fe2eabd9b98f00d"
+   },
+   "qa_summary": {
+    "casual_reviewed": 27,
+    "casual_passed": 10,
+    "casual_flagged": 17,
+    "anatomy_errors": 0
    }
   }
  ]
