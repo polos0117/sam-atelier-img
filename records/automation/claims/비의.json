@@ -77,7 +77,7 @@
   {
    "key": "비의",
    "execution": "sam-feiyi-65d7",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T03:49:06.391Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
@@ -109,7 +109,12 @@
     "비의_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "비의_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "비의_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-02T04:31:03.765Z",
+   "done_by": "sam-feiyi-65d7",
+   "completed_files": 30,
+   "image_commit": "a9f70d7575ec1b274d44b712ece0676551f75604",
+   "registration_commit": "fae60b2e80d1925fd9143ed2098649ef69c88918"
   }
  ]
 }
