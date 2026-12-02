@@ -48,6 +48,43 @@
    "missing": [],
    "done_at": "2026-11-16T12:29:10.520Z",
    "done_by": "sam-zhangzhao-e082"
+  },
+  {
+   "key": "장소",
+   "execution": "zhangzhao-dc435",
+   "status": "working",
+   "claimed_at": "2026-12-02T04:10:07.315Z",
+   "date_kst": "2026-12-02",
+   "date_utc": "2026-12-02",
+   "missing": [
+    "장소_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장소_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장소_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장소_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
