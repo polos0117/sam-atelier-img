@@ -133,12 +133,29 @@
   {
    "key": "장비",
    "execution": "sam-zhangfei-56c01",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T00:16:10.499Z",
    "date_kst": "2026-12-02",
    "date_utc": "2026-12-02",
    "style": "kr_drawn_rim_dewy_r2",
-   "phase": "world-selection"
+   "phase": "complete",
+   "done_at": "2026-12-02T01:21:31.167Z",
+   "done_by": "sam-zhangfei-56c01",
+   "selection": {
+    "samguk": 1,
+    "fantasy": 2,
+    "mecha": 1
+   },
+   "completion": {
+    "registered_files": 30,
+    "thumbnail_files": 30,
+    "casual_index_rows": 27,
+    "image_commit": "915d8ab72334ab25279f28d362e1026cdca3ca6e",
+    "thumbnail_commit": "9664a044593cd2456ca0e400c5a7b52cb646cbde",
+    "registration_commit": "8809a9a2d8bab74b2977e4c362c14f7524ed68a7",
+    "thumbnail_workflow": 46785522325,
+    "registration_workflow": 46785851906
+   }
   }
  ]
 }
