@@ -40,6 +40,15 @@
    "image_commit": "a54c40ee8798b5c86ef396c7b1fccd5e482e7525",
    "registration_commit": "58024f2bc488bb7e7bc1abd327ea28f54d347c22",
    "total_images": 27
+  },
+  {
+   "key": "유장",
+   "execution": "sam-liuzhang-0431",
+   "status": "working",
+   "claimed_at": "2026-12-02T23:09:05.280085+00:00",
+   "date_utc": "2026-12-02",
+   "date_kst": "2026-12-03",
+   "phase": "world-selection"
   }
  ]
 }
