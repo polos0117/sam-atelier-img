@@ -129,6 +129,16 @@
    ],
    "done_at": "2026-11-15T07:22:50.868Z",
    "done_by": "sam-zhangfei-a84e7"
+  },
+  {
+   "key": "장비",
+   "execution": "sam-zhangfei-56c01",
+   "status": "working",
+   "claimed_at": "2026-12-02T00:16:10.499Z",
+   "date_kst": "2026-12-02",
+   "date_utc": "2026-12-02",
+   "style": "kr_drawn_rim_dewy_r2",
+   "phase": "world-selection"
   }
  ]
 }
