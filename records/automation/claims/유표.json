@@ -59,7 +59,7 @@
   {
    "key": "유표",
    "execution": "sam-liubiao-7de8",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T21:34:51.655Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
@@ -91,7 +91,9 @@
     "유표_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "유표_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "유표_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T00:04:04.786Z",
+   "done_by": "sam-liubiao-7de8"
   }
  ]
 }
