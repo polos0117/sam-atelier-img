@@ -171,7 +171,7 @@
   {
    "key": "황충",
    "execution": "gpt-huangzhong-99e5f5",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T10:21:15.144Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
@@ -203,7 +203,19 @@
     "황충_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "황충_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "황충_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T11:30:42.361Z",
+   "done_by": "gpt-huangzhong-99e5f5",
+   "selected": {
+    "samguk": 3,
+    "fantasy": 5,
+    "mecha": 4
+   },
+   "images_completed": 30,
+   "image_commit": "1831005569fa88faa5c0d50e7ba1790195105278",
+   "registration_commit": "5eb11da43baf7ae30f124994bded7180b5030548",
+   "thumbnail_count": 30,
+   "notes": "세계컷 3 + 일상컷 24 + 활방 장인 전용컷 3. 세계별 계획검사 통과. 생성 원본 보존, 계획 차이 5컷 QA 기록. 일반 push 인증 실패 후 GitHub 연결로 동일 트리를 비강제 fast-forward 반영."
   }
  ]
 }
