@@ -49,7 +49,7 @@
   {
    "key": "장완",
    "execution": "sam-jiangwan-431f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T12:21:19.429Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
@@ -82,7 +82,7 @@
     "장완_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장완_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "world_candidates": 18,
    "selection_sheet_library_id": "libfile_ad61adc5df20819191c4327b5c7cc437",
    "selection_bundle_library_id": "libfile_e37d6501cb7881918341c15c797ad1a4",
@@ -91,7 +91,12 @@
    "published_images": 30,
    "image_commit": "ee6489f0c16c32ef2ad88338e9cef6f7826a276b",
    "complete_sheet_library_id": "libfile_dbf7344c44f08191aecda9ced28d935d",
-   "complete_bundle_library_id": "libfile_0c0ab974d4748191987a1abe863b2e41"
+   "complete_bundle_library_id": "libfile_0c0ab974d4748191987a1abe863b2e41",
+   "done_at": "2026-12-03T13:41:47.888Z",
+   "done_by": "sam-jiangwan-431f",
+   "registry_commit": "67b8b660305f792ac499c415edff35e2e72a002c",
+   "remaining": [],
+   "verification": "30 images, 30 thumbnails, 33 records and 27 casual-index rows verified; thumbnail and registration workflows succeeded."
   }
  ],
  "supplemental_runs": [
