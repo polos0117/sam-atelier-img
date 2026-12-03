@@ -73,7 +73,7 @@
   {
    "key": "강유",
    "execution": "sam-jiangwei-f7c8932",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T21:07:15.188Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-03",
@@ -105,7 +105,9 @@
     "강유_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "강유_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "강유_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T22:11:02.221Z",
+   "done_by": "sam-jiangwei-f7c8932"
   }
  ]
 }
