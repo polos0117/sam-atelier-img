@@ -131,7 +131,14 @@
    "claimed_at": "2026-12-03T12:40:00.135Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
-   "scope": "kr_drawn_rim_dewy_r2 world selection: six images per world; awaiting user selection before casuals"
+   "scope": "kr_drawn_rim_dewy_r2 world selection: six images per world; awaiting user selection before casuals",
+   "stage": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_sheet": "libfile_67def4d42ce081918473b7e029281629",
+   "checkpoint": "libfile_23c7afeac0d88191a425a6b1eadaac9b",
+   "workspace": "/workspace/scratch/58e4eec7be77",
+   "code_worktree": "/workspace/worktrees/sunjian-58e4",
+   "notes": "All 18 generated with unchanged builder prompts / validated GPT fill-ins. No image regeneration. User must select samguk,fantasy,mecha numbers before image publication and casual generation."
   }
  ]
 }
