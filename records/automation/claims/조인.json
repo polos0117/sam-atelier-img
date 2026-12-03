@@ -144,7 +144,7 @@
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
    "style": "kr_drawn_rim_dewy_r2",
-   "reason": "세계별 6장 총18장 생성·시트 완성, 사용자 번호 선택 대기. 일상컷·도감 등록은 선택 후 진행.",
+   "reason": "사용자 선택 1 6 2 — 일상컷 및 직업컷 작업 재개",
    "missing": [
     "조인_samguk_kr_drawn_rim_dewy_r2_f.webp",
     "조인_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -174,13 +174,18 @@
     "조인_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "조인_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_world_selection",
+   "stage": "casual_planning",
    "candidates": 18,
    "checkpoint_library_file_id": "libfile_db38ed76e4d4819183ef724211e247d5",
    "sheet_library_file_id": "libfile_add1377f3d7c8191a70e44ad4e913a03",
    "workspace": "/workspace/scratch/325883cf11d8",
-   "code_worktree": "/workspace/worktrees/caoren-3258",
-   "no_regeneration_for_exposure": true
+   "code_worktree": "/workspace/worktrees/caoren-finish-3258",
+   "no_regeneration_for_exposure": true,
+   "selected": {
+    "samguk": 1,
+    "fantasy": 6,
+    "mecha": 2
+   }
   }
  ]
 }
