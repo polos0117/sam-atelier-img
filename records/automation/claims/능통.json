@@ -40,7 +40,7 @@
   {
    "key": "능통",
    "execution": "lingtong-765b",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T10:56:22.947Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
@@ -72,7 +72,20 @@
     "능통_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "능통_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "능통_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T12:02:03Z",
+   "done_by": "lingtong-765b",
+   "result": {
+    "selected": {
+     "samguk": 3,
+     "fantasy": 1,
+     "mecha": 5
+    },
+    "registered": 30,
+    "code_commit": "80c594a25ee6298241faebcd9b623c489e97777f",
+    "image_commit": "0a282820dbb22c12fb605d3ad2c238a1384f44eb",
+    "metadata_commit": "077180147da393477b28d4cd2b848ac0bfe85cbe"
+   }
   }
  ]
 }
