@@ -45,6 +45,43 @@
    "approval": "잠금 해제해줘",
    "released_by": "sam-jiangwan-431f",
    "released_at": "2026-12-03T12:21:00.302Z"
+  },
+  {
+   "key": "장완",
+   "execution": "sam-jiangwan-431f",
+   "status": "working",
+   "claimed_at": "2026-12-03T12:21:19.429Z",
+   "date_kst": "2026-12-03",
+   "date_utc": "2026-12-03",
+   "missing": [
+    "장완_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장완_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장완_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "장완_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ],
  "supplemental_runs": [
