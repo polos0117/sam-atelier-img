@@ -45,6 +45,43 @@
    "dex_commit": "ebd54a0342fe1d3bdd34a603fab97b84ee18f34e",
    "completed_images": 27,
    "result_sheet_library_file_id": "libfile_a6da31e8c3c481919a12dffbbf0f766b"
+  },
+  {
+   "key": "정봉",
+   "execution": "sam-dingfeng-277e6eb",
+   "status": "working",
+   "claimed_at": "2026-12-03T21:33:00.748Z",
+   "date_kst": "2026-12-04",
+   "date_utc": "2026-12-03",
+   "missing": [
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "정봉_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "정봉_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
