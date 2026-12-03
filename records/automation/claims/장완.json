@@ -4,7 +4,7 @@
   {
    "key": "장완",
    "execution": "sam-jiangwan-b510",
-   "status": "blocked",
+   "status": "released",
    "claimed_at": "2026-11-12T16:23:02.557Z",
    "date_kst": "2026-11-13",
    "date_utc": "2026-11-12",
@@ -41,7 +41,10 @@
    "image_commit": "21e44f9403267439affe70261647648543c4b57f",
    "remaining": [
     "장완_fantasy_kr_drawn_rim_dewy_f_casual1.webp"
-   ]
+   ],
+   "approval": "잠금 해제해줘",
+   "released_by": "sam-jiangwan-431f",
+   "released_at": "2026-12-03T12:21:00.302Z"
   }
  ],
  "supplemental_runs": [
