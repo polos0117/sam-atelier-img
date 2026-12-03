@@ -144,7 +144,7 @@
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
    "style": "kr_drawn_rim_dewy_r2",
-   "reason": "사용자 선택 1 6 2 — 일상컷 및 직업컷 작업 재개",
+   "reason": "선택 세계컷3+일상24+석공3 = 30장 main 반영. 썸네일·도감 자동 등록 확인 중.",
    "missing": [
     "조인_samguk_kr_drawn_rim_dewy_r2_f.webp",
     "조인_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -174,7 +174,7 @@
     "조인_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "조인_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "casual_planning",
+   "stage": "awaiting_registration",
    "candidates": 18,
    "checkpoint_library_file_id": "libfile_db38ed76e4d4819183ef724211e247d5",
    "sheet_library_file_id": "libfile_add1377f3d7c8191a70e44ad4e913a03",
@@ -185,7 +185,13 @@
     "samguk": 1,
     "fantasy": 6,
     "mecha": 2
-   }
+   },
+   "commits": {
+    "images": "80d28e075109fe215919e192c2af694680bc7f66"
+   },
+   "completed_sheet_library_file_id": "libfile_c68c6e4cea4081919e34273ad931c4df",
+   "completed_zip_library_file_id": "libfile_54cf97366370819191187843cd99c1fa",
+   "image_worktree": "/workspace/worktrees/caoren-session-3258/sam-atelier-img-4"
   }
  ]
 }
