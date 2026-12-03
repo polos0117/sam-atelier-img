@@ -81,7 +81,12 @@
     "장완_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "장완_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장완_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_sheet_library_id": "libfile_ad61adc5df20819191c4327b5c7cc437",
+   "selection_bundle_library_id": "libfile_e37d6501cb7881918341c15c797ad1a4",
+   "note": "World candidates generated 6 per world (ours1 x2, ours2 x2, gpt1, gpt2); user selection required before publishing selected world assets and casual generation. No generated image regenerated for exposure censorship."
   }
  ],
  "supplemental_runs": [
