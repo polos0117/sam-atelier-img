@@ -126,7 +126,7 @@
   {
    "key": "하후연",
    "execution": "sam-xiahouyuan-857f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-02T23:30:27.829830+00:00",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-02",
@@ -158,8 +158,29 @@
     "하후연_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "하후연_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "하후연_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T10:59:39.780Z",
+   "done_by": "sam-xiahouyuan-857f",
+   "selection": {
+    "samguk": 4,
+    "fantasy": 3,
+    "mecha": 2
+   },
+   "completion": {
+    "image_commit": "c7d2d88163cdff48864215b21d02ad1216b4a2e3",
+    "registration_commit": "6e9dfe681de403e085af1d7fa6cb44e4ef5d2217",
+    "thumbnail_commit": "ab8fb00deb76cece6c502c523ce2b1f8fbe0f82a",
+    "registered_files": 30,
+    "world": 3,
+    "casual": 24,
+    "own": 3,
+    "thumbnails": 30,
+    "casual_index_rows": 27,
+    "preserve_generated_images": true,
+    "regenerated": 0,
+    "publication": "ordinary non-force fast-forward on main via connected GitHub",
+    "verification": "official plan check passed for each world's eight cuts; dedicated-cut overlap warnings retained without regeneration"
+   }
   }
  ]
 }
-
