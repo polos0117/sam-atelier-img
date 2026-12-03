@@ -123,6 +123,15 @@
    "done_at": "2026-11-13T05:30:07.022279+00:00",
    "done_by": "sam-own-five-713ea4",
    "verification": "All 3 casual90 images registered in data/img.json; size and prompt hashes verified."
+  },
+  {
+   "key": "손견",
+   "execution": "sam-sunjian-58e4",
+   "status": "working",
+   "claimed_at": "2026-12-03T12:40:00.135Z",
+   "date_kst": "2026-12-03",
+   "date_utc": "2026-12-03",
+   "scope": "kr_drawn_rim_dewy_r2 world selection: six images per world; awaiting user selection before casuals"
   }
  ]
 }
