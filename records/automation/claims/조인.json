@@ -139,12 +139,12 @@
   {
    "key": "조인",
    "execution": "sam-caoren-3258-20261203",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T14:28:54.493Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
    "style": "kr_drawn_rim_dewy_r2",
-   "reason": "선택 세계컷3+일상24+석공3 = 30장 main 반영. 썸네일·도감 자동 등록 확인 중.",
+   "reason": "세계컷3·일상24·석공3 총30장 및 자동썸네일30개 원격 검증. 도감30칸·일상컷색인27행 main 반영. 공식 등록기·색인 빌더 사용, 기존 카드와 날짜·저장소 보존. 생성 후 노출 이유 재생성 없음.",
    "missing": [
     "조인_samguk_kr_drawn_rim_dewy_r2_f.webp",
     "조인_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -174,7 +174,7 @@
     "조인_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "조인_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_registration",
+   "stage": "complete",
    "candidates": 18,
    "checkpoint_library_file_id": "libfile_db38ed76e4d4819183ef724211e247d5",
    "sheet_library_file_id": "libfile_add1377f3d7c8191a70e44ad4e913a03",
@@ -187,11 +187,50 @@
     "mecha": 2
    },
    "commits": {
-    "images": "80d28e075109fe215919e192c2af694680bc7f66"
+    "images": "80d28e075109fe215919e192c2af694680bc7f66",
+    "thumbnails": "db937696d2b076154ce09f98625e0862c89efbaf",
+    "dex": "bf430582244e9f0e1aa864dfb787cb049a9fd8e6",
+    "casual_index": "2d113cced6718878b62d4854e3fa2147b08dfb5a"
    },
    "completed_sheet_library_file_id": "libfile_c68c6e4cea4081919e34273ad931c4df",
    "completed_zip_library_file_id": "libfile_54cf97366370819191187843cd99c1fa",
-   "image_worktree": "/workspace/worktrees/caoren-session-3258/sam-atelier-img-4"
+   "image_worktree": "/workspace/worktrees/caoren-session-3258/sam-atelier-img-4",
+   "done_at": "2026-12-03T21:51:11.119Z",
+   "done_by": "sam-caoren-3258-20261203",
+   "completed_files": [
+    "조인_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "조인_samguk_kr_drawn_rim_dewy_r2_f_casual90.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "조인_fantasy_kr_drawn_rim_dewy_r2_f_casual90.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "조인_mecha_kr_drawn_rim_dewy_r2_f_casual90.webp"
+   ],
+   "qa_note": "계획 검사 통과. 직업90의 세계별 공용 base=nation_square 중복은 실제 직업 장면·자세가 다른 알림. 장면·소품·텍스트 편차는 개별qa에 보존.",
+   "transfer_recovery": "4ba380b 커밋의 긴 JSON 전송 누락을 bf43058에서 복구. 원격 JSON bytes·30장 및 기존 카드 보존 재검증 완료."
   }
  ]
 }
