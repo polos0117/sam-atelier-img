@@ -82,7 +82,7 @@
   {
    "key": "도겸",
    "execution": "sam-taoqian-75df",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T11:25:08.734Z",
    "date_kst": "2026-12-03",
    "date_utc": "2026-12-03",
@@ -114,7 +114,9 @@
     "도겸_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "도겸_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "도겸_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-03T12:41:24.725Z",
+   "done_by": "sam-taoqian-75df"
   }
  ]
 }
