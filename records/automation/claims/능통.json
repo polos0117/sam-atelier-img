@@ -36,6 +36,43 @@
    ],
    "done_at": "2026-11-16T13:35:08.342Z",
    "done_by": "sam-lingtong-7b217381"
+  },
+  {
+   "key": "능통",
+   "execution": "lingtong-765b",
+   "status": "working",
+   "claimed_at": "2026-12-03T10:56:22.947Z",
+   "date_kst": "2026-12-03",
+   "date_utc": "2026-12-03",
+   "missing": [
+    "능통_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "능통_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "능통_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "능통_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
