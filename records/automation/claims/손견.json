@@ -142,6 +142,15 @@
    "approval": "기준 이미지들 삭제하고 작업 잠금 해제해줘",
    "released_by": "sam-sunjian-58e4",
    "released_at": "2026-12-03T13:08:41.011Z"
+  },
+  {
+   "key": "손견",
+   "execution": "sam-sunjian-f035",
+   "status": "working",
+   "claimed_at": "2026-12-03T13:27:38.947Z",
+   "scope": "kr_drawn_rim_dewy_r2 world selection: six per world; wait for user selection",
+   "workspace": "/workspace/scratch/f0355fef24ac",
+   "code_worktree": "/workspace/worktrees/sunjian-f035"
   }
  ]
 }
