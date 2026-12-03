@@ -150,12 +150,20 @@
    "claimed_at": "2026-12-03T13:27:38.947Z",
    "scope": "kr_drawn_rim_dewy_r2 world selection: six per world; wait for user selection",
    "workspace": "/workspace/scratch/f0355fef24ac",
-   "code_worktree": "/workspace/worktrees/sunjian-f035",
-   "stage": "awaiting_world_selection",
+   "code_worktree": "/workspace/scratch/f0355fef24ac/sam-atelier",
+   "stage": "awaiting_registration",
    "world_candidates": 18,
    "selection_sheet": "libfile_27872a27c9088191ac79f81ce0500178",
    "checkpoint": "libfile_9928940dd8608191916390c79799ed26",
-   "notes": "18 world candidates preserved; no safety-based regeneration. Await samguk,fantasy,mecha selection before casual generation and image registration."
+   "notes": "30 images published with non-force fast-forward main update; all three eight-cut plan checks pass; six QA deviations recorded; no safety-based regeneration.",
+   "selected": {
+    "samguk": 3,
+    "fantasy": 6,
+    "mecha": 2
+   },
+   "image_commit": "f887d355e1a27ae022ed5ceb955a525f7f51aae5",
+   "complete_sheet": "libfile_65e225c82fb081918772a27ec6fb9df4",
+   "complete_zip": "libfile_9903054e12bc8191929963f22d677f05"
   }
  ]
 }
