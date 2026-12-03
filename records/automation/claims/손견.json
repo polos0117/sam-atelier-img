@@ -150,7 +150,12 @@
    "claimed_at": "2026-12-03T13:27:38.947Z",
    "scope": "kr_drawn_rim_dewy_r2 world selection: six per world; wait for user selection",
    "workspace": "/workspace/scratch/f0355fef24ac",
-   "code_worktree": "/workspace/worktrees/sunjian-f035"
+   "code_worktree": "/workspace/worktrees/sunjian-f035",
+   "stage": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_sheet": "libfile_27872a27c9088191ac79f81ce0500178",
+   "checkpoint": "libfile_9928940dd8608191916390c79799ed26",
+   "notes": "18 world candidates preserved; no safety-based regeneration. Await samguk,fantasy,mecha selection before casual generation and image registration."
   }
  ]
 }
