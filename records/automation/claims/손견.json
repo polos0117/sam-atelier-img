@@ -146,16 +146,16 @@
   {
    "key": "손견",
    "execution": "sam-sunjian-f035",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T13:27:38.947Z",
    "scope": "kr_drawn_rim_dewy_r2 world selection: six per world; wait for user selection",
    "workspace": "/workspace/scratch/f0355fef24ac",
    "code_worktree": "/workspace/scratch/f0355fef24ac/sam-atelier",
-   "stage": "awaiting_registration",
+   "stage": "complete",
    "world_candidates": 18,
    "selection_sheet": "libfile_27872a27c9088191ac79f81ce0500178",
    "checkpoint": "libfile_9928940dd8608191916390c79799ed26",
-   "notes": "30 images published with non-force fast-forward main update; all three eight-cut plan checks pass; six QA deviations recorded; no safety-based regeneration.",
+   "notes": "Completed with selected samguk 3, fantasy 6, mecha 2. Six scene deviations remain documented in QA records. No safety-based regeneration, forced push or deletion.",
    "selected": {
     "samguk": 3,
     "fantasy": 6,
@@ -163,7 +163,11 @@
    },
    "image_commit": "f887d355e1a27ae022ed5ceb955a525f7f51aae5",
    "complete_sheet": "libfile_65e225c82fb081918772a27ec6fb9df4",
-   "complete_zip": "libfile_9903054e12bc8191929963f22d677f05"
+   "complete_zip": "libfile_9903054e12bc8191929963f22d677f05",
+   "done_at": "2026-12-03T14:50:16.844Z",
+   "done_by": "sam-sunjian-f035",
+   "registration_commit": "78d04bcc70d93bb70203a307319b06f642edfeac",
+   "verification": "30 images registered: world + casual1-8 + casual90 in each world. Thumbnail and registration workflows succeeded; all 63 blob hashes verified; all three plan checks passed."
   }
  ]
 }
