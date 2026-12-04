@@ -117,7 +117,7 @@
   {
    "key": "손책",
    "execution": "sam-sunce-fa721",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-04T12:34:55.201Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
@@ -151,7 +151,7 @@
     "손책_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "scope": "kr_drawn_rim_dewy_r2-world-selection",
-   "stage": "awaiting_atlas_registration",
+   "stage": "complete",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -172,9 +172,11 @@
     ],
     "casual_size": "27/27 aspect checks passed; square originals resized to 1024x1024; landscape 1536x1024",
     "casual_plan_check": "all three worlds pass; no cross-world scene collisions",
-    "publish_blob_hashes": "63/63 match local Git hashes"
+    "publish_blob_hashes": "63/63 match local Git hashes",
+    "atlas": "verified 3 world images, casual1..8 + casual90 in each world, 27 casual-index rows; registration workflow success",
+    "thumbnails": "30/30 remote thumbnails verified"
    },
-   "next": "Images and records published to main; waiting for thumbnails and atlas registration before marking complete.",
+   "next": "Completed: 3 selected world images + 27 casuals registered, 30 remote thumbnails verified, normal main publication complete.",
    "selected": {
     "samguk": 4,
     "fantasy": 5,
@@ -183,7 +185,11 @@
    "published_images": 30,
    "published_casuals": 27,
    "image_commit": "85df430fef0a7b895e42f4f2f16f3bd0b5a0affa",
-   "image_repository": "polos0117/sam-atelier-img-4"
+   "image_repository": "polos0117/sam-atelier-img-4",
+   "done_at": "2026-12-04T13:50:55.166Z",
+   "done_by": "sam-sunce-fa721",
+   "atlas_commit": "84ec5eda846915518e33ebf740096cc2f68dfe01",
+   "thumbnail_commit": "32b0dca63c61bfe48d5f24bb9dd184f7982f1978"
   }
  ]
 }
