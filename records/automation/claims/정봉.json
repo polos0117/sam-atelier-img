@@ -49,7 +49,7 @@
   {
    "key": "정봉",
    "execution": "sam-dingfeng-277e6eb",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-03T21:33:00.748Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-03",
@@ -81,7 +81,20 @@
     "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "정봉_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-04T02:32:59.492Z",
+   "done_by": "sam-dingfeng-277e6eb",
+   "selection": {
+    "samguk": 4,
+    "fantasy": 3,
+    "mecha": 4
+   },
+   "completed_images": 30,
+   "image_commit": "c4ab2e18b399b69ebcbf186faa94dab1caea380e",
+   "dex_commit": "55496ab452863cfb4a58706ff7e78d220b766c56",
+   "thumbnail_commit": "8633847ad47182f5862a472610c205fd53f5a1a5",
+   "result_sheet_library_file_id": "libfile_d623b10bfb0481919bc130ccb9c80a6d",
+   "checkpoint_library_file_id": "libfile_edeacadede4081918c06252adb27076e"
   }
  ]
 }
