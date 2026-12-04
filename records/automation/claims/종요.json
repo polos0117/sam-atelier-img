@@ -80,7 +80,7 @@
   {
    "key": "종요",
    "execution": "sam-zhongyao-74e8f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-04T01:54:42.370Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
@@ -113,7 +113,7 @@
     "종요_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "종요_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "generating_casuals",
+   "phase": "completed",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -123,13 +123,27 @@
    "selection_sheet_library_id": "libfile_6104485f2e288191bf24b7d427d25e1d",
    "checkpoint_library_id": "libfile_4ad3303c67d88191aeb32912e695c972",
    "worktree": "/workspace/scratch/74e8f9248ae0/sam-atelier",
-   "note": "18 actual image_gen world candidates; no regeneration; waiting user choice before casuals and dex publishing.",
+   "note": "User selected 2 6 6. Published 3 world images, 24 planned casuals and 3 calligraphy-teacher cuts; one output moderation rejection on fantasy casual8 was retried once with the unchanged prompt before any image existed. Already generated images preserved.",
    "selection": {
     "samguk": 2,
     "fantasy": 6,
     "mecha": 6
    },
-   "casual_generated": 12
+   "casual_generated": 27,
+   "done_at": "2026-12-04T07:02:49.771Z",
+   "done_by": "sam-zhongyao-74e8f",
+   "image_count": 30,
+   "image_commit": "c3547acdc6e2e697bb45a14622727a656f262126",
+   "thumbnail_commit": "a8b08ae52a1f55b382ba24de19e83816e3aa3d85",
+   "registration_commit": "14905e0a9c055e7662c4f23d66ce288e7ab439bf",
+   "result_sheet_library_id": "libfile_bb77cf3207108191a24184b8cf544619",
+   "verification": {
+    "missing_slots": 0,
+    "registered_per_world": 10,
+    "casual_index_rows": 27,
+    "thumbnail_workflow": "success",
+    "registration_workflow": "success"
+   }
   }
  ]
 }
