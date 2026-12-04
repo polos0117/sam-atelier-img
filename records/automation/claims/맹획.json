@@ -201,7 +201,7 @@
   {
    "key": "맹획",
    "execution": "sam-menghuo-a5b887-20261204",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-04T01:27:41.770Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
@@ -235,7 +235,7 @@
     "맹획_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "checkpoint": {
-    "stage": "images_published_waiting_registration",
+    "stage": "complete",
     "world_candidates": 18,
     "worlds": [
      "samguk",
@@ -256,6 +256,26 @@
     "image_count": 30,
     "casual_count": 24,
     "own_count": 3
+   },
+   "done_at": "2026-12-04T02:58:15.632Z",
+   "done_by": "sam-menghuo-a5b887-20261204",
+   "completion": {
+    "selected": {
+     "samguk": 6,
+     "fantasy": 3,
+     "mecha": 4
+    },
+    "world_count": 3,
+    "casual_count": 24,
+    "own_count": 3,
+    "total_count": 30,
+    "image_commit": "71ebec375708ba81ad6f792769c8d388107c076d",
+    "audit_commit": "7c76d9ef313ff62df31fad1d6935ed3d1b92864b",
+    "registration_commit": "f9ed0820319a1526b5bece14d3c908ef903fdc8a",
+    "thumbnail_run": 47254660578,
+    "registration_run": 47255007780,
+    "missing": 0,
+    "verification": "30 WebP images and thumbnails in main; 3 worlds each one world + eight casual + own90; fantasy and mecha pick2; no exposure-based regeneration."
    }
   }
  ]
