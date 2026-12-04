@@ -151,7 +151,7 @@
     "손책_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "scope": "kr_drawn_rim_dewy_r2-world-selection",
-   "stage": "generating_casuals",
+   "stage": "awaiting_atlas_registration",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -169,14 +169,21 @@
     "observations": [
      "World settings distinct, one adult woman each.",
      "Smoother finish, face shine, head tilts, tight margins and occasional merged batons recorded without regeneration."
-    ]
+    ],
+    "casual_size": "27/27 aspect checks passed; square originals resized to 1024x1024; landscape 1536x1024",
+    "casual_plan_check": "all three worlds pass; no cross-world scene collisions",
+    "publish_blob_hashes": "63/63 match local Git hashes"
    },
-   "next": "Generate 8 planned casuals + casual90 per world using selected references; commit images and records then verify atlas registration.",
+   "next": "Images and records published to main; waiting for thumbnails and atlas registration before marking complete.",
    "selected": {
     "samguk": 4,
     "fantasy": 5,
     "mecha": 5
-   }
+   },
+   "published_images": 30,
+   "published_casuals": 27,
+   "image_commit": "85df430fef0a7b895e42f4f2f16f3bd0b5a0affa",
+   "image_repository": "polos0117/sam-atelier-img-4"
   }
  ]
 }
