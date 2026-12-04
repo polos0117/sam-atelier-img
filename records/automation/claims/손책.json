@@ -86,13 +86,13 @@
   {
    "key": "손책",
    "execution": "sam-sunce-ec33",
-   "status": "working",
+   "status": "released",
    "claimed_at": "2026-12-04T05:18:52.568Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
    "scope": "kr_drawn_rim_dewy_r2-world-selection",
-   "note": "18 world candidates; await user selection before casual generation. Local git push authentication unavailable; connector used.",
-   "stage": "awaiting_world_selection",
+   "note": "User requested deletion of this run's 18 world candidates, selection sheet and checkpoint; prior completed runs unchanged.",
+   "stage": "cancelled_by_user",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -110,7 +110,9 @@
     "visual_notes": "Single adult woman in each. Chinese river fortress, Western fantasy harbour, and futuristic orbital fleet differentiated. Render is smoother than requested brushwork. Some headpiece margins and head tilts differ from prompt; tonfa pair often rendered as one shoulder baton. Original results preserved for selection.",
     "regenerated": 0
    },
-   "next": "Await three user numbers before world publication and casual planning. Never regenerate successful image for exposure."
+   "next": "User cancelled these candidates; do not resume generation.",
+   "released_at": "2026-12-04T06:24:49.314Z",
+   "approval": "지금 만든 세계컷 삭제하고, 잠금해제해줘"
   }
  ]
 }
