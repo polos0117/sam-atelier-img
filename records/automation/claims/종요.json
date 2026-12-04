@@ -112,7 +112,18 @@
     "종요_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "종요_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "종요_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_order": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "selection_sheet_library_id": "libfile_6104485f2e288191bf24b7d427d25e1d",
+   "checkpoint_library_id": "libfile_4ad3303c67d88191aeb32912e695c972",
+   "worktree": "/workspace/scratch/74e8f9248ae0/sam-atelier",
+   "note": "18 actual image_gen world candidates; no regeneration; waiting user choice before casuals and dex publishing."
   }
  ]
 }
