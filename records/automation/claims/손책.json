@@ -91,7 +91,26 @@
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
    "scope": "kr_drawn_rim_dewy_r2-world-selection",
-   "note": "18 world candidates; await user selection before casual generation. Local git push authentication unavailable; connector used."
+   "note": "18 world candidates; await user selection before casual generation. Local git push authentication unavailable; connector used.",
+   "stage": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_order": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "selection_sheet_library_file_id": "libfile_9ec9d80b0b588191a26d425e412d9f3e",
+   "checkpoint_library_file_id": "libfile_6eef01316dd48191b01b398ea6e194c9",
+   "workspace": "/workspace/scratch/ec33e52bdd0e/sunce-selection",
+   "code_worktree": "/workspace/worktrees/sunce-ec33",
+   "qa": {
+    "size": "18/18 originals 1024x1536",
+    "variants": "6 per world; ours1 x2, ours2 x2, gpt1, gpt2",
+    "prompt_checks": "all six GPT designs passed worldFillErrors with cross-world comparisons",
+    "visual_notes": "Single adult woman in each. Chinese river fortress, Western fantasy harbour, and futuristic orbital fleet differentiated. Render is smoother than requested brushwork. Some headpiece margins and head tilts differ from prompt; tonfa pair often rendered as one shoulder baton. Original results preserved for selection.",
+    "regenerated": 0
+   },
+   "next": "Await three user numbers before world publication and casual planning. Never regenerate successful image for exposure."
   }
  ]
 }
