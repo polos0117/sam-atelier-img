@@ -151,7 +151,7 @@
     "손책_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "scope": "kr_drawn_rim_dewy_r2-world-selection",
-   "stage": "awaiting_user_world_selection",
+   "stage": "generating_casuals",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -171,7 +171,12 @@
      "Smoother finish, face shine, head tilts, tight margins and occasional merged batons recorded without regeneration."
     ]
    },
-   "next": "User selects one number for each of samguk, fantasy, mecha; publish selected worlds then generate casuals. data/img.json untouched."
+   "next": "Generate 8 planned casuals + casual90 per world using selected references; commit images and records then verify atlas registration.",
+   "selected": {
+    "samguk": 4,
+    "fantasy": 5,
+    "mecha": 5
+   }
   }
  ]
 }
