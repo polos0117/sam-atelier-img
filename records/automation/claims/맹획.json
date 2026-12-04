@@ -235,7 +235,7 @@
     "맹획_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "checkpoint": {
-    "stage": "awaiting_world_selection",
+    "stage": "images_published_waiting_registration",
     "world_candidates": 18,
     "worlds": [
      "samguk",
@@ -246,7 +246,16 @@
     "checkpoint_library_file_id": "libfile_4379539b1f6c8191a7c42a9194a9401b",
     "worktree": "/workspace/worktrees/menghuo-a5b887",
     "pack": "/workspace/scratch/a5b887c1b56b/menghuo-pack",
-    "note": "Six candidates per world; 1-2 ours1, 3-4 ours2, 5 gpt1, 6 gpt2. Await user choices before casual generation and image registration. No exposure-based regeneration."
+    "note": "Six candidates per world; 1-2 ours1, 3-4 ours2, 5 gpt1, 6 gpt2. Await user choices before casual generation and image registration. No exposure-based regeneration.",
+    "selected": {
+     "samguk": 6,
+     "fantasy": 3,
+     "mecha": 4
+    },
+    "image_commit": "71ebec375708ba81ad6f792769c8d388107c076d",
+    "image_count": 30,
+    "casual_count": 24,
+    "own_count": 3
    }
   }
  ]
