@@ -82,6 +82,16 @@
    "done_by": "sam-own-04c52f",
    "published_images": 3,
    "note": "casual90-only: 3 worlds registered in atlas; 1024x1536 WebP, 6 remote file hashes, references and prompt hashes verified; no successful image regenerated. Prior runs preserved."
+  },
+  {
+   "key": "손책",
+   "execution": "sam-sunce-ec33",
+   "status": "working",
+   "claimed_at": "2026-12-04T05:18:52.568Z",
+   "date_kst": "2026-12-04",
+   "date_utc": "2026-12-04",
+   "scope": "kr_drawn_rim_dewy_r2-world-selection",
+   "note": "18 world candidates; await user selection before casual generation. Local git push authentication unavailable; connector used."
   }
  ]
 }
