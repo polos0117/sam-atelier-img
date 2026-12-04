@@ -149,7 +149,29 @@
     "손책_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "손책_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "손책_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "scope": "kr_drawn_rim_dewy_r2-world-selection",
+   "stage": "awaiting_user_world_selection",
+   "world_candidates": 18,
+   "selection_order": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "workspace": "/workspace/scratch/fa721b1f34c8/sunce-selection",
+   "code_worktree": "/workspace/worktrees/sunce-fa721",
+   "selection_sheet_library_file_id": "libfile_6799d4fd23c8819184ec9ba5ab540b1d",
+   "checkpoint_library_file_id": "libfile_70074bfeb27481919daca6998d1d008e",
+   "qa": {
+    "size": "18/18 originals 1024x1536",
+    "regenerated": 0,
+    "prompt_checks": "All six filled designs passed world-fill-check with cross-world comparisons",
+    "observations": [
+     "World settings distinct, one adult woman each.",
+     "Smoother finish, face shine, head tilts, tight margins and occasional merged batons recorded without regeneration."
+    ]
+   },
+   "next": "User selects one number for each of samguk, fantasy, mecha; publish selected worlds then generate casuals. data/img.json untouched."
   }
  ]
 }
