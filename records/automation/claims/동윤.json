@@ -36,6 +36,15 @@
    ],
    "done_at": "2026-11-22T11:30:22.973Z",
    "done_by": "sam-dongyun-recovery-e8567e7319a9"
+  },
+  {
+   "key": "동윤",
+   "execution": "sam-dongyun-6bcec6",
+   "status": "working",
+   "claimed_at": "2026-12-04T04:30:50.718Z",
+   "date_kst": "2026-12-04",
+   "date_utc": "2026-12-04",
+   "phase": "world-selection"
   }
  ]
 }
