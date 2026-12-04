@@ -40,11 +40,22 @@
   {
    "key": "동윤",
    "execution": "sam-dongyun-6bcec6",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-04T04:30:50.718Z",
    "date_kst": "2026-12-04",
    "date_utc": "2026-12-04",
-   "phase": "world-selection"
+   "phase": "complete",
+   "done_at": "2026-12-04T06:54:00.026Z",
+   "done_by": "sam-dongyun-6bcec6",
+   "selection": {
+    "samguk": 4,
+    "fantasy": 3,
+    "mecha": 4
+   },
+   "image_commit": "e711815dab09939b50cf08a18409c41687c5ae57",
+   "registration_commit": "e2c193e",
+   "image_count": 30,
+   "missing": []
   }
  ]
 }
