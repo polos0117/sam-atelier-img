@@ -27,11 +27,11 @@
   {
    "key": "사섭",
    "execution": "sam-shixie-9cadc522-20261205",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-05T09:18:28.604Z",
    "date_kst": "2026-12-06",
    "date_utc": "2026-12-05",
-   "phase": "casual-generation",
+   "phase": "complete",
    "missing": [
     "사섭_samguk_kr_drawn_rim_dewy_r2_f.webp",
     "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -70,11 +70,27 @@
    "sheet_library_file_id": "libfile_50ed1582a6848191890d6e7fb37dcf57",
    "checkpoint_library_file_id": "libfile_9f120a4b0f908191bb2038474a3ec5eb",
    "workspace": "/workspace/scratch/9cadc522f554",
-   "note": "세계별 6장 생성 완료. 사용자 선택 전 이미지 도감 등록 및 일상컷 생성 보류.",
+   "note": "6·6·6 선택. 세계컷 3장 + 일상 24장 + 전용 3장, 등록 30장 및 빈 자리 0 확인.",
    "selection": {
     "samguk": 6,
     "fantasy": 6,
     "mecha": 6
+   },
+   "done_at": "2026-12-05T10:23:49.744Z",
+   "done_by": "sam-shixie-9cadc522-20261205",
+   "completed_images": 30,
+   "image_commit": "17327db76391c6657f869bbaea21f120ded1f600",
+   "thumbnail_commit": "5b3a2c854432dc4ab74809f7b1b390490b7f89d0",
+   "catalog_commit": "c5996947784211d7760ffa7063dae596d15fdbd3",
+   "workflows": {
+    "thumbnails": {
+     "run": 47508500138,
+     "result": "success"
+    },
+    "catalog": {
+     "run": 47508754662,
+     "result": "success"
+    }
    }
   }
  ]
