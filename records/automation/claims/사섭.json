@@ -23,6 +23,44 @@
    "image_commit": "94353788c4eab7eec7647c64cbc9f369c1c540eb",
    "catalog_commit": "60429c9687bde29df4d964175e974aacbfaf509d",
    "completed_images": 27
+  },
+  {
+   "key": "사섭",
+   "execution": "sam-shixie-9cadc522-20261205",
+   "status": "working",
+   "claimed_at": "2026-12-05T09:18:28.604Z",
+   "date_kst": "2026-12-06",
+   "date_utc": "2026-12-05",
+   "phase": "world-selection",
+   "missing": [
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "사섭_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
