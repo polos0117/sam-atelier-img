@@ -31,7 +31,7 @@
    "claimed_at": "2026-12-05T09:18:28.604Z",
    "date_kst": "2026-12-06",
    "date_utc": "2026-12-05",
-   "phase": "world-selection",
+   "phase": "awaiting_user_selection",
    "missing": [
     "사섭_samguk_kr_drawn_rim_dewy_r2_f.webp",
     "사섭_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
@@ -60,7 +60,17 @@
     "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "사섭_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "world_candidates": 18,
+   "selection_order": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "sheet_library_file_id": "libfile_50ed1582a6848191890d6e7fb37dcf57",
+   "checkpoint_library_file_id": "libfile_9f120a4b0f908191bb2038474a3ec5eb",
+   "workspace": "/workspace/scratch/9cadc522f554",
+   "note": "세계별 6장 생성 완료. 사용자 선택 전 이미지 도감 등록 및 일상컷 생성 보류."
   }
  ]
 }
