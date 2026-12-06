@@ -141,7 +141,7 @@
     "마량_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
    "world_selection": {
-    "status": "awaiting_user_selection",
+    "status": "selected",
     "count": 18,
     "order": [
      "samguk",
@@ -150,7 +150,14 @@
     ],
     "sheet_library_file_id": "libfile_9624a6af9aac819184049799c85f635f",
     "checkpoint_library_file_id": "libfile_2d33139f739c81919de6c502804b7df4",
-    "retries": 0
+    "retries": 0,
+    "selected": {
+     "samguk": 1,
+     "fantasy": 2,
+     "mecha": 2
+    },
+    "user": "1 2 2",
+    "selected_at": "2026-12-06T23:43:18.644Z"
    }
   }
  ]
