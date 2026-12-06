@@ -44,6 +44,43 @@
    "completed_files": 27,
    "image_commit": "44c0fb8c9bb877d7f59ab430b7ee9d25fdb39977",
    "catalog_commit": "9bf474b"
+  },
+  {
+   "key": "위연",
+   "execution": "sam-weiyan-aa0f378",
+   "status": "working",
+   "claimed_at": "2026-12-06T14:23:28.744Z",
+   "date_kst": "2026-12-06",
+   "date_utc": "2026-12-06",
+   "missing": [
+    "위연_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "위연_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "위연_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "위연_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
