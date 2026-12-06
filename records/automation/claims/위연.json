@@ -81,11 +81,20 @@
     "위연_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "위연_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "awaiting_catalog_registration",
    "world_candidates": 18,
    "selection_sheet_library_file_id": "libfile_071dbb4bdb6c81919be2f86a3969deb1",
    "checkpoint_library_file_id": "libfile_774d232775fc8191ab87cb78160ed3ff",
-   "note": "Worlds: samguk / fantasy / mecha. Each: 1,2 ours1; 3,4 ours2; 5 gpt1; 6 gpt2. Await user picks before upload and casual generation."
+   "note": "30 images uploaded to sam-atelier-img-4 main without force; thumbnail workflow 47667227345 in progress.",
+   "selected_worlds": {
+    "samguk": 2,
+    "fantasy": 5,
+    "mecha": 1
+   },
+   "image_commit": "db674349791b5b4d75a0becf909b61b2d26ae4d1",
+   "completed_files": 30,
+   "complete_sheet_library_file_id": "libfile_c82b2e109fe48191bf8a805f2ea458d3",
+   "complete_archive_library_file_id": "libfile_a873b538203081918cc294684c3b647f"
   }
  ]
 }
