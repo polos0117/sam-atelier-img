@@ -86,7 +86,7 @@
   {
    "key": "여몽",
    "execution": "sam-lvmeng-c5e238b",
-   "status": "working",
+   "status": "complete",
    "scope": "world-selection-r2",
    "claimed_at": "2026-12-06T14:56:57.225Z",
    "date_kst": "2026-12-07",
@@ -111,7 +111,18 @@
     "mecha-candidate5",
     "mecha-candidate6"
    ],
-   "note": "18 world candidates generated with image_gen; awaiting user selection (samguk/fantasy/mecha 1–6). No exposure-based regeneration. Checkpoint lvmeng-world-selection-checkpoint.zip retains WebP images, prompts, records and hashes. Selected images and atlas registration pending selection."
+   "note": "Selected world cards 3 + casual1–8 and casual90 in each world (27). 30 image files, 30 thumbnails and 30 atlas entries verified; 63 published blob hashes match local commit. Both thumbnail and registration workflows succeeded. No exposure-based regeneration. Prior runs and images preserved.",
+   "done_at": "2026-12-06T15:56:14.512Z",
+   "done_by": "sam-lvmeng-c5e238b",
+   "selection": {
+    "samguk": 1,
+    "fantasy": 2,
+    "mecha": 2
+   },
+   "published_images": 30,
+   "image_commit": "14cd681585d9f99d9679bf07d500a3c547f58890",
+   "thumbnail_commit": "fa9a794",
+   "atlas_commit": "124f4cd2b3554f868183576da8bdc03c79ae8067"
   }
  ]
 }
