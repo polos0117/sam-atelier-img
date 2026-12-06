@@ -80,7 +80,12 @@
     "위연_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "위연_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "위연_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_sheet_library_file_id": "libfile_071dbb4bdb6c81919be2f86a3969deb1",
+   "checkpoint_library_file_id": "libfile_774d232775fc8191ab87cb78160ed3ff",
+   "note": "Worlds: samguk / fantasy / mecha. Each: 1,2 ours1; 3,4 ours2; 5 gpt1; 6 gpt2. Await user picks before upload and casual generation."
   }
  ]
 }
