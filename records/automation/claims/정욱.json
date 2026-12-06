@@ -49,7 +49,7 @@
   {
    "key": "정욱",
    "execution": "sam-chengyu-278948e-20261207",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-06T15:19:38.914Z",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-06",
@@ -81,7 +81,17 @@
     "정욱_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "정욱_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "정욱_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-06T21:38:15.440Z",
+   "done_by": "sam-chengyu-278948e-20261207",
+   "selected": {
+    "samguk": 5,
+    "fantasy": 1,
+    "mecha": 3
+   },
+   "completed_images": 30,
+   "image_commit": "7284a957fa7709e84296bde60d6d90f12887f9ce",
+   "dex_commit": "cc01f9b3a62ef6d4fe4d7e154bc6a19901df890d"
   }
  ]
 }
