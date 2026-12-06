@@ -139,7 +139,19 @@
     "마량_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "마량_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "마량_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "world_selection": {
+    "status": "awaiting_user_selection",
+    "count": 18,
+    "order": [
+     "samguk",
+     "fantasy",
+     "mecha"
+    ],
+    "sheet_library_file_id": "libfile_9624a6af9aac819184049799c85f635f",
+    "checkpoint_library_file_id": "libfile_2d33139f739c81919de6c502804b7df4",
+    "retries": 0
+   }
   }
  ]
 }
