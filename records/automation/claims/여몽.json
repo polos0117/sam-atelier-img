@@ -82,6 +82,35 @@
    "done_by": "sam-own-04c52f",
    "published_images": 3,
    "note": "casual90-only: 3 worlds registered in atlas; 1024x1536 WebP, 6 remote file hashes, references and prompt hashes verified; no successful image regenerated. Prior runs preserved."
+  },
+  {
+   "key": "여몽",
+   "execution": "sam-lvmeng-c5e238b",
+   "status": "working",
+   "scope": "world-selection-r2",
+   "claimed_at": "2026-12-06T14:56:57.225Z",
+   "date_kst": "2026-12-07",
+   "date_utc": "2026-12-06",
+   "missing": [
+    "samguk-candidate1",
+    "samguk-candidate2",
+    "samguk-candidate3",
+    "samguk-candidate4",
+    "samguk-candidate5",
+    "samguk-candidate6",
+    "fantasy-candidate1",
+    "fantasy-candidate2",
+    "fantasy-candidate3",
+    "fantasy-candidate4",
+    "fantasy-candidate5",
+    "fantasy-candidate6",
+    "mecha-candidate1",
+    "mecha-candidate2",
+    "mecha-candidate3",
+    "mecha-candidate4",
+    "mecha-candidate5",
+    "mecha-candidate6"
+   ]
   }
  ]
 }
