@@ -62,7 +62,7 @@
   {
    "key": "악진",
    "execution": "sam-yuejin-e6342ac-20261206",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-06T13:46:23.387Z",
    "date_kst": "2026-12-06",
    "date_utc": "2026-12-06",
@@ -94,7 +94,9 @@
     "악진_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "악진_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "악진_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-06T14:50:52.480Z",
+   "done_by": "sam-yuejin-e6342ac-20261206"
   }
  ]
 }
