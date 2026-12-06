@@ -110,7 +110,8 @@
     "mecha-candidate4",
     "mecha-candidate5",
     "mecha-candidate6"
-   ]
+   ],
+   "note": "18 world candidates generated with image_gen; awaiting user selection (samguk/fantasy/mecha 1–6). No exposure-based regeneration. Checkpoint lvmeng-world-selection-checkpoint.zip retains WebP images, prompts, records and hashes. Selected images and atlas registration pending selection."
   }
  ]
 }
