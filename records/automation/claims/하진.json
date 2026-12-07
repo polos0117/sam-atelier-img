@@ -48,11 +48,11 @@
   {
    "key": "하진",
    "execution": "sam-hejin-8312a9b",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-07T12:05:02.106Z",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-07",
-   "stage": "published_waiting_catalog",
+   "stage": "complete",
    "world_candidates": 18,
    "sheet_library_file_id": "libfile_d6a7ac3ccffc8191a3dfd7b94ada1751",
    "checkpoint_library_file_id": "libfile_9fd8214b88b08191a4380d8a62b1b41c",
@@ -64,7 +64,14 @@
    "images": 30,
    "image_commit": "7d19e21c604ee933c6b8ef0eb4c4bdd80a32156c",
    "complete_sheet_library_file_id": "libfile_a416278895188191a9e8d3dad7877862",
-   "complete_zip_library_file_id": "libfile_d3d6422683c081918799ab821eb6ec67"
+   "complete_zip_library_file_id": "libfile_d3d6422683c081918799ab821eb6ec67",
+   "done_at": "2026-12-07T13:22:24.054Z",
+   "completed_by": "sam-hejin-8312a9b",
+   "catalog_commit": "fffc0e84423173ec73a3b39c3b6c74529e3e4f33",
+   "thumbnail_commit": "8213085f61f28eeb50ec647db7f600e39278eb1b",
+   "thumbnail_workflow": "success",
+   "registration_workflow": "success",
+   "catalog_verified_images": 30
   }
  ]
 }
