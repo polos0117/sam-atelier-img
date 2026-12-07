@@ -63,7 +63,7 @@
   {
    "key": "대교",
    "execution": "sam-daqiao-5e0eedd19c94",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-07T15:38:39.529Z",
    "date_kst": "2026-12-08",
    "date_utc": "2026-12-07",
@@ -96,7 +96,7 @@
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "awaiting_registration",
+   "stage": "complete",
    "world_selection": {
     "generated": 18,
     "numbering": {
@@ -119,7 +119,7 @@
     "checkpoint_library_file_id": "libfile_5414ff9ec7f88191b95348c689ab4485",
     "no_regeneration": true
    },
-   "note": "All 30 images published; thumbnail workflow succeeded. Atlas registration run 47930132584 in progress. No regeneration.",
+   "note": "Completed and verified: selected worlds 2 3 2, 27 casuals including three own-job cuts, 30 remote thumbnails, automatic catalog/index registration and fantasy variant 2. No regeneration.",
    "selection": {
     "samguk": 2,
     "fantasy": 3,
@@ -130,7 +130,12 @@
    "thumbnail_commit": "1d7b028a3ce478bbe05eef8f0606ec72f620303f",
    "thumbnail_count": 30,
    "complete_sheet_library_file_id": "libfile_75219b839c408191b8002072364f8b12",
-   "complete_zip_library_file_id": "libfile_c03c018230708191948dbf78b0d1a874"
+   "complete_zip_library_file_id": "libfile_c03c018230708191948dbf78b0d1a874",
+   "done_at": "2026-12-07T22:11:18.516Z",
+   "done_by": "sam-daqiao-5e0eedd19c94",
+   "catalog_commit": "ba5a5ef10eac76d1f3a53854ed393bc748040d71",
+   "registered_images": 30,
+   "registered_casual_index_rows": 27
   }
  ]
 }
