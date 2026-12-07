@@ -40,12 +40,22 @@
   {
    "key": "유선",
    "execution": "sam-liushan-46938",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-07T15:09:19.403132+00:00",
    "date_kst": "2026-12-08",
    "date_utc": "2026-12-07",
-   "missing": []
+   "missing": [],
+   "done_at": "2026-12-07T16:08:39.670Z",
+   "done_by": "sam-liushan-46938",
+   "selection": {
+    "samguk": 2,
+    "fantasy": 1,
+    "mecha": 1
+   },
+   "image_commit": "f4b7ea21891a36bb0174f3924ff2e46d5526dddc",
+   "registration_commit": "fef8924",
+   "registered_images": 30
   }
  ],
- "note": "세계컷 18장 생성 후 사용자 선택 대기. 후보는 liushan-world-selection-checkpoint.zip에 보존. 선택 전 도감 등록 없음."
+ "note": "세계컷 2·1·1 선택; 세계컷3·일상컷24·직업컷3 및 썸네일·도감 등록 완료."
 }
