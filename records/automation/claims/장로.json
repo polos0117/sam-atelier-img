@@ -40,7 +40,7 @@
   {
    "key": "장로",
    "execution": "sam-zhanglu-78768e9",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-07T14:20:06.087Z",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-07",
@@ -72,7 +72,9 @@
     "장로_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "장로_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "장로_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-07T15:37:26.185Z",
+   "done_by": "sam-zhanglu-78768e9"
   }
  ]
 }
