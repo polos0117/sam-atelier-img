@@ -80,7 +80,14 @@
     "마대_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "마대_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "마대_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "world_selection": {
+    "samguk": 6,
+    "fantasy": 5,
+    "mecha": 5
+   },
+   "phase": "generating_casual",
+   "selection_checkpoint": "libfile_22edeb712cdc8191a183bb8d89148f91"
   }
  ]
 }
