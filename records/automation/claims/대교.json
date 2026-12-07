@@ -59,6 +59,43 @@
    "done_by": "sam-own-04c52f",
    "published_images": 3,
    "note": "casual90-only: 3 worlds registered in atlas; 1024x1536 WebP, 6 remote file hashes, references and prompt hashes verified; no successful image regenerated. Prior runs preserved."
+  },
+  {
+   "key": "대교",
+   "execution": "sam-daqiao-5e0eedd19c94",
+   "status": "working",
+   "claimed_at": "2026-12-07T15:38:39.529Z",
+   "date_kst": "2026-12-08",
+   "date_utc": "2026-12-07",
+   "missing": [
+    "대교_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "대교_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "대교_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "대교_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
