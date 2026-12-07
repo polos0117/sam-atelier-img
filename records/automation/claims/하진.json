@@ -44,6 +44,15 @@
    },
    "image_commit": "cbb740685069ffc0e3b4b6da8d9f7235666fab4a",
    "catalog_commit": "b578445f85831b81fff58c8b726d27a82f223c74"
+  },
+  {
+   "key": "하진",
+   "execution": "sam-hejin-8312a9b",
+   "status": "working",
+   "claimed_at": "2026-12-07T12:05:02.106Z",
+   "date_kst": "2026-12-08",
+   "date_utc": "2026-12-07",
+   "stage": "world-selection"
   }
  ]
 }
