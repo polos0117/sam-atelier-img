@@ -95,7 +95,31 @@
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "stage": "awaiting_world_selection",
+   "world_selection": {
+    "generated": 18,
+    "numbering": {
+     "ours1": [
+      1,
+      2
+     ],
+     "ours2": [
+      3,
+      4
+     ],
+     "gpt1": [
+      5
+     ],
+     "gpt2": [
+      6
+     ]
+    },
+    "sheet_library_file_id": "libfile_6a804713817881918e83d4e058baa95c",
+    "checkpoint_library_file_id": "libfile_5414ff9ec7f88191b95348c689ab4485",
+    "no_regeneration": true
+   },
+   "note": "All 18 original world images preserved. Await user selection samguk/fantasy/mecha. No catalog writes before selection."
   }
  ]
 }
