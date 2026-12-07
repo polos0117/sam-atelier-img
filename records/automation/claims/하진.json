@@ -50,12 +50,21 @@
    "execution": "sam-hejin-8312a9b",
    "status": "working",
    "claimed_at": "2026-12-07T12:05:02.106Z",
-   "date_kst": "2026-12-08",
+   "date_kst": "2026-12-07",
    "date_utc": "2026-12-07",
-   "stage": "awaiting_world_selection",
+   "stage": "published_waiting_catalog",
    "world_candidates": 18,
    "sheet_library_file_id": "libfile_d6a7ac3ccffc8191a3dfd7b94ada1751",
-   "checkpoint_library_file_id": "libfile_9fd8214b88b08191a4380d8a62b1b41c"
+   "checkpoint_library_file_id": "libfile_9fd8214b88b08191a4380d8a62b1b41c",
+   "selected": {
+    "samguk": 1,
+    "fantasy": 3,
+    "mecha": 2
+   },
+   "images": 30,
+   "image_commit": "7d19e21c604ee933c6b8ef0eb4c4bdd80a32156c",
+   "complete_sheet_library_file_id": "libfile_a416278895188191a9e8d3dad7877862",
+   "complete_zip_library_file_id": "libfile_d3d6422683c081918799ab821eb6ec67"
   }
  ]
 }
