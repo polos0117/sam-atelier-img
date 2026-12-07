@@ -107,7 +107,7 @@
   {
    "key": "마량",
    "execution": "sam-maliang-e9e606",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-06T21:23:54.712Z",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-06",
@@ -158,6 +158,19 @@
     },
     "user": "1 2 2",
     "selected_at": "2026-12-06T23:43:18.644Z"
+   },
+   "done_at": "2026-12-07T00:19:40.641Z",
+   "done_by": "sam-maliang-e9e606",
+   "completion": {
+    "world_images": 3,
+    "casual_images": 27,
+    "total": 30,
+    "image_commit": "299aebb4b67d5f7b18711e66f2996142734711e0",
+    "registration_commit": "6e90ea4166725890aa80815d404280c526cd4286",
+    "thumbnails": 30,
+    "regenerated": 0,
+    "sheet_library_file_id": "libfile_85c16cb897288191a0e4d1aafeafff8e",
+    "archive_library_file_id": "libfile_bf4348b53cf08191ba96c38d97898ed8"
    }
   }
  ]
