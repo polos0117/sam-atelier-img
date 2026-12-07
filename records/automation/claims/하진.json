@@ -52,7 +52,10 @@
    "claimed_at": "2026-12-07T12:05:02.106Z",
    "date_kst": "2026-12-08",
    "date_utc": "2026-12-07",
-   "stage": "world-selection"
+   "stage": "awaiting_world_selection",
+   "world_candidates": 18,
+   "sheet_library_file_id": "libfile_d6a7ac3ccffc8191a3dfd7b94ada1751",
+   "checkpoint_library_file_id": "libfile_9fd8214b88b08191a4380d8a62b1b41c"
   }
  ]
 }
