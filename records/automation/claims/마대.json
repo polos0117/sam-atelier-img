@@ -48,7 +48,7 @@
   {
    "key": "마대",
    "execution": "sam-madai-147b",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-07T13:26:06.861Z",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-07",
@@ -86,8 +86,25 @@
     "fantasy": 5,
     "mecha": 5
    },
-   "phase": "generating_casual",
-   "selection_checkpoint": "libfile_22edeb712cdc8191a183bb8d89148f91"
+   "phase": "complete",
+   "selection_checkpoint": "libfile_22edeb712cdc8191a183bb8d89148f91",
+   "done_at": "2026-12-07T14:34:20.115Z",
+   "done_by": "sam-madai-147b",
+   "completed_images": 30,
+   "image_commit": "8daeeab028926496a6e8ee116d90683dbdc07ae2",
+   "catalog_commit": "a572e03370e9556234bed5592876e43704979d56",
+   "thumbnail_count": 30,
+   "completed_checkpoint": "libfile_b0831c9ab6ec8191a539b61f17615817",
+   "validation": {
+    "world_sets": "3 x 8 casual cuts passed",
+    "own_cuts": 3,
+    "catalog_images": 30,
+    "cross_world_overlap_warnings": [
+     "fantasy casual90 / mecha casual3: table_lean_use",
+     "mecha casual90 / samguk casual90: workshop/everyday"
+    ],
+    "regenerations": 0
+   }
   }
  ]
 }
