@@ -96,7 +96,7 @@
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "대교_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "stage": "generating_casuals",
+   "stage": "awaiting_registration",
    "world_selection": {
     "generated": 18,
     "numbering": {
@@ -119,13 +119,18 @@
     "checkpoint_library_file_id": "libfile_5414ff9ec7f88191b95348c689ab4485",
     "no_regeneration": true
    },
-   "note": "All 18 original world images preserved. Await user selection samguk/fantasy/mecha. No catalog writes before selection.",
+   "note": "All 30 images published; thumbnail workflow succeeded. Atlas registration run 47930132584 in progress. No regeneration.",
    "selection": {
     "samguk": 2,
     "fantasy": 3,
     "mecha": 2
    },
-   "generated_casuals": 12
+   "generated_casuals": 27,
+   "image_commit": "21383bd1ad71aba980652135c42121da9dc5393e",
+   "thumbnail_commit": "1d7b028a3ce478bbe05eef8f0606ec72f620303f",
+   "thumbnail_count": 30,
+   "complete_sheet_library_file_id": "libfile_75219b839c408191b8002072364f8b12",
+   "complete_zip_library_file_id": "libfile_c03c018230708191948dbf78b0d1a874"
   }
  ]
 }
