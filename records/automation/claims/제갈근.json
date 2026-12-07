@@ -40,11 +40,11 @@
   {
    "key": "제갈근",
    "execution": "sam-zhugejin-c9516e",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-07T02:14:08.176851+00:00",
    "date_kst": "2026-12-07",
    "date_utc": "2026-12-07",
-   "phase": "awaiting-registration",
+   "phase": "complete",
    "selected": {
     "samguk": 4,
     "fantasy": 6,
@@ -55,7 +55,14 @@
    "artifacts": {
     "sheet": "libfile_4192063c74a88191840ff70cb5d6a40d",
     "zip": "libfile_ad95e91d3ec88191bcb68ab52c898fe6"
-   }
+   },
+   "done_at": "2026-12-07T06:45:10.521Z",
+   "done_by": "sam-zhugejin-c9516e",
+   "registered_images": 30,
+   "registration_commit": "8452f79b02ca59e6b3d63432f1d797dedef02ce9",
+   "thumbnail_workflow": "success",
+   "registration_workflow": "success",
+   "pages_deployment": "success"
   }
  ]
 }
