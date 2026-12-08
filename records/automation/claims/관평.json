@@ -36,6 +36,43 @@
    ],
    "done_at": "2026-11-16T13:02:22.162Z",
    "done_by": "sam-guanping-31c79"
+  },
+  {
+   "key": "관평",
+   "execution": "sam-guanping-ef6a667",
+   "status": "working",
+   "claimed_at": "2026-12-08T21:20:55.256Z",
+   "date_kst": "2026-12-09",
+   "date_utc": "2026-12-08",
+   "missing": [
+    "관평_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "관평_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "관평_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "관평_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
