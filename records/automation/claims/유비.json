@@ -440,7 +440,7 @@
     "유비_mecha_api25_r2_f_casual7.webp",
     "유비_mecha_api25_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "generating_casual",
    "style": "api25_r2",
    "workspace": "/workspace/api25/유비",
    "candidates": 18,
@@ -458,7 +458,13 @@
     "output_tokens": 6174,
     "input_tokens": 25405
    },
-   "note": "18 world candidates generated through gpt-image-2.5-sunburst API. Awaiting user selections; no casual shots generated."
+   "note": "18 world candidates generated through gpt-image-2.5-sunburst API. Awaiting user selections; no casual shots generated.",
+   "selected_candidates": {
+    "samguk": 1,
+    "fantasy": 1,
+    "mecha": 1
+   },
+   "selection_approval": "1 1 1"
   }
  ]
 }
