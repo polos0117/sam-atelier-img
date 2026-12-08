@@ -48,7 +48,7 @@
   {
    "key": "전위",
    "execution": "sam-dianwei-5f1f2db",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-08T14:25:31.234Z",
    "date_kst": "2026-12-08",
    "date_utc": "2026-12-08",
@@ -81,7 +81,7 @@
     "전위_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "전위_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "generating_casuals",
+   "phase": "complete",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -90,12 +90,22 @@
    ],
    "sheet_library_file_id": "libfile_b4892fdccd94819186a7ffdf2655ac93",
    "checkpoint_library_file_id": "libfile_781509359c8081919937953ca0bdacdb",
-   "note": "사용자 2 5 1 선택. 일상컷 24장 및 직업컷 3장 작업 중.",
+   "note": "선택 2/5/1. 세계 3장 + 일상 24장 + 직업 3장 = 30장. 썸네일·도감 등록·일상컷 색인 확인 완료. 기존 이미지 삭제·강제 push·노출검열 재생성 없음.",
    "selected": {
     "samguk": 2,
     "fantasy": 5,
     "mecha": 1
-   }
+   },
+   "done_at": "2026-12-08T15:46:29.503Z",
+   "done_by": "sam-dianwei-5f1f2db",
+   "completed_images": 30,
+   "image_commit": "089a1432cd70602ce5ff4db321b6a1c540bce026",
+   "registration_commit": "ed61b29a94efe9aa68f7cd1c6795ee0564752506",
+   "thumbnail_commit": "c1b2b73",
+   "thumbnail_run": 48094649737,
+   "registration_run": 48095735259,
+   "complete_sheet_library_file_id": "libfile_2152bd7362a88191a512c75028da6e78",
+   "complete_archive_library_file_id": "libfile_d620dd47572c8191b84dfabbca4c4812"
   }
  ]
 }
