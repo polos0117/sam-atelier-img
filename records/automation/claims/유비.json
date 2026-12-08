@@ -403,6 +403,43 @@
     "own90": 3,
     "total": 30
    }
+  },
+  {
+   "key": "유비",
+   "execution": "sam-liubei-api25-20261208",
+   "status": "working",
+   "claimed_at": "2026-12-08T00:52:33.012Z",
+   "date_kst": "2026-12-08",
+   "date_utc": "2026-12-08",
+   "missing": [
+    "유비_samguk_api25_r2_f.webp",
+    "유비_samguk_api25_r2_f_casual1.webp",
+    "유비_samguk_api25_r2_f_casual2.webp",
+    "유비_samguk_api25_r2_f_casual3.webp",
+    "유비_samguk_api25_r2_f_casual4.webp",
+    "유비_samguk_api25_r2_f_casual5.webp",
+    "유비_samguk_api25_r2_f_casual6.webp",
+    "유비_samguk_api25_r2_f_casual7.webp",
+    "유비_samguk_api25_r2_f_casual8.webp",
+    "유비_fantasy_api25_r2_f.webp",
+    "유비_fantasy_api25_r2_f_casual1.webp",
+    "유비_fantasy_api25_r2_f_casual2.webp",
+    "유비_fantasy_api25_r2_f_casual3.webp",
+    "유비_fantasy_api25_r2_f_casual4.webp",
+    "유비_fantasy_api25_r2_f_casual5.webp",
+    "유비_fantasy_api25_r2_f_casual6.webp",
+    "유비_fantasy_api25_r2_f_casual7.webp",
+    "유비_fantasy_api25_r2_f_casual8.webp",
+    "유비_mecha_api25_r2_f.webp",
+    "유비_mecha_api25_r2_f_casual1.webp",
+    "유비_mecha_api25_r2_f_casual2.webp",
+    "유비_mecha_api25_r2_f_casual3.webp",
+    "유비_mecha_api25_r2_f_casual4.webp",
+    "유비_mecha_api25_r2_f_casual5.webp",
+    "유비_mecha_api25_r2_f_casual6.webp",
+    "유비_mecha_api25_r2_f_casual7.webp",
+    "유비_mecha_api25_r2_f_casual8.webp"
+   ]
   }
  ]
 }
