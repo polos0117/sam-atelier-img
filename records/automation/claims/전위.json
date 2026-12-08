@@ -81,7 +81,7 @@
     "전위_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "전위_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "generating_casuals",
    "world_candidates": 18,
    "selection_order": [
     "samguk",
@@ -90,7 +90,12 @@
    ],
    "sheet_library_file_id": "libfile_b4892fdccd94819186a7ffdf2655ac93",
    "checkpoint_library_file_id": "libfile_781509359c8081919937953ca0bdacdb",
-   "note": "세계별 6장 생성 완료. 사용자 선택 후 고른 원본으로 일상컷·직업컷 생성 및 이미지 등록. 임의 재생성 없음."
+   "note": "사용자 2 5 1 선택. 일상컷 24장 및 직업컷 3장 작업 중.",
+   "selected": {
+    "samguk": 2,
+    "fantasy": 5,
+    "mecha": 1
+   }
   }
  ]
 }
