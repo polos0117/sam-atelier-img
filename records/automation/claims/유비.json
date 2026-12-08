@@ -407,7 +407,7 @@
   {
    "key": "유비",
    "execution": "sam-liubei-api25-20261208",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-08T00:52:33.012Z",
    "date_kst": "2026-12-08",
    "date_utc": "2026-12-08",
@@ -440,7 +440,7 @@
     "유비_mecha_api25_r2_f_casual7.webp",
     "유비_mecha_api25_r2_f_casual8.webp"
    ],
-   "phase": "generating_casual",
+   "phase": "complete",
    "style": "api25_r2",
    "workspace": "/workspace/api25/유비",
    "candidates": 18,
@@ -453,18 +453,40 @@
     "6": "gpt2"
    },
    "usage": {
-    "calls": 18,
-    "blocked": 0,
-    "output_tokens": 6174,
-    "input_tokens": 25405
+    "calls": 47,
+    "successful_images": 45,
+    "filter_rejections": 2,
+    "output_tokens": 16203,
+    "input_tokens": 100280
    },
-   "note": "18 world candidates generated through gpt-image-2.5-sunburst API. Awaiting user selections; no casual shots generated.",
+   "note": "Selected 1,1,1. Thirty api25_r2 images, thumbnails and 27 off-duty index rows registered. Fantasy casual5 generated at moderate after two identical bold prompt rejections. Outfit/crop differences retained in QA; no returned image regenerated. Source prompt files and design table preserved.",
    "selected_candidates": {
     "samguk": 1,
     "fantasy": 1,
     "mecha": 1
    },
-   "selection_approval": "1 1 1"
+   "selection_approval": "1 1 1",
+   "image_commit": "203309c2b73629983345ee7e64e4cc41c7d1447a",
+   "code_commit": "2f0236bc065a49ec765067e892e0d17989099323",
+   "registered": {
+    "world": 3,
+    "casual": 24,
+    "own90": 3,
+    "total": 30
+   },
+   "validation": {
+    "remote_blob_matches": 63,
+    "thumbnails": 30,
+    "registered_count": 30,
+    "casual_index_rows": 27,
+    "plans": "three eight-cut sets passed; own90 shared market-family alert retained for three different job designs",
+    "thumbnail_workflow": "success",
+    "registration_workflow": "success",
+    "source_guard": "passed",
+    "regenerations": 0
+   },
+   "done_at": "2026-12-08T01:49:50.170Z",
+   "done_by": "sam-liubei-api25-20261208"
   }
  ]
 }
