@@ -26,8 +26,14 @@
       "execution": "sam-handang-20261209",
       "status": "working",
       "claimed_at": "2026-12-09T07:11:42.330Z",
-      "stage": "world-selection",
-      "style": "kr_drawn_rim_dewy_r2"
+      "stage": "awaiting_world_selection",
+      "style": "kr_drawn_rim_dewy_r2",
+      "candidates": 18,
+      "selection_order": [
+        "samguk",
+        "fantasy",
+        "mecha"
+      ]
     }
   ]
 }
