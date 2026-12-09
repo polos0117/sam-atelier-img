@@ -26,14 +26,21 @@
       "execution": "sam-handang-20261209",
       "status": "working",
       "claimed_at": "2026-12-09T07:11:42.330Z",
-      "stage": "awaiting_world_selection",
+      "stage": "awaiting_registration",
       "style": "kr_drawn_rim_dewy_r2",
       "candidates": 18,
       "selection_order": [
         "samguk",
         "fantasy",
         "mecha"
-      ]
+      ],
+      "selected": {
+        "samguk": 3,
+        "fantasy": 4,
+        "mecha": 3
+      },
+      "image_count": 30,
+      "image_commit": "26d482459fb2f3eb0346ecde3b491df36fc89cfd"
     }
   ]
 }
