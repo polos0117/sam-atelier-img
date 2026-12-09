@@ -24,9 +24,9 @@
     {
       "key": "한당",
       "execution": "sam-handang-20261209",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-09T07:11:42.330Z",
-      "stage": "awaiting_registration",
+      "stage": "complete",
       "style": "kr_drawn_rim_dewy_r2",
       "candidates": 18,
       "selection_order": [
@@ -40,7 +40,11 @@
         "mecha": 3
       },
       "image_count": 30,
-      "image_commit": "26d482459fb2f3eb0346ecde3b491df36fc89cfd"
+      "image_commit": "26d482459fb2f3eb0346ecde3b491df36fc89cfd",
+      "done_at": "2026-12-09T08:37:54.886Z",
+      "registration_commit": "44abeb287795e83ee381661d95fbdc0221bb65fb",
+      "thumbnail_commit": "dd175d4bc8a0c66c6b469865323547e7d0772718",
+      "qa_notes": "No returned image regenerated. Scene deviations recorded. 30 registered images verified."
     }
   ]
 }
