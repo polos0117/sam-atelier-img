@@ -89,7 +89,15 @@
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "generated": 18,
+   "regenerations": 0,
+   "workspace": "/workspace/scratch/14febbb4db8b",
+   "manifest": "/workspace/scratch/14febbb4db8b/huaxiong/manifest.json",
+   "sheet_library_file_id": "libfile_0ca8489a173481918a3a5c80c3cc8a47",
+   "checkpoint_library_file_id": "libfile_9ba2222f8f9481919315fa94d78d50be",
+   "note": "World candidates 1-6 per world; await user selection before image and dex publication."
   }
  ]
 }
