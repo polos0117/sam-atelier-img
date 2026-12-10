@@ -53,6 +53,43 @@
    "image_commit": "7c97a7f17557608349c5375ad63db335d3f3fde7",
    "code_commit": "cc0a809d0ec6ee3802daccdb49134c1e61e4eb94",
    "complete_sheet_library_file_id": "libfile_3cf9572a2d908191a5986f2aca363922"
+  },
+  {
+   "key": "화웅",
+   "execution": "sam-huaxiong-14febbb",
+   "status": "working",
+   "claimed_at": "2026-12-10T12:52:20.483Z",
+   "date_kst": "2026-12-10",
+   "date_utc": "2026-12-10",
+   "missing": [
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "화웅_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "화웅_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
