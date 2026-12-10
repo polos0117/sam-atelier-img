@@ -57,7 +57,7 @@
   {
    "key": "화웅",
    "execution": "sam-huaxiong-14febbb",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-10T12:52:20.483Z",
    "date_kst": "2026-12-10",
    "date_utc": "2026-12-10",
@@ -90,7 +90,7 @@
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "generated": 18,
    "regenerations": 0,
    "workspace": "/workspace/scratch/14febbb4db8b",
@@ -108,7 +108,11 @@
    "thumbnail_commit": "5fd9821",
    "complete_sheet_library_file_id": "libfile_54ad865d667c819194d6ea8c23ece4f6",
    "complete_zip_library_file_id": "libfile_8b09220ce09c8191b1939c473e54613a",
-   "publication": "30 WebP images and records fast-forwarded to main; 30 thumbnails confirmed; automatic dex registration running."
+   "publication": "30 images, 30 thumbnails, dex registration and selected design update confirmed on main; non-force fast-forward publication through connected GitHub.",
+   "done_at": "2026-12-10T14:20:02.853Z",
+   "done_by": "sam-huaxiong-14febbb",
+   "code_commit": "f6c00bedd143deb06bb922a4373a56fa8c0f479d",
+   "generated_casual": 27
   }
  ]
 }
