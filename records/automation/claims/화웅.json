@@ -90,14 +90,25 @@
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "화웅_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "awaiting_registration",
    "generated": 18,
    "regenerations": 0,
    "workspace": "/workspace/scratch/14febbb4db8b",
    "manifest": "/workspace/scratch/14febbb4db8b/huaxiong/manifest.json",
    "sheet_library_file_id": "libfile_0ca8489a173481918a3a5c80c3cc8a47",
    "checkpoint_library_file_id": "libfile_9ba2222f8f9481919315fa94d78d50be",
-   "note": "World candidates 1-6 per world; await user selection before image and dex publication."
+   "note": "World candidates 1-6 per world; await user selection before image and dex publication.",
+   "selection": [
+    4,
+    5,
+    1
+   ],
+   "published_images": 30,
+   "image_commit": "3f17e09fc20a17e5eaa10346ea4a8e5996984ea1",
+   "thumbnail_commit": "5fd9821",
+   "complete_sheet_library_file_id": "libfile_54ad865d667c819194d6ea8c23ece4f6",
+   "complete_zip_library_file_id": "libfile_8b09220ce09c8191b1939c473e54613a",
+   "publication": "30 WebP images and records fast-forwarded to main; 30 thumbnails confirmed; automatic dex registration running."
   }
  ]
 }
