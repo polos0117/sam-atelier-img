@@ -1,23 +1,60 @@
 {
-  "card": "유요",
-  "runs": [
-    {
-      "execution": "sam-liuyao-20261126",
-      "status": "complete",
-      "date_kst": "2026-11-26",
-      "date_utc": "2026-11-26",
-      "started": "2026-11-26T12:53:22.913Z",
-      "done_at": "2026-11-26T13:54:04.931Z",
-      "done_by": "sam-liuyao-20261126",
-      "selection": {
-        "samguk": 3,
-        "fantasy": 3,
-        "mecha": 2
-      },
-      "images": 27,
-      "image_commit": "041332bfc36a0e4c4788af333786e28eb9e95621",
-      "registration_commit": "d80bd53",
-      "thumbnail_count": 27
-    }
-  ]
+ "card": "유요",
+ "runs": [
+  {
+   "execution": "sam-liuyao-20261126",
+   "status": "complete",
+   "date_kst": "2026-11-26",
+   "date_utc": "2026-11-26",
+   "started": "2026-11-26T12:53:22.913Z",
+   "done_at": "2026-11-26T13:54:04.931Z",
+   "done_by": "sam-liuyao-20261126",
+   "selection": {
+    "samguk": 3,
+    "fantasy": 3,
+    "mecha": 2
+   },
+   "images": 27,
+   "image_commit": "041332bfc36a0e4c4788af333786e28eb9e95621",
+   "registration_commit": "d80bd53",
+   "thumbnail_count": 27
+  },
+  {
+   "key": "유요",
+   "execution": "sam-liuyou-e86333b",
+   "status": "working",
+   "claimed_at": "2026-12-11T13:23:09.678Z",
+   "date_kst": "2026-12-11",
+   "date_utc": "2026-12-11",
+   "missing": [
+    "유요_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "유요_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "유요_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "유요_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
+  }
+ ]
 }
