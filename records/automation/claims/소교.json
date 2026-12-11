@@ -80,7 +80,10 @@
     "mecha-4",
     "mecha-5",
     "mecha-6"
-   ]
+   ],
+   "phase": "awaiting_world_selection",
+   "candidates": 18,
+   "note": "18 world candidates generated once; awaiting samguk/fantasy/mecha choices. No image/catalog registration before selection. Library checkpoint save failed: storage limit exceeded. Local sheet/checkpoint at /workspace/scratch/ab39ae28d5e3/xiaoqiao/; local HTTPS git push needs credentials; claim recorded through GitHub connector."
   }
  ]
 }
