@@ -58,6 +58,15 @@
     "mecha"
    ],
    "registration_commit": "fb9b71cadf4d43a59893c82bce80f62492096f1e"
+  },
+  {
+   "key": "종회",
+   "execution": "zhonghui-5c8a101",
+   "status": "working",
+   "claimed_at": "2026-12-11T00:08:33.772Z",
+   "scope": "kr_drawn_rim_dewy_r2-world-selection",
+   "date_kst": "2026-12-11",
+   "date_utc": "2026-12-11"
   }
  ]
 }
