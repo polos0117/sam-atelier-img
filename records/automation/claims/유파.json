@@ -43,7 +43,7 @@
   {
    "key": "유파",
    "execution": "sam-liuba-20261211",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-11T00:30:11.634Z",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
@@ -75,7 +75,9 @@
     "유파_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "유파_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "유파_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-11T01:26:30.545Z",
+   "done_by": "sam-liuba-20261211"
   }
  ]
 }
