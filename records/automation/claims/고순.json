@@ -70,7 +70,7 @@
   {
    "key": "고순",
    "execution": "sam-gaoshun-20261211-334099",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-11T05:19:51.303Z",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
@@ -102,7 +102,9 @@
     "고순_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "고순_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "고순_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-11T06:23:29.472Z",
+   "done_by": "sam-gaoshun-20261211-334099"
   }
  ]
 }
