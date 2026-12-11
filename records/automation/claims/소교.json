@@ -57,7 +57,7 @@
    "key": "소교",
    "execution": "sam-xiaoqiao-20261211",
    "status": "working",
-   "scope": "world-selection",
+   "scope": "complete-character",
    "claimed_at": "2026-12-11T00:59:35.786Z",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
@@ -81,9 +81,16 @@
     "mecha-5",
     "mecha-6"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "awaiting_registration",
    "candidates": 18,
-   "note": "18 world candidates generated once; awaiting samguk/fantasy/mecha choices. No image/catalog registration before selection. Library checkpoint save failed: storage limit exceeded. Local sheet/checkpoint at /workspace/scratch/ab39ae28d5e3/xiaoqiao/; local HTTPS git push needs credentials; claim recorded through GitHub connector."
+   "note": "30 images and 33 metadata files fast-forwarded to sam-atelier-img-4/main. Thumbnail workflow running. No generated image regenerated for exposure. Full output local at /workspace/scratch/ab39ae28d5e3/xiaoqiao/xiaoqiao-complete.zip. Library delivery save failed (storage limit).",
+   "selection": {
+    "samguk": 3,
+    "fantasy": 4,
+    "mecha": 4
+   },
+   "image_commit": "39aa4983bc458ede99a46d12a6f6ffdf134afbf9",
+   "published_images": 30
   }
  ]
 }
