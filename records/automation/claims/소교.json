@@ -56,7 +56,7 @@
   {
    "key": "소교",
    "execution": "sam-xiaoqiao-20261211",
-   "status": "working",
+   "status": "complete",
    "scope": "complete-character",
    "claimed_at": "2026-12-11T00:59:35.786Z",
    "date_kst": "2026-12-11",
@@ -81,16 +81,29 @@
     "mecha-5",
     "mecha-6"
    ],
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "candidates": 18,
-   "note": "30 images and 33 metadata files fast-forwarded to sam-atelier-img-4/main. Thumbnail workflow running. No generated image regenerated for exposure. Full output local at /workspace/scratch/ab39ae28d5e3/xiaoqiao/xiaoqiao-complete.zip. Library delivery save failed (storage limit).",
+   "note": "Completed selection 3/4/4. 30 images and 33 metadata files published via non-force fast-forward main update; thumbnails and atlas registration verified successful. No exposure-based regeneration. Prior work preserved.",
    "selection": {
     "samguk": 3,
     "fantasy": 4,
     "mecha": 4
    },
    "image_commit": "39aa4983bc458ede99a46d12a6f6ffdf134afbf9",
-   "published_images": 30
+   "published_images": 30,
+   "done_at": "2026-12-11T01:56:40.077Z",
+   "done_by": "sam-xiaoqiao-20261211",
+   "code_commit": "9a2ae75e617cd3084c5a1b502a043fffe7d21693",
+   "thumbnail_commit": "f082e39eefad458de09872809a1c7a66680db66f",
+   "verified": {
+    "registered": 30,
+    "thumbnails": 30,
+    "worlds": 3,
+    "casual_per_world": 8,
+    "own_per_world": 1,
+    "workflows": "success",
+    "recreated_for_exposure": 0
+   }
   }
  ]
 }
