@@ -62,14 +62,31 @@
   {
    "key": "종회",
    "execution": "zhonghui-5c8a101",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-11T00:08:33.772Z",
    "scope": "kr_drawn_rim_dewy_r2-world-selection",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
-   "stage": "awaiting-world-selection",
+   "stage": "registered",
    "world_candidates": 18,
-   "checkpoint": "zhonghui-checkpoint.zip"
+   "checkpoint": "zhonghui-checkpoint.zip",
+   "selection": {
+    "samguk": 2,
+    "fantasy": 2,
+    "mecha": 1
+   },
+   "done_at": "2026-12-11T01:09:07.354Z",
+   "done_by": "zhonghui-5c8a101",
+   "registered": [
+    "samguk",
+    "fantasy",
+    "mecha"
+   ],
+   "images": 30,
+   "image_commit": "2ab55c9e2db0f359dbc2e132fad44c69f6a050cb",
+   "registration_commit": "24b51bc6d9fdb4f93c4e7a836a05fd41d6b35c66",
+   "thumbnail_workflow": 48686355429,
+   "registration_workflow": 48687075424
   }
  ]
 }
