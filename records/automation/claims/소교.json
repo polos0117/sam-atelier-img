@@ -52,6 +52,35 @@
    "done_by": "sam-own-04c52f",
    "published_images": 3,
    "note": "casual90-only: 3 worlds registered in atlas; 1024x1536 WebP, 6 remote file hashes, references and prompt hashes verified; no successful image regenerated. Prior runs preserved."
+  },
+  {
+   "key": "소교",
+   "execution": "sam-xiaoqiao-20261211",
+   "status": "working",
+   "scope": "world-selection",
+   "claimed_at": "2026-12-11T00:59:35.786Z",
+   "date_kst": "2026-12-11",
+   "date_utc": "2026-12-11",
+   "missing": [
+    "samguk-1",
+    "samguk-2",
+    "samguk-3",
+    "samguk-4",
+    "samguk-5",
+    "samguk-6",
+    "fantasy-1",
+    "fantasy-2",
+    "fantasy-3",
+    "fantasy-4",
+    "fantasy-5",
+    "fantasy-6",
+    "mecha-1",
+    "mecha-2",
+    "mecha-3",
+    "mecha-4",
+    "mecha-5",
+    "mecha-6"
+   ]
   }
  ]
 }
