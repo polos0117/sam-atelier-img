@@ -22,7 +22,7 @@
   {
    "key": "유요",
    "execution": "sam-liuyou-e86333b",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-11T13:23:09.678Z",
    "date_kst": "2026-12-11",
    "date_utc": "2026-12-11",
@@ -54,7 +54,9 @@
     "유요_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "유요_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "유요_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-11T14:57:31.637Z",
+   "done_by": "sam-liuyou-e86333b"
   }
  ]
 }
