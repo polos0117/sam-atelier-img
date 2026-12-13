@@ -73,10 +73,15 @@
     "사마염_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
     "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_world_selection",
+   "phase": "generating_casual",
    "world_candidates": 18,
    "selection_sheet": "simayan-world-selection-sheet.jpg",
-   "checkpoint": "simayan-world-selection-checkpoint.zip"
+   "checkpoint": "simayan-world-selection-checkpoint.zip",
+   "selection": {
+    "samguk": 5,
+    "fantasy": 2,
+    "mecha": 5
+   }
   }
  ]
 }
