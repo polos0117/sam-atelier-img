@@ -44,7 +44,7 @@
   {
    "key": "육항",
    "execution": "sam-lukang-8eb401f",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-13T07:55:26.386Z",
    "date_kst": "2026-12-13",
    "date_utc": "2026-12-13",
@@ -76,7 +76,13 @@
     "육항_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "육항_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "육항_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-13T08:52:22.093Z",
+   "done_by": "sam-lukang-8eb401f",
+   "selection": "1,1,4",
+   "completed_images": 30,
+   "image_commit": "bb6feb7f7e94035d82d13797911169940c5c1716",
+   "index_commit": "db438aff9d9e2507bcd517f16a295eacf862a5c1"
   }
  ]
 }
