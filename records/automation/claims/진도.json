@@ -1,0 +1,42 @@
+{
+ "key": "진도",
+ "runs": [
+  {
+   "key": "진도",
+   "execution": "sam-chendao-6a71a77",
+   "status": "working",
+   "claimed_at": "2026-12-13T06:07:34.405Z",
+   "date_kst": "2026-12-13",
+   "date_utc": "2026-12-13",
+   "missing": [
+    "진도_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "진도_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "진도_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "진도_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
+  }
+ ]
+}
