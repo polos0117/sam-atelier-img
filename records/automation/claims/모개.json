@@ -40,7 +40,7 @@
   {
    "key": "모개",
    "execution": "sam-maojie-17419",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-13T11:57:32.718Z",
    "date_kst": "2026-12-13",
    "date_utc": "2026-12-13",
@@ -72,7 +72,9 @@
     "모개_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "모개_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "모개_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-13T12:57:42.297Z",
+   "done_by": "sam-maojie-17419"
   }
  ]
 }
