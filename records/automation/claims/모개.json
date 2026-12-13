@@ -36,6 +36,43 @@
    ],
    "done_at": "2026-11-27T03:00:53.318Z",
    "done_by": "sam-maojie-627c94a"
+  },
+  {
+   "key": "모개",
+   "execution": "sam-maojie-17419",
+   "status": "working",
+   "claimed_at": "2026-12-13T11:57:32.718Z",
+   "date_kst": "2026-12-13",
+   "date_utc": "2026-12-13",
+   "missing": [
+    "모개_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "모개_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "모개_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "모개_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
