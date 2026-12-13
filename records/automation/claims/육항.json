@@ -40,6 +40,43 @@
    "completed_images": 27,
    "image_commit": "96e93fec33e264072fb1d4c3f9c99dd8a1cc7ef8",
    "index_commit": "8590e601247d71e2e19ce4a5248d430dbe426a69"
+  },
+  {
+   "key": "육항",
+   "execution": "sam-lukang-8eb401f",
+   "status": "working",
+   "claimed_at": "2026-12-13T07:55:26.386Z",
+   "date_kst": "2026-12-13",
+   "date_utc": "2026-12-13",
+   "missing": [
+    "육항_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "육항_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "육항_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "육항_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
