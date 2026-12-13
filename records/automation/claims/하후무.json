@@ -36,6 +36,43 @@
    ],
    "done_at": "2026-11-29T04:16:09Z",
    "done_by": "sam-xiahoumao-ea4cd51"
+  },
+  {
+   "key": "하후무",
+   "execution": "sam-xiahoumao-20261213-78a1504",
+   "status": "working",
+   "claimed_at": "2026-12-13T01:29:48.613Z",
+   "date_kst": "2026-12-13",
+   "date_utc": "2026-12-13",
+   "missing": [
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "하후무_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "하후무_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "하후무_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
