@@ -73,7 +73,7 @@
     "사마염_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
     "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "generating_casual",
+   "phase": "awaiting_registration",
    "world_candidates": 18,
    "selection_sheet": "simayan-world-selection-sheet.jpg",
    "checkpoint": "simayan-world-selection-checkpoint.zip",
@@ -81,7 +81,11 @@
     "samguk": 5,
     "fantasy": 2,
     "mecha": 5
-   }
+   },
+   "images": 30,
+   "image_commit": "fe1c10c2308007fb5ed4e5001520ea379578cc97",
+   "completed_sheet": "simayan-complete-sheet.jpg",
+   "completed_bundle": "simayan-complete.zip"
   }
  ]
 }
