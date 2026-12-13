@@ -68,8 +68,15 @@
     "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
     "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
     "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
-    "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp"
-   ]
+    "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "사마염_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "사마염_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ],
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "selection_sheet": "simayan-world-selection-sheet.jpg",
+   "checkpoint": "simayan-world-selection-checkpoint.zip"
   }
  ]
 }
