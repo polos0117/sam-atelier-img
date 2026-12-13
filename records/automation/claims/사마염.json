@@ -40,7 +40,7 @@
   {
    "key": "사마염",
    "execution": "sam-simayan-c5fb55",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-13T17:20:00Z",
    "date_kst": "2026-12-14",
    "date_utc": "2026-12-13",
@@ -73,7 +73,7 @@
     "사마염_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
     "사마염_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
    ],
-   "phase": "awaiting_registration",
+   "phase": "complete",
    "world_candidates": 18,
    "selection_sheet": "simayan-world-selection-sheet.jpg",
    "checkpoint": "simayan-world-selection-checkpoint.zip",
@@ -85,7 +85,11 @@
    "images": 30,
    "image_commit": "fe1c10c2308007fb5ed4e5001520ea379578cc97",
    "completed_sheet": "simayan-complete-sheet.jpg",
-   "completed_bundle": "simayan-complete.zip"
+   "completed_bundle": "simayan-complete.zip",
+   "done_at": "2026-12-13T09:16:04.828Z",
+   "done_by": "sam-simayan-c5fb55",
+   "registered_images": 30,
+   "registration_commit": "2492d383b8187903a23d2632934d9ccf60f986f2"
   }
  ]
 }
