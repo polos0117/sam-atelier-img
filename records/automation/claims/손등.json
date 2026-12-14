@@ -37,7 +37,7 @@
       "key": "손등",
       "execution": "sam-sundeng-20261214",
       "status": "working",
-      "phase": "awaiting_world_selection",
+      "phase": "casual_planning",
       "claimed_at": "2026-12-14T05:59:05.519Z",
       "prompt_style": "kr_drawn_rim_dewy_r2",
       "workspace": "/workspace/scratch/d5bccb03998b",
@@ -54,6 +54,11 @@
         "dimensions": "18/18 1024x1536",
         "preserved_all": true,
         "note": "Some fantasy pendants rendered as staff-like objects; retained."
+      },
+      "selection": {
+        "samguk": 4,
+        "fantasy": 3,
+        "mecha": 3
       }
     }
   ]
