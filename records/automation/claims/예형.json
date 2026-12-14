@@ -25,7 +25,12 @@
    "status": "working",
    "claimed_at": "2026-12-14T13:42:29.750Z",
    "date_kst": "2026-12-15",
-   "date_utc": "2026-12-14"
+   "date_utc": "2026-12-14",
+   "phase": "awaiting_world_selection",
+   "world_candidates": 18,
+   "checkpoint_library_file_id": "libfile_fde3_f-792b2ac09ae881919696e328e6481707_98b1a6e2ce088191ba8bb0642c227ef6",
+   "selection_sheet_library_file_id": "libfile_fde3_f-a026ffce1cb08191853df5d2df185353_98b1a6e2ce088191ba8bb0642c227ef6",
+   "source_commit": "5d7d8caf15f518517e1decc2b313f0beef52e962"
   }
  ]
 }
