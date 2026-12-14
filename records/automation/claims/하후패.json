@@ -47,7 +47,7 @@
     {
       "key": "하후패",
       "execution": "sam-xiahouba-a5ba921",
-      "status": "working",
+      "status": "complete",
       "claimed_at": "2026-12-14T23:10:44.587Z",
       "date_kst": "2026-12-15",
       "date_utc": "2026-12-14",
@@ -79,7 +79,17 @@
         "하후패_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
         "하후패_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
         "하후패_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-      ]
+      ],
+      "done_at": "2026-12-14T23:51:56.030Z",
+      "done_by": "sam-xiahouba-a5ba921",
+      "selected_worlds": {
+        "samguk": 3,
+        "fantasy": 4,
+        "mecha": 5
+      },
+      "completed_images": 30,
+      "image_commit": "9729d373391f2d52d2542b97790bd5a63fbfe1f9",
+      "code_commit": "eadd87b5bc841e1baf09c0230bbc2018c656a3e4"
     }
   ]
 }
