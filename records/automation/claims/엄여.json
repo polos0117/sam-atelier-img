@@ -1,0 +1,42 @@
+{
+ "key": "엄여",
+ "runs": [
+  {
+   "key": "엄여",
+   "execution": "sam-yanyu-20261214-988544",
+   "status": "working",
+   "claimed_at": "2026-12-14T12:49:28.742Z",
+   "date_kst": "2026-12-14",
+   "date_utc": "2026-12-14",
+   "missing": [
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "엄여_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "엄여_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
+  }
+ ]
+}
