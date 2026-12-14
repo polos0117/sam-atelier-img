@@ -4,7 +4,7 @@
   {
    "key": "엄여",
    "execution": "sam-yanyu-20261214-988544",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-14T12:49:28.742Z",
    "date_kst": "2026-12-14",
    "date_utc": "2026-12-14",
@@ -36,7 +36,9 @@
     "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "엄여_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-14T13:46:33.895Z",
+   "done_by": "sam-yanyu-20261214-988544"
   }
  ]
 }
