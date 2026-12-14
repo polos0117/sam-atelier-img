@@ -22,11 +22,11 @@
   {
    "key": "예형",
    "execution": "sam-miheng-20261214",
-   "status": "working",
+   "status": "done",
    "claimed_at": "2026-12-14T13:42:29.750Z",
    "date_kst": "2026-12-15",
    "date_utc": "2026-12-14",
-   "phase": "generating_casuals",
+   "phase": "complete",
    "world_candidates": 18,
    "checkpoint_library_file_id": "libfile_fde3_f-792b2ac09ae881919696e328e6481707_98b1a6e2ce088191ba8bb0642c227ef6",
    "selection_sheet_library_file_id": "libfile_fde3_f-a026ffce1cb08191853df5d2df185353_98b1a6e2ce088191ba8bb0642c227ef6",
@@ -35,7 +35,24 @@
     "samguk": 5,
     "fantasy": 4,
     "mecha": 4
-   }
+   },
+   "done_at": "2026-12-14T14:36:45.116Z",
+   "done_by": "sam-miheng-20261214",
+   "files": 30,
+   "image_commit": "1cfb94bf6334a4dcbd7b79849fa28258657e460b",
+   "data_commit": "ac7ed4e",
+   "thumbnails": 30,
+   "registration_workflow_run": 49309810877,
+   "deliverables": [
+    {
+     "name": "miheng-complete-sheet.jpg",
+     "library_file_id": "libfile_fde3_f-85e8d015943c8191a9fd511d3f72f6fd_98b1a6e2ce088191ba8bb0642c227ef6"
+    },
+    {
+     "name": "miheng-complete.zip",
+     "library_file_id": "libfile_fde3_f-ab2df5f954048191ab09973bf3ec316c_98b1a6e2ce088191ba8bb0642c227ef6"
+    }
+   ]
   }
  ]
 }
