@@ -1,0 +1,42 @@
+{
+ "key": "원담",
+ "runs": [
+  {
+   "key": "원담",
+   "execution": "sam-yuantan-20261214T2105",
+   "status": "working",
+   "claimed_at": "2026-12-14T12:07:51.374Z",
+   "date_kst": "2026-12-14",
+   "date_utc": "2026-12-14",
+   "missing": [
+    "원담_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "원담_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "원담_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "원담_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
+  }
+ ]
+}
