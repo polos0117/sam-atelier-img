@@ -36,8 +36,8 @@
     {
       "key": "손등",
       "execution": "sam-sundeng-20261214",
-      "status": "working",
-      "phase": "casual_planning",
+      "status": "complete",
+      "phase": "complete",
       "claimed_at": "2026-12-14T05:59:05.519Z",
       "prompt_style": "kr_drawn_rim_dewy_r2",
       "workspace": "/workspace/scratch/d5bccb03998b",
@@ -59,6 +59,25 @@
         "samguk": 4,
         "fantasy": 3,
         "mecha": 3
+      },
+      "done_at": "2026-12-14T09:06:45.851Z",
+      "done_by": "sam-sundeng-20261214",
+      "completed_images": 30,
+      "casual_images": 27,
+      "standard_casual_images": 24,
+      "own_images": 3,
+      "image_commit": "0af83e1368d07f4a46969027473963269a7604b9",
+      "thumbnail_commit": "077fdeb87a64cde8bcdfaacb4a7e859c8302624f",
+      "code_commit": "7f0a2f153dac8547a5c3919b1f2fdeb0bc86d08b",
+      "complete_sheet": "libfile_fde3_f-e2b4e624f86c8191bed60d57b5b01983_98b1a6e2ce088191ba8bb0642c227ef6",
+      "complete_archive": "libfile_fde3_f-ac197069d43081919c0fcf5b004bb1bf_98b1a6e2ce088191ba8bb0642c227ef6",
+      "validation": {
+        "images": 30,
+        "thumbnails": 30,
+        "casual_sets": "3/3 passed",
+        "registration_run": 49249699461,
+        "registration": "success",
+        "note": "Character-specific 90 cuts share a planner base location; reported as informational overlap."
       }
     }
   ]
