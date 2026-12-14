@@ -36,6 +36,25 @@
    ],
    "done_at": "2026-11-23T21:32:28.676Z",
    "done_by": "sam-dongbai-2c6f3d8731b9"
+  },
+  {
+   "key": "동백",
+   "execution": "dongbai-908bd388",
+   "claimed_at": "2026-12-14T08:43:00Z",
+   "date_kst": "2026-12-14",
+   "date_utc": "2026-12-14",
+   "missing": [],
+   "status": "working",
+   "phase": "images_published_waiting_catalog",
+   "selected_worlds": {
+    "samguk": 6,
+    "fantasy": 5,
+    "mecha": 5
+   },
+   "images": 30,
+   "remote_image_commit": "89f15861f98e1d2092c9a45a93436931e6aa2e93",
+   "remote_sync": "30 originals and 30 thumbnails verified live; catalog registration running",
+   "registration_run": 49280285730
   }
  ]
 }
