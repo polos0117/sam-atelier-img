@@ -4,7 +4,7 @@
   {
    "key": "원담",
    "execution": "sam-yuantan-20261214T2105",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-14T12:07:51.374Z",
    "date_kst": "2026-12-14",
    "date_utc": "2026-12-14",
@@ -36,7 +36,9 @@
     "원담_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "원담_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "원담_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-14T13:21:10.133Z",
+   "done_by": "sam-yuantan-20261214T2105"
   }
  ]
 }
