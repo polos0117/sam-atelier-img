@@ -40,7 +40,7 @@
   {
    "key": "손호",
    "execution": "sam-sunhao-03abab-20261215",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-15T11:08:32.975Z",
    "date_kst": "2026-12-15",
    "date_utc": "2026-12-15",
@@ -72,7 +72,17 @@
     "손호_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "손호_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "손호_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-15T12:26:22.402Z",
+   "done_by": "sam-sunhao-03abab-20261215",
+   "selected_world_numbers": {
+    "samguk": 4,
+    "fantasy": 3,
+    "mecha": 4
+   },
+   "image_commit": "c577116f4191728760efdc7646f8fae5da587a66",
+   "registration_commit": "2ac3b78467ba341ef833c5bcab5cdd70e5fb5aa7",
+   "image_count": 30
   }
  ]
 }
