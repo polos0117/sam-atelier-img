@@ -52,7 +52,7 @@
   {
    "key": "고옹",
    "execution": "sam-guyong-20261216-ff78be",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-16T14:22:11.811Z",
    "date_kst": "2026-12-16",
    "date_utc": "2026-12-16",
@@ -84,7 +84,24 @@
     "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-16T15:01:44.092Z",
+   "done_by": "sam-guyong-20261216-ff78be",
+   "verification": {
+    "selection": [
+     4,
+     6,
+     4
+    ],
+    "images": 30,
+    "worlds": 3,
+    "casual_per_world": 8,
+    "own_per_world": 1,
+    "image_commit": "0dd03bddf21a855434c24714f90f17f8edcd3b20",
+    "catalog_blob": "0021f9a845b23e7b0308fb2904a07b1b0348a2d1",
+    "thumbnail_run": 49825367522,
+    "catalog_run": 49825652882
+   }
   }
  ]
 }
