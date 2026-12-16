@@ -48,6 +48,43 @@
     "image_commit": "d739110bf60d9c8d5d341cd8c8579c30cb653a58",
     "catalog_blob": "8443ccf44d3b276465a44bae46012ce4342808f1"
    }
+  },
+  {
+   "key": "고옹",
+   "execution": "sam-guyong-20261216-ff78be",
+   "status": "working",
+   "claimed_at": "2026-12-16T14:22:11.811Z",
+   "date_kst": "2026-12-16",
+   "date_utc": "2026-12-16",
+   "missing": [
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "고옹_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "고옹_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "고옹_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
