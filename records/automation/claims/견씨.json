@@ -140,7 +140,7 @@
   {
    "key": "견씨",
    "execution": "sam-zhenji-20261216-1d40fd",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-16T09:30:00Z",
    "date_kst": "2026-12-16",
    "date_utc": "2026-12-16",
@@ -172,7 +172,22 @@
     "견씨_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "견씨_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "견씨_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-16T05:30:56.859Z",
+   "done_by": "sam-zhenji-20261216-1d40fd",
+   "completion": {
+    "selection": {
+     "samguk": 3,
+     "fantasy": 4,
+     "mecha": 2
+    },
+    "image_count": 30,
+    "image_commit": "c38d4b62df687dd5591f91b6cdaa429eb235f3d8",
+    "registration_commit": "66e3a2d27443d559f416cc18c65f5eb2aa0f5dcc",
+    "thumbnail_commit": "4e79a8c1ac1accb30eab1d03a88196835c7a910b",
+    "registration_run": 49726332340,
+    "thumbnail_run": 49726174685
+   }
   }
  ]
 }
