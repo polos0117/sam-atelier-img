@@ -4,7 +4,7 @@
   {
    "key": "양의",
    "execution": "sam-yangyi-5e6292",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-16T05:39:25.941Z",
    "date_kst": "2026-12-16",
    "date_utc": "2026-12-16",
@@ -36,7 +36,9 @@
     "양의_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "양의_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "양의_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-16T07:28:04.382Z",
+   "done_by": "sam-yangyi-5e6292"
   }
  ]
 }
