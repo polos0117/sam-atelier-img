@@ -40,7 +40,7 @@
   {
    "key": "봉기",
    "execution": "sam-fengji-20261216-b0eb60",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-15T21:27:45.865Z",
    "date_kst": "2026-12-16",
    "date_utc": "2026-12-15",
@@ -72,7 +72,16 @@
     "봉기_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "봉기_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "봉기_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-16T00:02:47.276Z",
+   "done_by": "sam-fengji-20261216-b0eb60",
+   "selection": {
+    "samguk": 6,
+    "fantasy": 3,
+    "mecha": 3
+   },
+   "image_commit": "9875bc65e4b21910f43057989c07afdc7b810e03",
+   "code_commit": "27f013d0af7137eef2a30f6da7c93a255cec3c5d"
   }
  ]
 }
