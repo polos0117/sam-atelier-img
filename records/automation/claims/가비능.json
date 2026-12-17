@@ -40,7 +40,7 @@
   {
    "key": "가비능",
    "execution": "sam-kebineng-e4efc050",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-16T23:37:00.523Z",
    "date_kst": "2026-12-17",
    "date_utc": "2026-12-16",
@@ -72,7 +72,9 @@
     "가비능_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "가비능_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "가비능_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-17T00:18:21.942Z",
+   "done_by": "sam-kebineng-e4efc050"
   }
  ]
 }
