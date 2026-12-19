@@ -3,7 +3,7 @@
   {
    "key": "제갈탄",
    "execution": "sam-zhugedan-5fee399",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-19T18:07:57.870Z",
    "date_kst": "2026-12-20",
    "date_utc": "2026-12-19",
@@ -35,7 +35,9 @@
     "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-19T18:57:36.658Z",
+   "done_by": "sam-zhugedan-5fee399"
   }
  ]
 }
