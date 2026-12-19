@@ -1,0 +1,41 @@
+{
+ "runs": [
+  {
+   "key": "제갈탄",
+   "execution": "sam-zhugedan-5fee399",
+   "status": "working",
+   "claimed_at": "2026-12-19T18:07:57.870Z",
+   "date_kst": "2026-12-20",
+   "date_utc": "2026-12-19",
+   "missing": [
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "제갈탄_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "제갈탄_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "제갈탄_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
+  }
+ ]
+}
