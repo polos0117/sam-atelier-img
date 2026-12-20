@@ -40,6 +40,43 @@
    "code_commit": "3ce20d84c6c7046abe4f4bdc4c28d185ee5784d0",
    "registered_images": 27,
    "qa_notes": "Mecha casual3 retains an ambiguous extra-thigh shape after one same-prompt anatomy retry; QA failed and source originals preserved."
+  },
+  {
+   "key": "부첨",
+   "execution": "sam-fuqian-8933fd9",
+   "status": "working",
+   "claimed_at": "2026-12-20T00:32:29.735Z",
+   "date_kst": "2026-12-20",
+   "date_utc": "2026-12-20",
+   "missing": [
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "부첨_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "부첨_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
   }
  ]
 }
