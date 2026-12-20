@@ -4,7 +4,7 @@
   {
    "key": "답돈",
    "execution": "sam-tadun-20261220-04d9494",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-20T12:01:44.967Z",
    "date_kst": "2026-12-20",
    "date_utc": "2026-12-20",
@@ -36,7 +36,9 @@
     "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-20T13:05:20.642Z",
+   "done_by": "sam-tadun-20261220-04d9494"
   }
  ]
 }
