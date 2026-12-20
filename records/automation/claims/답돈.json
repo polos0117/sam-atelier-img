@@ -1,0 +1,42 @@
+{
+ "key": "답돈",
+ "runs": [
+  {
+   "key": "답돈",
+   "execution": "sam-tadun-20261220-04d9494",
+   "status": "working",
+   "claimed_at": "2026-12-20T12:01:44.967Z",
+   "date_kst": "2026-12-20",
+   "date_utc": "2026-12-20",
+   "missing": [
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "답돈_samguk_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "답돈_fantasy_kr_drawn_rim_dewy_r2_f_casual8.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual1.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual2.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual3.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual4.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual5.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
+    "답돈_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
+   ]
+  }
+ ]
+}
