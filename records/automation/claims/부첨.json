@@ -44,7 +44,7 @@
   {
    "key": "부첨",
    "execution": "sam-fuqian-8933fd9",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-20T00:32:29.735Z",
    "date_kst": "2026-12-20",
    "date_utc": "2026-12-20",
@@ -76,7 +76,18 @@
     "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "부첨_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-20T01:31:23.787Z",
+   "done_by": "sam-fuqian-8933fd9",
+   "image_commit": "99faa9e57db60d449d31e7cdee7a00291525818b",
+   "code_commit": "b185c6e",
+   "registered_images": 30,
+   "selected": {
+    "samguk": 4,
+    "fantasy": 2,
+    "mecha": 4
+   },
+   "qa_notes": "samguk casual7 retains extra hand after one identical-prompt anatomy retry. Other pose/costume deviations recorded in per-image QA. Originals preserved."
   }
  ]
 }
