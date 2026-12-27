@@ -40,7 +40,7 @@
   {
    "key": "우금",
    "execution": "sam-yujin-b76b59a",
-   "status": "working",
+   "status": "complete",
    "claimed_at": "2026-12-27T03:22:20.995Z",
    "date_kst": "2026-12-27",
    "date_utc": "2026-12-27",
@@ -72,7 +72,9 @@
     "우금_mecha_kr_drawn_rim_dewy_r2_f_casual6.webp",
     "우금_mecha_kr_drawn_rim_dewy_r2_f_casual7.webp",
     "우금_mecha_kr_drawn_rim_dewy_r2_f_casual8.webp"
-   ]
+   ],
+   "done_at": "2026-12-27T04:18:00.787Z",
+   "done_by": "sam-yujin-b76b59a"
   }
  ]
 }
